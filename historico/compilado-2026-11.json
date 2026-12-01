@@ -1,0 +1,1706 @@
+{
+ "meta": {
+  "data_execucao": "2026-12-01",
+  "periodo": "01/11/2026 a 30/11/2026",
+  "tipo": "compilado_mensal",
+  "logo_base64": "",
+  "eh_sexta": false
+ },
+ "compilado": {
+  "mes": "11/2026",
+  "mes_extenso": "Novembro de 2026",
+  "aviso_base": "Base parcial: o histórico de novembro/2026 no repositório tem apenas uma edição (25/11/2026); não havia edições anteriores. O compilado foi elaborado com essa edição mais a pesquisa complementar de 01/12/2026, que ficou abaixo do mínimo de 20 buscas dedicadas por causa do limite de buscas da sessão. Não é um levantamento exaustivo e pode não recuperar todos os fatos do mês.",
+  "focos": {
+   "geral": "Principais mudanças para toda a contabilidade.",
+   "fiscal": "Mudanças impactantes do mês nas 13 categorias fiscais.",
+   "bpo": "Sistemas, Pix, retenções e processos financeiros.",
+   "pessoal": "Folha e rotinas trabalhistas.",
+   "contabil": "Normas, demonstrações, escrituração e reguladores.",
+   "automacao": "APIs, webservices, sistemas e governo digital.",
+   "rh": "Gestão de pessoas e mercado de trabalho.",
+   "societario": "Registro, sociedades e tributos municipais de Salvador e Feira de Santana.",
+   "cursos": "Cursos gratuitos divulgados no mês.",
+   "pendencias": "Prazos pendentes, assuntos em acompanhamento e fontes."
+  },
+  "resumo_executivo": [
+   {
+    "setor": "fiscal",
+    "titulo": "LC 239/2026 (ajuste fiscal) sancionada sem vetos em 24/11",
+    "impacto": "Lucro Presumido: acréscimo de presunção sobe de 10% para 20% sobre a receita acima de R$ 5 milhões (IRPJ a partir de 01/01/2027; início na CSLL com divergência entre fontes); corte de benefícios federais a 20%, crédito presumido a 80% e autorização para o Executivo limitar compensações.",
+    "fonte": "https://www.gov.br/planejamento/pt-br/assuntos/noticias/2026/sancionada-nesta-terca-24-11-a-lei-complementar-no-239-2026-que-promove-ajuste-nas-contas-publicas"
+   },
+   {
+    "setor": "pessoal",
+    "titulo": "Fim da escala 6x1 regulamentado: Decreto 13.173/2026 e Portaria MTE 2.041/2026",
+    "impacto": "Jornada de 42h com dois repousos a partir de 16/12/2026; liminar do STF (ADIs 8.041/8.042) mantém a data e permite 42h em cinco dias de até 8h24 sem acordo; CNI ajuizou a ADI 8.051.",
+    "fonte": "https://www.gov.br/casacivil/pt-br/assuntos/noticias/2026/novembro/decreto-regulamenta-novas-regras-sobre-jornada-de-trabalho-e-descanso-semanal-remunerado"
+   },
+   {
+    "setor": "geral",
+    "titulo": "CBS 2027: alíquota de referência de 11,3% (TCU) em análise no Senado",
+    "impacto": "O Senado tem até meados de dezembro para fixar a alíquota; sem deliberação, vale o cálculo do TCU. A IFI entregou estudo em 26/11.",
+    "fonte": "https://cfc.org.br/?p=94549"
+   },
+   {
+    "setor": "fiscal",
+    "titulo": "DeRE: primeira entrega mensal adiada para 15/12/2026 (Ato Conjunto RFB/CGIBS 7/2026)",
+    "impacto": "Nova obrigação acessória da Reforma Tributária com primeira entrega em dezembro.",
+    "fonte": "https://fenacon.org.br/?p=56291"
+   },
+   {
+    "setor": "fiscal",
+    "titulo": "Confaz: Convênios ICMS 132 a 139/2026; prorrogação de 26 convênios até 31/12/2027 ratificada",
+    "impacto": "Benefícios de ICMS que venceriam passam a valer até o fim de 2027; conferir a internalização no RICMS-BA.",
+    "fonte": "https://comsefaz.org.br/novo/?p=16808"
+   },
+   {
+    "setor": "fiscal",
+    "titulo": "Imposto Seletivo: MP 1.399/2026 fixa alíquotas de 2027",
+    "impacto": "Efeitos a partir de 02/02/2027; depende de conversão em lei (em tramitação).",
+    "fonte": "https://www12.senado.leg.br/noticias/materias/2026/11/05/mp-define-as-aliquotas-do-imposto-seletivo-para-2027"
+   },
+   {
+    "setor": "fiscal",
+    "titulo": "Simples Nacional: NFS-e pelo Emissor Nacional obrigatória para ME/EPP desde 01/11/2026",
+    "impacto": "Prestadores do Simples passaram a emitir NFS-e no padrão nacional; desistência das opções de 2027 com prazo em dezembro.",
+    "fonte": "https://fenacon.org.br/noticias/simples-nacional-nfs-e-nacional-sera-obrigatoria-para-me-e-epp-a-partir-de-1o-de-novembro-de-2026/"
+   },
+   {
+    "setor": "societario",
+    "titulo": "Salvador: pacote fiscal limita o reajuste do IPTU ao IPCA e cria incentivos de ISS/ITIV",
+    "impacto": "Projetos em tramitação na Câmara Municipal (votação prevista para 09/12/2026); nenhuma lei publicada no DOM até 01/12.",
+    "fonte": "https://www.correio24horas.com.br/salvador/projeto-limita-reajuste-do-iptu-de-salvador-a-inflacao-por-mais-dois-anos-entenda-1126"
+   }
+  ],
+  "por_setor": {
+   "fiscal": [
+    {
+     "titulo": "Ato Conjunto RFB/CGIBS 7/2026 adia a primeira entrega mensal da DeRE para 15/12/2026",
+     "data_publicacao": "13/11/2026",
+     "status": "Vigente",
+     "base": "Ato Conjunto RFB/CGIBS nº 7/2026",
+     "impacto": "Primeira DeRE mensal (competência novembro) em 15/12; eventos por operação a partir de 01/01/2027.",
+     "fonte": "https://fenacon.org.br/?p=56291",
+     "categoria": "REFORMA TRIBUTÁRIA — IBS, CBS E IS",
+     "setor": "fiscal"
+    },
+    {
+     "titulo": "Ato Conjunto RFB/CGIBS 8/2026 dispensa CNPJ de produtor rural PF e TAC não contribuintes do IBS/CBS até 2028",
+     "data_publicacao": "18/11/2026",
+     "status": "Vigente",
+     "base": "Ato Conjunto RFB/CGIBS nº 8/2026",
+     "impacto": "Produtor rural PF e transportador autônomo não contribuintes ficam dispensados de CNPJ de 01/01/2027 a 31/12/2028.",
+     "fonte": "https://www.cgibs.gov.br/upload/arquivos/202611/18223257-ato-conjunto-n-8-2026-dispensa-cnpj-pf-2028-e-tac-assinado-1.pdf",
+     "categoria": "REFORMA TRIBUTÁRIA — IBS, CBS E IS",
+     "setor": "fiscal"
+    },
+    {
+     "titulo": "Confaz publica Convênios ICMS 132 a 139/2026 e ratifica 132 a 134 (AD 30/2026): 26 convênios prorrogados até 31/12/2027",
+     "data_publicacao": "18/11/2026",
+     "status": "Publicado e ratificado (DOU 24/11/2026)",
+     "base": "Despacho Confaz 54/2026; Ato Declaratório Confaz 30/2026",
+     "impacto": "Benefícios de ICMS prorrogados até 2027 condicionados a regras de PIS/Cofins/IPI; Conv. 136 atualiza lista de medicamentos isentos.",
+     "fonte": "https://comsefaz.org.br/novo/?p=16808",
+     "categoria": "ICMS",
+     "setor": "fiscal"
+    },
+    {
+     "titulo": "IN RFB 2.350/2026 altera regras de IRRF sobre remessas a PJ no exterior",
+     "data_publicacao": "17/11/2026",
+     "status": "Vigente",
+     "base": "IN RFB nº 2.350/2026",
+     "impacto": "Revisar retenções em pagamentos a não residentes (dispensa de IRRF em remessas, segundo a fonte).",
+     "fonte": "https://atlaspublico.com.br/noticias/receita-federal-detalha-dispensa-de-irrf-em-remessas-ao-103029",
+     "categoria": "IRPJ",
+     "setor": "fiscal"
+    },
+    {
+     "titulo": "LC 239/2026 preserva a compensação de créditos de PIS/Cofins com a CBS",
+     "data_publicacao": "24/11/2026",
+     "status": "Vigente",
+     "base": "Lei Complementar nº 239/2026",
+     "impacto": "Créditos de PIS/Cofins seguem utilizáveis contra a CBS, fora da nova trava de compensação.",
+     "fonte": "https://www.jota.info/opiniao-e-analise/artigos/lc-239-26-faz-do-credito-tributario-uma-variavel-de-risco",
+     "categoria": "PIS E COFINS",
+     "setor": "fiscal"
+    },
+    {
+     "titulo": "IN RFB 2.351/2026 altera a IN 2.228/2024 (Adicional da CSLL — Pilar Dois)",
+     "data_publicacao": "18/11/2026",
+     "status": "Vigente",
+     "base": "IN RFB nº 2.351/2026",
+     "impacto": "Caráter interpretativo; moeda de apuração do Adicional da CSLL é o Real. Afeta grupos multinacionais grandes.",
+     "fonte": "https://www.lex.com.br/instrucao-normativa-rfb-no-2-351-de-17-de-novembro-de-2026/",
+     "categoria": "CSLL",
+     "setor": "fiscal"
+    },
+    {
+     "titulo": "MP 1.399/2026 fixa as alíquotas do Imposto Seletivo para 2027 (efeitos a partir de 02/02/2027)",
+     "data_publicacao": "04/11/2026",
+     "status": "Vigente (MP pendente de conversão)",
+     "base": "Medida Provisória nº 1.399/2026",
+     "impacto": "Define a carga do IS sobre fumo, bebidas, açucarados e outros a partir de fevereiro/2027.",
+     "fonte": "https://www12.senado.leg.br/noticias/materias/2026/11/05/mp-define-as-aliquotas-do-imposto-seletivo-para-2027",
+     "categoria": "DEMAIS TRIBUTOS",
+     "setor": "fiscal"
+    },
+    {
+     "titulo": "Receita divulga Agenda Tributária de dezembro/2026 (ADE Corat 95/2026)",
+     "data_publicacao": "30/11/2026",
+     "status": "Publicado",
+     "base": "ADE Corat nº 95/2026",
+     "impacto": "Confirma prazos de dezembro (EFD-Contribuições 14/12, EFD-Reinf e DeRE 15/12, DAS 21/12). Data do ato diverge entre fontes (26/11 x 30/11).",
+     "fonte": "https://www.contabeis.com.br/noticias/81276/receita-federal-libera-agenda-tributaria-de-dezembro-de-2026/",
+     "categoria": "OBRIGAÇÕES ACESSÓRIAS E CONTROLE",
+     "setor": "fiscal"
+    },
+    {
+     "titulo": "NFS-e pelo Emissor Nacional obrigatória para ME/EPP do Simples desde 01/11/2026; desistência das opções de 2027 aberta de 03/11 a 20/12",
+     "data_publicacao": "01/11/2026",
+     "status": "Vigente",
+     "base": "Resoluções CGSN nº 191/2026 e nº 194/2026",
+     "impacto": "Emissão de NFS-e só pelo Emissor Nacional; prazo para cancelar opção pelo Simples ou pelo regime regular de IBS/CBS até 20/12.",
+     "fonte": "https://fenacon.org.br/noticias/simples-nacional-nfs-e-nacional-sera-obrigatoria-para-me-e-epp-a-partir-de-1o-de-novembro-de-2026/",
+     "categoria": "SIMPLES NACIONAL",
+     "setor": "fiscal"
+    },
+    {
+     "titulo": "LC 239/2026 (ex-PLP 299) sancionada: acréscimo de presunção do Lucro Presumido passa a 20% sobre receita acima de R$ 5 milhões",
+     "data_publicacao": "24/11/2026",
+     "status": "Vigente (IRPJ a partir de 01/01/2027; CSLL com vigência diferida)",
+     "base": "Lei Complementar nº 239/2026",
+     "impacto": "Maior carga de IRPJ/CSLL em 2027 para empresas do Presumido acima de R$ 5 milhões; exige reavaliação do regime.",
+     "fonte": "https://www.gov.br/planejamento/pt-br/assuntos/noticias/2026/sancionada-nesta-terca-24-11-a-lei-complementar-no-239-2026-que-promove-ajuste-nas-contas-publicas",
+     "categoria": "LUCRO PRESUMIDO",
+     "setor": "fiscal"
+    },
+    {
+     "titulo": "LC 239/2026 autoriza o Executivo a limitar compensações com créditos federais",
+     "data_publicacao": "24/11/2026",
+     "status": "Vigente (depende de ato do Executivo)",
+     "base": "Lei Complementar nº 239/2026",
+     "impacto": "Risco de caixa para empresas que quitam tributos por PER/DCOMP, sobretudo no Lucro Real.",
+     "fonte": "https://www.lex.com.br/lei-complementar-no-239-de-24-de-novembro-de-2026/",
+     "categoria": "LUCRO REAL",
+     "setor": "fiscal"
+    },
+    {
+     "titulo": "Editais de transação abertos: ICMS-BA (PGE, até 18/12), RFB 9 e 10 (até 30/12) e PGFN (até 29/01/2027)",
+     "data_publicacao": "29/10/2026",
+     "status": "Vigente",
+     "base": "Edital de Transação PGE-BA 02/2026; Portaria RFB 742/2026; Editais PGDAU 6, 9 e 10/2026",
+     "impacto": "Janela para regularizar débitos com descontos sobre multas e juros antes do fim do ano.",
+     "fonte": "https://online.crcsp.org.br/portal/noticias/noticia.asp?c=11432",
+     "categoria": "PARCELAMENTOS E NEGOCIAÇÕES",
+     "setor": "fiscal"
+    },
+    {
+     "titulo": "BA: Decreto 24.925/2026 estende até 2032 a regra de prorrogação de incentivos ligada ao Funcep; Portaria SEFAZ-BA 127/2026 fixa percentuais de crédito presumido",
+     "data_publicacao": "25/11/2026",
+     "status": "Vigente",
+     "base": "Decreto BA nº 24.925/2026; Portaria SEFAZ-BA nº 127/2026 (DOE 05/11)",
+     "impacto": "Afeta clientes com incentivos de ICMS na Bahia.",
+     "fonte": "https://atlaspublico.com.br/estados/ba/noticias/bahia-prorroga-ate-2032-efeitos-do-decreto-sobre-deposito-105099",
+     "categoria": "ISENÇÕES E BENEFÍCIOS FISCAIS",
+     "setor": "fiscal"
+    },
+    {
+     "titulo": "LC 239/2026 dobra corte de benefícios federais (20%) e limita créditos presumidos a 80%",
+     "data_publicacao": "24/11/2026",
+     "status": "Vigente (efeitos em 2027)",
+     "base": "Lei Complementar nº 239/2026",
+     "impacto": "Reduz benefícios federais e créditos presumidos a partir de 2027.",
+     "fonte": "https://mrsadvogados.com/lc-no-239-2026-corte-de-beneficios-fiscais-sobe-para-20-e-compensacao-de-creditos-federais-podera-ser-limitada/",
+     "categoria": "ISENÇÕES E BENEFÍCIOS FISCAIS",
+     "setor": "fiscal"
+    }
+   ],
+   "bpo": [
+    {
+     "titulo": "Receita confirma retenção previdenciária de 3,5% para prestadora optante pela CPRB em cessão de mão de obra até 2027 (SC Cosit 219/2026)",
+     "data_publicacao": "10/11/2026",
+     "status": "Vigente",
+     "base": "Solução de Consulta Cosit nº 219/2026",
+     "impacto": "Define se o contas a pagar retém 3,5% ou 11% nas notas de cessão de mão de obra.",
+     "fonte": "https://fenacon.org.br/noticias/receita-esclarece-aliquota-de-retencao-previdenciaria-para-empresas-optantes-pela-cprb/",
+     "categoria": "ALÍQUOTAS E TRIBUTOS QUE AFETAM O FINANCEIRO",
+     "setor": "bpo"
+    },
+    {
+     "titulo": "Circuito Pix do BC esclarece a cobrança híbrida (boleto + Pix), válida a partir de 01/02/2027 (Res. BCB 587/2026)",
+     "data_publicacao": "17/11/2026",
+     "status": "Em vigor a partir de 01/02/2027",
+     "base": "Resolução BCB nº 587/2026",
+     "impacto": "Regras de rejeição de Pix sobre boleto já pago; muda a conciliação de cobranças com QR Code.",
+     "fonte": "https://asbz.com.br/circuito-pix-banco-central-esclarece-as-principais-alteracoes-introduzidas-pela-resolucao-bcb-no-587-2026/",
+     "categoria": "CONCILIAÇÃO BANCÁRIA, PIX E OPEN FINANCE",
+     "setor": "bpo"
+    },
+    {
+     "titulo": "Pix completa 6 anos com recorde diário; Pix por aproximação off-line anunciado sem data",
+     "data_publicacao": "16/11/2026",
+     "status": "Previsto",
+     "base": "Não localizado (anúncio do BC)",
+     "impacto": "Contexto de volume crescente de recebimentos via Pix; sem mudança operacional imediata.",
+     "fonte": "https://mais.opovo.com.br/jornal/economia/2026/11/16/pix-faz-6-anos-com-recorde-de-uso-novos-recursos-e-alerta-contra-golpes.html",
+     "categoria": "CONCILIAÇÃO BANCÁRIA, PIX E OPEN FINANCE",
+     "setor": "bpo"
+    },
+    {
+     "titulo": "Omie anuncia agentes de IA nativos no ERP",
+     "data_publicacao": "23/11/2026",
+     "status": "Previsto",
+     "base": "Não localizado (comunicado à imprensa)",
+     "impacto": "Pode automatizar rotinas de contas a pagar/receber; exige política de permissões e revisão humana.",
+     "fonte": "https://inforchannel.com.br/2026/11/23/omie-lanca-agentes-de-ia-nativos-no-erp-para-automatizar-rotinas-operacionais-das-pmes/",
+     "categoria": "SISTEMAS FINANCEIROS E ERP (OMIE)",
+     "setor": "bpo"
+    },
+    {
+     "titulo": "Open Finance: ferramenta Iniciador Actions para transferências recorrentes entre contas do mesmo titular via Pix",
+     "data_publicacao": "24/11/2026",
+     "status": "Previsto",
+     "base": "Não localizado",
+     "impacto": "Possível automação de repasses e proteção de saldo entre contas dos clientes.",
+     "fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/nova-ferramenta-do-open-finance-automatizara-repasses-entre-bancos",
+     "categoria": "CONCILIAÇÃO BANCÁRIA, PIX E OPEN FINANCE",
+     "setor": "bpo"
+    },
+    {
+     "titulo": "BC apresenta agenda do Pix para 2027 (Pix Automático, indicador de fraude, devolução facilitada)",
+     "data_publicacao": "27/11/2026",
+     "status": "Previsto",
+     "base": "Não localizado (Fórum Pix)",
+     "impacto": "Mudanças futuras em cobrança recorrente e contestação de transações; sem datas.",
+     "fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pix-tera-novas-regras-de-seguranca-e-melhorias-em-2027",
+     "categoria": "CONCILIAÇÃO BANCÁRIA, PIX E OPEN FINANCE",
+     "setor": "bpo"
+    },
+    {
+     "titulo": "Omie passa a registrar a opção pelo Simples Nacional Híbrido nos dados da empresa (só registro)",
+     "data_publicacao": "11/2026 (dia não informado)",
+     "status": "Disponível",
+     "base": "Não localizado (nota de produto)",
+     "impacto": "Cadastro da opção de IBS/CBS no ERP, sem efeito no cálculo.",
+     "fonte": "https://ajuda.omie.com.br/pt-BR/articles/1592470-acessando-e-configurando-os-dados-da-minha-empresa",
+     "categoria": "SISTEMAS FINANCEIROS E ERP (OMIE)",
+     "setor": "bpo"
+    }
+   ],
+   "automacao": [
+    {
+     "titulo": "eSocial: esquemas XSD S-1.3 (até NT 07/2026 rev.) em produção",
+     "data_publicacao": "23/11/2026",
+     "status": "Vigente",
+     "base": "Documentação técnica do eSocial (leiaute S-1.3)",
+     "impacto": "Atualização obrigatória dos sistemas de folha; validação do CPF de dependentes.",
+     "fonte": "https://www.gov.br/esocial/pt-br/documentacao-tecnica",
+     "categoria": "APIS, WEBSERVICES E PLATAFORMAS",
+     "setor": "automacao"
+    },
+    {
+     "titulo": "eSocial publica NT S-1.3 nº 08/2026 (novos códigos de jornada; validações do S-5001)",
+     "data_publicacao": "24/11/2026",
+     "status": "Em vigor a partir de 01/12/2026 (etapas até 14/12/2026)",
+     "base": "Nota Técnica S-1.3 nº 08/2026",
+     "impacto": "Novo leiaute para jornadas e conferência de bases no S-5001.",
+     "fonte": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/nota-tecnica-s-1-3-08-2026.pdf",
+     "categoria": "APIS, WEBSERVICES E PLATAFORMAS",
+     "setor": "automacao"
+    },
+    {
+     "titulo": "NFS-e Nacional: Release 2 da NT 009 em testes; produção prevista para 07/12 (releases 1–3) e 24/12/2026 (Simples)",
+     "data_publicacao": "25/11/2026",
+     "status": "Previsto",
+     "base": "Nota Técnica SE/CGNFS-e nº 009",
+     "impacto": "Mudança de leiaute da NFS-e com campos da reforma tributária; exige atualização de emissores e integrações.",
+     "fonte": "https://www.gov.br/nfse/pt-br/noticias/cgnfs-e-informa-disponibilizado-no-ambiente-de-testes-o-release-2-das-evolucoes-da-nota-tecnica-009",
+     "categoria": "APIS, WEBSERVICES E PLATAFORMAS",
+     "setor": "automacao"
+    },
+    {
+     "titulo": "Omie.G-Click: WhatsApp Oficial via API da Meta e importação de clientes por planilha (BETA)",
+     "data_publicacao": "25/11/2026",
+     "status": "Vigente (recursos em BETA)",
+     "base": "Não localizado (nota de produto)",
+     "impacto": "Automação de comunicação com clientes do escritório.",
+     "fonte": "https://ajuda.omie.com.br/pt-BR/articles/15888214-omie-g-click-novidades-2026",
+     "categoria": "AUTOMAÇÕES EM ESCRITÓRIOS",
+     "setor": "automacao"
+    },
+    {
+     "titulo": "Omie: conector MCP para ChatGPT, Claude e Grok documentado na Central de Ajuda",
+     "data_publicacao": "Não informado (noticiado em 11/2026)",
+     "status": "Disponível",
+     "base": "Não localizado (documentação do fornecedor)",
+     "impacto": "Consulta e operação do ERP por assistentes de IA; exige controle de permissões e LGPD.",
+     "fonte": "https://ajuda.omie.com.br/pt-BR/articles/17173343-conectando-o-omie-a-um-assistente-de-ia-mcp",
+     "categoria": "FERRAMENTAS E TENDÊNCIAS",
+     "setor": "automacao"
+    },
+    {
+     "titulo": "NF-e/NFC-e: NT 2026.007 v1.11 com produção em 16/11/2026 para notas sem IE de contribuinte exclusivo de IBS/CBS",
+     "data_publicacao": "30/10/2026",
+     "status": "Vigente (produção em 16/11/2026, segundo fonte secundária)",
+     "base": "Nota Técnica 2026.007 v1.11",
+     "impacto": "Ajuste de validações em emissores de NF-e/NFC-e.",
+     "fonte": "https://atvi.com.br/blog/nota-tecnica-2026-007-v1-11/",
+     "categoria": "APIS, WEBSERVICES E PLATAFORMAS",
+     "setor": "automacao"
+    }
+   ],
+   "societario": [
+    {
+     "titulo": "Salvador: Prefeitura envia à Câmara pacote fiscal que limita o reajuste do IPTU ao IPCA por mais dois anos",
+     "data_publicacao": "18/11/2026",
+     "status": "Em tramitação (votação prevista para 09/12/2026)",
+     "base": "Não localizado (projeto sem número confirmado; sem lei no DOM)",
+     "impacto": "Se aprovado, o IPTU de 2027 e 2028 não terá aumento real; a Prefeitura diz que a cidade completaria 15 anos sem aumento real do imposto. Não presumir vigência antes da publicação no DOM.",
+     "fonte": "https://www.correio24horas.com.br/salvador/projeto-limita-reajuste-do-iptu-de-salvador-a-inflacao-por-mais-dois-anos-entenda-1126",
+     "categoria": "SALVADOR",
+     "setor": "societario"
+    },
+    {
+     "titulo": "Salvador: pacote de incentivos prevê R$ 150 milhões para a Baixa dos Sapateiros e a Península de Itapagipe, remissão de IPTU/TRSD, ISS de 2% e isenção de ITIV em casos específicos",
+     "data_publicacao": "18/11/2026",
+     "status": "Em tramitação",
+     "base": "Não localizado (projeto do Executivo; sem lei publicada)",
+     "impacto": "Pode beneficiar clientes com imóveis ou obras nas áreas incentivadas; as condições dependem do texto aprovado.",
+     "fonte": "https://www.bnews.com.br/noticias/politica/prefeitura-de-salvador-propoe-pacote-de-incentivos-fiscais-com-beneficios-para-iptu-turismo-e-investimentos.html",
+     "categoria": "SALVADOR",
+     "setor": "societario"
+    },
+    {
+     "titulo": "Salvador: projeto prevê incentivos fiscais para o teleférico (isenção de ISS por até 5 anos), para a Copa do Mundo Feminina de 2027 e isenção de IPTU para imóveis do Minha Casa, Minha Vida (faixa 1)",
+     "data_publicacao": "18/11/2026",
+     "status": "Em tramitação",
+     "base": "Não localizado (projeto do Executivo; sem lei publicada)",
+     "impacto": "Relevante para prestadores de serviço em obras do teleférico e eventos da Copa 2027; aguardar a lei e a regulamentação.",
+     "fonte": "https://www.correio24horas.com.br/salvador/teleferico-de-salvador-e-copa-do-mundo-feminina-tem-incentivos-fiscais-previstos-em-projeto-da-prefeitura-1126",
+     "categoria": "SALVADOR",
+     "setor": "societario"
+    },
+    {
+     "titulo": "ISS/Salvador: Prefeitura comunica atualização da tabela de correlação IBS/CBS para emissão de NFS-e (em produção desde 28/09/2026)",
+     "data_publicacao": "04/11/2026",
+     "status": "Vigente",
+     "base": "Comunicado da Sefaz Salvador (reproduzido pela Legisweb); ato normativo não localizado no DOM",
+     "impacto": "Quem emite NFS-e por sistema próprio ou API em Salvador deve testar a correlação entre subitens da lista de serviços, NBS e códigos do Portal Nacional.",
+     "fonte": "https://legisweb.com.br/noticia/?id=34709",
+     "categoria": "SALVADOR",
+     "setor": "societario"
+    }
+   ],
+   "pessoal": [
+    {
+     "titulo": "Decreto nº 13.173/2026 regulamenta a duração do trabalho e o repouso semanal (EC 141/2026): divisores 210 (42h) e 200 (40h), turnos e 12x36",
+     "data_publicacao": "19/11/2026",
+     "status": "Vigente (efeitos conforme prazos da EC 141/2026)",
+     "base": "Decreto nº 13.173/2026; EC nº 141/2026",
+     "impacto": "Muda o cálculo do salário-hora, horas extras e DSR de todos os mensalistas a partir de 16/12/2026.",
+     "fonte": "https://www.gov.br/casacivil/pt-br/assuntos/noticias/2026/novembro/decreto-regulamenta-novas-regras-sobre-jornada-de-trabalho-e-descanso-semanal-remunerado",
+     "categoria": "LEGISLAÇÃO TRABALHISTA",
+     "setor": "pessoal"
+    },
+    {
+     "titulo": "Portaria MTE nº 2.041/2026: regras complementares do fim da escala 6x1 (repouso coincidente com domingo, salário-hora, banco de horas, negociação coletiva)",
+     "data_publicacao": "23/11/2026",
+     "status": "Vigente (DOU extra de 23/11; retificada em 25/11)",
+     "base": "Portaria MTE nº 2.041, de 19/11/2026",
+     "impacto": "Define como montar as novas escalas e tratar o banco de horas acumulado até 15/12/2026.",
+     "fonte": "https://www.in.gov.br/web/dou/-/portaria-mte-n-2.041-de-19-de-novembro-de-2026-745783275",
+     "categoria": "LEGISLAÇÃO TRABALHISTA",
+     "setor": "pessoal"
+    },
+    {
+     "titulo": "STF: liminar de Dino (ADIs 8.041/8.042) mantém 16/12 e permite 42h em cinco dias de até 8h24 sem acordo; mérito irá ao plenário presencial",
+     "data_publicacao": "17/11/2026",
+     "status": "Em tramitação (liminar vigente)",
+     "base": "Decisões cautelares de 12/11 e 17/11/2026 nas ADIs 8.041/8.042",
+     "impacto": "Dá alternativa de transição às empresas sem acordo coletivo, mas pode mudar no julgamento de mérito.",
+     "fonte": "https://conjur.com.br/2026-nov-17/fim-da-escala-6x1-sera-julgado-diretamente-no-merito-decide-dino/",
+     "categoria": "JURISPRUDÊNCIA TRABALHISTA E PREVIDENCIÁRIA",
+     "setor": "pessoal"
+    },
+    {
+     "titulo": "CNI ajuíza a ADI 8.051 contra o Decreto 13.173 e a Portaria MTE 2.041",
+     "data_publicacao": "24/11/2026",
+     "status": "Em tramitação",
+     "base": "ADI 8.051 (STF)",
+     "impacto": "Questiona salário-hora, DSR, horas extras e compensação; o ajuizamento não suspende as normas.",
+     "fonte": "https://www.congressoemfoco.com.br/noticia/131861/cni-aciona-stf-contra-regulamentacao-do-fim-da-escala-6x1",
+     "categoria": "JURISPRUDÊNCIA TRABALHISTA E PREVIDENCIÁRIA",
+     "setor": "pessoal"
+    },
+    {
+     "titulo": "eSocial: etapa da NT S-1.3 nº 07/2026 em produção em 23/11 (rejeição de S-1210 com CPF de dependente inválido)",
+     "data_publicacao": "23/11/2026",
+     "status": "Vigente desde 23/11/2026",
+     "base": "NT S-1.3 nº 07/2026 (rev. 20/10/2026)",
+     "impacto": "Erros cadastrais de dependentes passam a bloquear o envio dos pagamentos.",
+     "fonte": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/nota-tecnica-s-1-3-07-2026-rev-20-10-2026.pdf",
+     "categoria": "ESOCIAL",
+     "setor": "pessoal"
+    },
+    {
+     "titulo": "TST fixa teses vinculantes: seguro garantia (Tema 318), dispensa de professor (Tema 319) e FGTS em execução (Tema 320)",
+     "data_publicacao": "19/11/2026",
+     "status": "Vigente (precedente vinculante)",
+     "base": "Pleno do TST, sessão virtual encerrada em 19/11/2026",
+     "impacto": "Afeta garantias de execução e o risco de dispensas de professores no início do semestre.",
+     "fonte": "https://www.trt24.jus.br/web/guest/noticias/-/asset_publisher/ND6zpys7a3hM/content/id/1773",
+     "categoria": "JURISPRUDÊNCIA TRABALHISTA E PREVIDENCIÁRIA",
+     "setor": "pessoal"
+    },
+    {
+     "titulo": "Portaria Consolidada MTE nº 2/2026 reúne regras de certificação, comercialização e fiscalização de EPIs e de proteção respiratória",
+     "data_publicacao": "27/11/2026",
+     "status": "Vigente (conforme imprensa; texto oficial não conferido)",
+     "base": "Portaria Consolidada MTE nº 2, de 26/11/2026",
+     "impacto": "Revisão de CAs, entrega de EPI e programas de proteção respiratória.",
+     "fonte": "https://atlaspublico.com.br/noticias/ministerio-do-trabalho-consolida-em-portaria-regras-de-105840",
+     "categoria": "LEGISLAÇÃO TRABALHISTA",
+     "setor": "pessoal"
+    },
+    {
+     "titulo": "Caixa libera consulta ao extrato do FGTS por bancos mediante autorização do trabalhador (Circular Caixa nº 1.108/2026)",
+     "data_publicacao": "10/11/2026",
+     "status": "Vigente (há divergência entre fontes sobre o ato: circular x MP)",
+     "base": "Circular Caixa nº 1.108, de 04/11/2026 (conforme imprensa)",
+     "impacto": "Permite comprovar renda e vínculo pelo FGTS; sem efeito direto na rotina de recolhimento.",
+     "fonte": "https://www.folhape.com.br/economia/trabalhador-podera-autorizar-bancos-a-consultar-extrato-do-fgts/523508/",
+     "categoria": "BENEFÍCIOS",
+     "setor": "pessoal"
+    }
+   ],
+   "rh": [
+    {
+     "titulo": "Novo Caged de outubro/2026: saldo de 3.271 vagas, pior outubro desde 2020",
+     "data_publicacao": "30/11/2026",
+     "status": "Divulgado",
+     "base": "Novo Caged/MTE",
+     "impacto": "Sinal de desaceleração da contratação formal; apenas Serviços e Comércio positivos.",
+     "fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/caged-brasil-cria-32-mil-empregos-de-carteira-assinada-em-outubro",
+     "categoria": "GESTÃO DE PESSOAS E CARREIRA",
+     "setor": "rh"
+    },
+    {
+     "titulo": "PNAD Contínua: desocupação de 5,1% no trimestre até outubro, igual à mínima da série",
+     "data_publicacao": "27/11/2026",
+     "status": "Divulgado",
+     "base": "IBGE – PNAD Contínua",
+     "impacto": "Mercado com pouca mão de obra disponível, o que pressiona retenção e reposição.",
+     "fonte": "https://agenciagov.ebc.com.br/noticias/202611/desemprego-cai-no-pais-e-iguala-menor-patamar-da-serie",
+     "categoria": "GESTÃO DE PESSOAS E CARREIRA",
+     "setor": "rh"
+    },
+    {
+     "titulo": "Novo Caged de setembro/2026: saldo de 121.305 vagas",
+     "data_publicacao": "04/11/2026",
+     "status": "Divulgado",
+     "base": "Novo Caged/MTE",
+     "impacto": "Último mês forte antes da queda de outubro.",
+     "fonte": "https://agenciagov.ebc.com.br/noticias/202611/brasil-gera-121-3-mil-empregos-formais-em-setembro-e-saldo-no-ano-chega-a-1-24-milhao-de-novos-postos-com-carteira-assinada",
+     "categoria": "GESTÃO DE PESSOAS E CARREIRA",
+     "setor": "rh"
+    },
+    {
+     "titulo": "Varejo se reorganiza para a jornada de 42 horas (C&A, GPA, Magalu, Riachuelo)",
+     "data_publicacao": "25/11/2026",
+     "status": "Previsto",
+     "base": "Não localizado (declarações à imprensa)",
+     "impacto": "Referência de mercado para clientes do comércio que ainda montam as escalas 5x2.",
+     "fonte": "https://exame.com/invest/mercados/escala-5x2-agrada-funcionarios-mas-desafia-lojas-e-fabrica-diz-ceo-da-riachuelo/",
+     "categoria": "MOVIMENTOS DE GRANDES EMPRESAS",
+     "setor": "rh"
+    },
+    {
+     "titulo": "Regulamentação do fim da escala 6x1 (Decreto 13.173 e Portaria MTE 2.041) exige rever escalas, folgas e comunicação interna até 16/12",
+     "data_publicacao": "23/11/2026",
+     "status": "Vigente",
+     "base": "Decreto nº 13.173/2026; Portaria MTE nº 2.041/2026",
+     "impacto": "Maior mudança de gestão de jornada do ano para RH e lideranças.",
+     "fonte": "https://www.in.gov.br/web/dou/-/portaria-mte-n-2.041-de-19-de-novembro-de-2026-745783275",
+     "categoria": "LEGISLAÇÃO E COMPLIANCE EM GESTÃO DE PESSOAS",
+     "setor": "rh"
+    },
+    {
+     "titulo": "Temporários de fim de ano: projeção de 530 mil contratos no 4º trimestre (Asserttem), sujeitos à nova jornada a partir de 16/12",
+     "data_publicacao": "18/11/2026",
+     "status": "Previsto",
+     "base": "Não localizado (projeção setorial)",
+     "impacto": "Contratos temporários em curso precisam observar as 42h e os dois repousos.",
+     "fonte": "https://jcam.com.br/noticias/contratacoes-de-fim-de-ano-exigem-planejamento/",
+     "categoria": "GESTÃO DE PESSOAS E CARREIRA",
+     "setor": "rh"
+    }
+   ],
+   "geral": [
+    {
+     "titulo": "LC 239/2026 (ajuste fiscal) sancionada sem vetos: limitação de compensações por ato do Executivo, corte de benefícios fiscais para 20% e aumento do lucro presumido acima de R$ 5 milhões",
+     "data_publicacao": "24/11/2026",
+     "status": "Vigente (efeitos principais a partir de 2027)",
+     "base": "Lei Complementar nº 239/2026",
+     "impacto": "Alto: afeta planejamento 2027 de clientes do lucro presumido, com benefícios fiscais ou créditos a compensar",
+     "fonte": "https://www.camara.leg.br/noticias/1322586-lei-do-ajuste-fiscal-e-sancionada-sem-vetos-e-ja-esta-em-vigor",
+     "categoria": "TRIBUTÁRIO FEDERAL",
+     "setor": "geral"
+    },
+    {
+     "titulo": "CBS 2027: Senado questiona os 11,3% do TCU (CAE pede atas e metodologia em 18/11; IFI entrega estudo em 26/11); prazo de fixação até 15/12",
+     "data_publicacao": "18/11/2026",
+     "status": "Em tramitação",
+     "base": "LC 214/2025; projeto de resolução do Senado",
+     "impacto": "Alto: define a carga da CBS a partir de 01/01/2027",
+     "fonte": "https://cfc.org.br/?p=94549",
+     "categoria": "TRIBUTÁRIO FEDERAL",
+     "setor": "geral"
+    },
+    {
+     "titulo": "Ato Conjunto RFB/CGIBS nº 7/2026 adia a primeira entrega mensal da DeRE para 15/12/2026",
+     "data_publicacao": "13/11/2026",
+     "status": "Vigente",
+     "base": "Ato Conjunto RFB/CGIBS nº 7/2026",
+     "impacto": "Médio: clientes de regimes específicos (financeiro, saúde)",
+     "fonte": "https://fenacon.org.br/?p=56291",
+     "categoria": "OBRIGAÇÕES ACESSÓRIAS E SISTEMAS",
+     "setor": "geral"
+    },
+    {
+     "titulo": "Ato Conjunto RFB/CGIBS nº 8/2026 dispensa CNPJ de produtor rural PF e transportador autônomo não contribuintes de IBS/CBS até 2028",
+     "data_publicacao": "18/11/2026",
+     "status": "Vigente",
+     "base": "Ato Conjunto RFB/CGIBS nº 8/2026",
+     "impacto": "Médio: clientes do agro e transporte",
+     "fonte": "https://www.cgibs.gov.br/upload/arquivos/202611/18223257-ato-conjunto-n-8-2026-dispensa-cnpj-pf-2028-e-tac-assinado-1.pdf",
+     "categoria": "TRIBUTÁRIO FEDERAL",
+     "setor": "geral"
+    },
+    {
+     "titulo": "Receita, CGIBS e CFC orientam mais de 25 mil contadores sobre ausência ou destaque parcial de CBS/IBS nos documentos fiscais",
+     "data_publicacao": "19/11/2026",
+     "status": "Vigente",
+     "base": "Não localizado (ação de orientação)",
+     "impacto": "Alto: revisar configuração de emissão antes da cobrança em 2027",
+     "fonte": "https://cfc.org.br/?p=94620",
+     "categoria": "PROFISSÃO, ÉTICA E MERCADO (CFC, CRC-BA)",
+     "setor": "geral"
+    },
+    {
+     "titulo": "Confaz publica Convênios ICMS 132 a 139/2026; Convênio 133 prorroga benefícios de 26 convênios até 31/12/2027",
+     "data_publicacao": "18/11/2026",
+     "status": "Publicado; efeitos dependem de ratificação nacional",
+     "base": "Convênios ICMS 132 a 139/2026",
+     "impacto": "Médio: benefícios de ICMS em vigor em 2027",
+     "fonte": "https://comsefaz.org.br/novo/?p=16808",
+     "categoria": "TRIBUTÁRIO ESTADUAL E MUNICIPAL",
+     "setor": "geral"
+    },
+    {
+     "titulo": "STJ (Tema 1412) exclui descontos e bonificações de fornecedores da base do PIS/Cofins do varejista",
+     "data_publicacao": "11/11/2026",
+     "status": "Vigente (precedente qualificado)",
+     "base": "STJ, Tema Repetitivo 1412",
+     "impacto": "Médio/alto: varejo no regime não cumulativo",
+     "fonte": "https://www.felsberg.com.br/stj-tema-1412-pis-cofins-descontos-bonificacoes/",
+     "categoria": "JURISPRUDÊNCIA E DECISÕES (STF, STJ, CARF, TRF-1 com efeito prático)",
+     "setor": "geral"
+    },
+    {
+     "titulo": "Resolução CFC 1.807/2026 fixa anuidades, taxas e multas de 2027 (contador R$ 749; técnico R$ 662)",
+     "data_publicacao": "24/11/2026",
+     "status": "Publicada; vigência a partir de 01/01/2027",
+     "base": "Resolução CFC nº 1.807/2026",
+     "impacto": "Baixo/médio: custo de registro do escritório e da equipe",
+     "fonte": "https://www.contabeis.com.br/noticias/81160/cfc-define-anuidades-de-2027-contador-pagara-r-749/",
+     "categoria": "PROFISSÃO, ÉTICA E MERCADO (CFC, CRC-BA)",
+     "setor": "geral"
+    }
+   ],
+   "contabil": [
+    {
+     "titulo": "Consultas públicas da Revisão de Pronunciamentos Técnicos nº 31 (SNC 04/26) e da OCPC 06 (R1) (SNC 05/26), com prazo até 07/12/2026",
+     "data_publicacao": "06/11/2026",
+     "status": "Consulta pública",
+     "base": "Consultas Públicas CVM/SNC 04/26 e 05/26",
+     "impacto": "Alto: alterações com vigência prevista para 2027 (IAS 21, IAS 28, reflexos do CPC 51). Data de abertura confirmada em uma única fonte",
+     "fonte": "https://cfc.org.br/?p=94406",
+     "categoria": "NORMAS CONTÁBEIS",
+     "setor": "contabil"
+    },
+    {
+     "titulo": "Encerradas em 19/11 as audiências do CPC 52 (controladas sem prestação pública de contas) e das Revisões NBC nº 50 a 53 (NBC TA 620, TR 2400, TO 3000, TSC 4400)",
+     "data_publicacao": "19/11/2026",
+     "status": "Consulta pública encerrada; aguardando versão final",
+     "base": "Edital CPC 03/2026; Revisões NBC 50 a 53 (minutas)",
+     "impacto": "Médio: divulgações reduzidas para subsidiárias e normas de asseguração/serviços correlatos",
+     "fonte": "https://cfc.org.br/?p=94262",
+     "categoria": "AUDITORIA, PERÍCIA E NORMAS PROFISSIONAIS",
+     "setor": "contabil"
+    },
+    {
+     "titulo": "LC 239/2026: crédito presumido aproveitado a 80% e compensação limitável por ato do Executivo a partir de 2027",
+     "data_publicacao": "24/11/2026",
+     "status": "Vigente (efeitos a partir de 2027)",
+     "base": "Lei Complementar nº 239/2026",
+     "impacto": "Alto: recuperabilidade de créditos tributários e ativos fiscais diferidos no fechamento de 2026",
+     "fonte": "https://www.klalaw.com.br/lc-239-2026-amplia-corte-de-incentivos-fiscais-em-2027/",
+     "categoria": "ESTIMATIVAS, PROVISÕES E ATIVOS",
+     "setor": "contabil"
+    },
+    {
+     "titulo": "STJ Tema 1412: bonificações e descontos de fornecedores reduzem o custo de aquisição e ficam fora da base do PIS/Cofins",
+     "data_publicacao": "11/11/2026",
+     "status": "Vigente (precedente qualificado)",
+     "base": "STJ, Tema Repetitivo 1412",
+     "impacto": "Médio: mensuração de estoques/custo e eventual crédito a recuperar no varejo",
+     "fonte": "https://www.felsberg.com.br/stj-tema-1412-pis-cofins-descontos-bonificacoes/",
+     "categoria": "DECISÕES COM IMPACTO CONTÁBIL",
+     "setor": "contabil"
+    },
+    {
+     "titulo": "BCB: Instrução Normativa BCB nº 786/2026 altera rubricas contábeis do Cosif (INs 426, 428, 430, 431 e 433/2023); Consulta Pública 130/2026 sobre atualização do Cosif encerrada em 09/11",
+     "data_publicacao": "05/11/2026",
+     "status": "Vigente (IN); consulta encerrada",
+     "base": "IN BCB nº 786/2026; Consulta Pública BCB 130/2026",
+     "impacto": "Baixo para o escritório: só instituições do Cosif. IN confirmada apenas em agregador do DOU",
+     "fonte": "https://atlaspublico.com.br/regulacao/dou/instrucao-normativa-bcb-n-786-de-5-de-novembro-de-2026-906561",
+     "categoria": "REGULADORES DO MERCADO",
+     "setor": "contabil"
+    },
+    {
+     "titulo": "Resolução CFC 1.807/2026: anuidades 2027 e desconto pela adesão ao Domicílio Eletrônico (requerimento até 04/12)",
+     "data_publicacao": "24/11/2026",
+     "status": "Publicada; vigência a partir de 01/01/2027",
+     "base": "Resolução CFC nº 1.807/2026",
+     "impacto": "Baixo/médio",
+     "fonte": "https://www.contabeis.com.br/noticias/81160/cfc-define-anuidades-de-2027-contador-pagara-r-749/",
+     "categoria": "AUDITORIA, PERÍCIA E NORMAS PROFISSIONAIS",
+     "setor": "contabil"
+    }
+   ]
+  },
+  "categorias_fiscal": [
+   "REFORMA TRIBUTÁRIA — IBS, CBS E IS",
+   "ICMS",
+   "IRPJ",
+   "PIS E COFINS",
+   "CSLL",
+   "DEMAIS TRIBUTOS",
+   "OBRIGAÇÕES ACESSÓRIAS E CONTROLE",
+   "SIMPLES NACIONAL",
+   "LUCRO PRESUMIDO",
+   "LUCRO REAL",
+   "PARCELAMENTOS E NEGOCIAÇÕES",
+   "ANISTIAS, REMISSÕES, REFIS E PROGRAMAS ESPECIAIS",
+   "ISENÇÕES E BENEFÍCIOS FISCAIS"
+  ],
+  "revogados": [
+   {
+    "titulo": "Revogado o inciso I do § 1º do art. 11 da IN RFB 2.228/2024 (Adicional da CSLL) pela IN RFB 2.351/2026",
+    "fonte": "https://www.lex.com.br/instrucao-normativa-rfb-no-2-351-de-17-de-novembro-de-2026/",
+    "data": "18/11/2026"
+   },
+   {
+    "titulo": "Acréscimo de 10% na presunção do Lucro Presumido (LC 224/2025) substituído por 20% pela LC 239/2026 (alteração, não revogação expressa)",
+    "fonte": "https://www.barbieriadvogados.com/lc-239-2026-lucro-presumido/",
+    "data": "24/11/2026"
+   },
+   {
+    "titulo": "Encerrada em 30/11/2026 a transição das habilitações e regras de diferimento do ICMS do agro na Bahia (Decreto 24.776/2026); desde 01/12 valem os novos critérios",
+    "fonte": "https://abapa.com.br/noticias/apos-articulacao-da-abapa-governo-da-bahia-restabelece-regras-do-diferimento-do-icms/",
+    "data": "30/11/2026"
+   },
+   {
+    "titulo": "Encerrado em 30/11/2026 o prazo de adesão à transação da AGU/PGF (dívidas com autarquias e fundações)",
+    "fonte": "https://www.gov.br/agu/pt-br/assuntos-1/resolve-dividas-agu/edital/edital-de-transacao-por-adesao-n-04-2026-pgf-agu-dou-imprensa-nacional.pdf",
+    "data": "30/11/2026"
+   }
+  ],
+  "prazos_pendentes": {
+   "obrigacoes": [
+    {
+     "data": "01/12/2026",
+     "setor": "automacao",
+     "titulo": "eSocial: NT S-1.3 nº 08/2026 confirmada no portal — novos códigos de jornada em produção em 01/12 e validações do S-5001 em produção em 14/12/2026",
+     "fonte": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/nota-tecnica-s-1-3-08-2026.pdf"
+    },
+    {
+     "data": "04/12/2026",
+     "setor": "geral",
+     "titulo": "CFC fixa anuidade 2027 (Resolução CFC 1.807/2026): R$ 749 para contadores e desconto de 5% para quem aderiu ao Domicílio Eletrônico, se requerido até 04/12",
+     "fonte": "https://www.contabeis.com.br/noticias/81160/cfc-define-anuidades-de-2027-contador-pagara-r-749/"
+    },
+    {
+     "data": "07/12/2026",
+     "setor": "automacao",
+     "titulo": "NFS-e Nacional: Release 2 da NT 009 em testes desde 24/11; produção dos releases 1 a 3 passa a ser prevista para 07/12 e a do release 4 (Simples Nacional) para 24/12/2026",
+     "fonte": "https://www.gov.br/nfse/pt-br/noticias/cgnfs-e-informa-disponibilizado-no-ambiente-de-testes-o-release-2-das-evolucoes-da-nota-tecnica-009"
+    },
+    {
+     "data": "07/12/2026",
+     "setor": "contabil",
+     "titulo": "CPC 34 (exploração de recursos minerais, correlato à IFRS 6) em audiência pública até 07/12/2026",
+     "fonte": "https://grupocpcon.com/artigos/cpc-34-recursos-minerais"
+    },
+    {
+     "data": "07/12/2026",
+     "setor": "contabil",
+     "titulo": "Encerram em 07/12 as consultas públicas da Revisão CPC nº 31 e da OCPC 06 (R1) — já divulgado em 25/11; volta por urgência",
+     "fonte": "https://cfc.org.br/noticias/cfc-cpc-e-cvm-abrem-consulta-publica-sobre-novas-regras-para-informacoes-financeiras/"
+    },
+    {
+     "data": "09/12/2026",
+     "setor": "fiscal",
+     "titulo": "ICMS-BA regime normal (conta corrente fiscal) — fatos geradores de novembro/2026 vence em 09/12",
+     "fonte": "https://www.contadores.cnt.br/agenda-tributaria/estadual/bahia/2026/10.html"
+    },
+    {
+     "data": "14/12/2026",
+     "setor": "fiscal",
+     "titulo": "EFD-Contribuições — competência outubro/2026 vence em 14/12",
+     "fonte": "https://www.mixvale.com.br/2026/11/30/receita-federal-divulga-agenda-tributaria-de-dezembro-de-2026-com-11-entregas/"
+    },
+    {
+     "data": "14/12/2026",
+     "setor": "pessoal",
+     "titulo": "eSocial: produção restrita em 07/12 e produção em 14/12 da etapa seguinte da NT S-1.3 nº 07/2026",
+     "fonte": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/nota-tecnica-s-1-3-07-2026-rev-20-10-2026.pdf"
+    },
+    {
+     "data": "15/12/2026",
+     "setor": "fiscal",
+     "titulo": "CBS 2027: relator no Senado prevê relatório até 09/12 com recálculo da alíquota e revisão trimestral; prazo final 14 ou 15/12",
+     "fonte": "https://www.contabeis.com.br/noticias/81234/aliquota-da-cbs-relator-preve-recalculo-e-relatorio-ate-9-de-dezembro/"
+    },
+    {
+     "data": "15/12/2026",
+     "setor": "fiscal",
+     "titulo": "DeRE: primeira entrega mensal (competência novembro/2026) vence em 15/12 — confirmada na agenda tributária de dezembro",
+     "fonte": "https://www.contabeis.com.br/noticias/81276/receita-federal-libera-agenda-tributaria-de-dezembro-de-2026/"
+    },
+    {
+     "data": "15/12/2026",
+     "setor": "fiscal",
+     "titulo": "EFD-Reinf — competência novembro/2026 vence em 15/12",
+     "fonte": "https://www.contabeis.com.br/noticias/81276/receita-federal-libera-agenda-tributaria-de-dezembro-de-2026/"
+    },
+    {
+     "data": "15/12/2026",
+     "setor": "pessoal",
+     "titulo": "Jornada de 42h: 15/12 é o último dia para fechar acordo ou convenção coletiva antes da vigência em 16/12; STF ainda sem data para o mérito",
+     "fonte": "https://conjur.com.br/2026-nov-17/fim-da-escala-6x1-sera-julgado-diretamente-no-merito-decide-dino/"
+    },
+    {
+     "data": "15/12/2026",
+     "setor": "pessoal",
+     "titulo": "eSocial: eventos periódicos da competência novembro/2026 até 15/12/2026 (terça-feira)",
+     "fonte": "https://rolmyjuncontabilidade.com.br/financas/obrigacoes-trabalhistas/esocial-prazos/"
+    },
+    {
+     "data": "16/12/2026",
+     "setor": "pessoal",
+     "titulo": "Início da jornada máxima de 42 horas semanais com dois repousos semanais remunerados",
+     "fonte": "https://www.legisweb.com.br/noticia/?id=34578"
+    },
+    {
+     "data": "18/12/2026",
+     "setor": "pessoal",
+     "titulo": "18/12/2026: 2ª parcela do 13º, FGTS Digital, DARF da DCTFWeb (INSS e IRRF) de novembro e DCTFWeb anual do 13º",
+     "fonte": "https://www.gazetasp.com.br/economia/13o-salario-de-2026-tem-primeira-parcela-ate-30-de-novembro-e-segunda-deve-ser-antecipada-para-18-de-dezembro/"
+    },
+    {
+     "data": "18/12/2026",
+     "setor": "fiscal",
+     "titulo": "BA: adesão ao edital de transação de ICMS da PGE/SEFAZ-BA até 18/12/2026",
+     "fonte": "https://www.ba.gov.br/pge/transacao-fiscal"
+    },
+    {
+     "data": "20/12/2026",
+     "setor": "fiscal",
+     "titulo": "Simples Nacional: cancelamento das opções para 2027 (Simples e regime regular de IBS/CBS) até 20/12/2026",
+     "fonte": "https://fenacon.org.br/wp-content/uploads/2026/09/Resolucao-CGSN-no-194-DE-25-DE-setembro-DE-2026-Resolucao-CGSN-no-194-DE-25-DE-setembro-DE-2026-DOU-Imprensa-Naciona.pdf"
+    },
+    {
+     "data": "20/12/2026",
+     "setor": "fiscal",
+     "titulo": "DIRBI — período de apuração outubro/2026",
+     "fonte": "https://fenacon.org.br/?p=56004"
+    },
+    {
+     "data": "21/12/2026",
+     "setor": "fiscal",
+     "titulo": "DAS do Simples Nacional — competência novembro/2026",
+     "fonte": "https://contadores.cnt.br/projetos/25/noticias/tecnicas/2025/12/22/obrigacoes-acessorias-que-vencem-antes-do-natal-e-ano-novo-exigem-atencao-redobrada-em-dezembro-veja-prazos.html"
+    },
+    {
+     "data": "22/12/2026",
+     "setor": "societario",
+     "titulo": "IN DREI/MEMP nº 1/2026: prazo de 180 dias para as Juntas Comerciais adequarem sistemas ao Cadastro Estadual de Empresas termina por volta de 22/12/2026",
+     "fonte": "https://www.gov.br/empresas-e-negocios/pt-br/drei/legislacao/instrucoes-normativas/arquivos-instrucoes-normativas-em-vigor/IN_DREI_MEMP_1_2026_anexo_ajustado.pdf"
+    },
+    {
+     "data": "24/12/2026",
+     "setor": "fiscal",
+     "titulo": "PIS/Pasep e Cofins (cumulativo e não cumulativo) — fatos geradores de novembro/2026",
+     "fonte": "https://normas.receita.fazenda.gov.br/sijut2consulta/"
+    },
+    {
+     "data": "25/12/2026",
+     "setor": "fiscal",
+     "titulo": "EFD ICMS/IPI (Bahia) — referência novembro/2026",
+     "fonte": "https://www.legisweb.com.br/noticia/?id=11891"
+    },
+    {
+     "data": "29/12/2026",
+     "setor": "fiscal",
+     "titulo": "Edital conjunto PGFN/RFB com adesão até 29/12/2026 — número e objeto divergentes",
+     "fonte": "https://atlaspublico.com.br/noticias/pgfn-e-receita-abrem-transacao-para-debitos-de-irrf-de-85852"
+    },
+    {
+     "data": "30/12/2026",
+     "setor": "fiscal",
+     "titulo": "Receita Federal: adesão aos Editais de Transação RFB 9 e 10/2026 prorrogada até 30/12/2026",
+     "fonte": "https://online.crcsp.org.br/portal/noticias/noticia.asp?c=11432"
+    },
+    {
+     "data": "31/12/2026",
+     "setor": "fiscal",
+     "titulo": "DCTFWeb — competência novembro/2026 (último dia útil de dezembro)",
+     "fonte": "https://fenacon.org.br/noticias/contribuintes-ganham-mais-tempo-para-entregar-a-dctfweb/"
+    },
+    {
+     "data": "31/12/2026",
+     "setor": "geral",
+     "titulo": "Educação Profissional Continuada: prazo para cumprir os 40 pontos do PEPC em 2026",
+     "fonte": "https://cfc.org.br/noticias/"
+    },
+    {
+     "data": "31/12/2026",
+     "setor": "pessoal",
+     "titulo": "DCTFWeb mensal da competência novembro/2026: até o último dia útil de dezembro (31/12/2026)",
+     "fonte": "https://www.gov.br/pt-br/servicos/declarar-debitos-e-creditos-tributarios-federais"
+    },
+    {
+     "data": "31/12/2026",
+     "setor": "rh",
+     "titulo": "Previdência complementar: prazo para adaptar regulamentos à Resolução CNPC 50/2022 termina em 31/12/2026",
+     "fonte": "https://www.gov.br/previc/pt-br/acesso-a-informacao-1/institucional/normas/processo-normativo-air-arr-e-consultas-publicas/air/dispensas-de-air-1/resolucao-previc-no-26-de-16-de-dezembro-de-2025.pdf"
+    },
+    {
+     "data": "01/01/2027",
+     "setor": "fiscal",
+     "titulo": "01/01/2027: início da cobrança da CBS, extinção de PIS/Cofins e IBS/CBS no Simples",
+     "fonte": "https://www.machadomeyer.com.br/pt/inteligencia-juridica/publicacoes-ij/tributario-ij/reforma-tributaria-simples-nacional-incorpora-ibs-e-cbs-e-exige-nfs-e-nacional"
+    },
+    {
+     "data": "01/01/2027",
+     "setor": "contabil",
+     "titulo": "CPC 51 (IFRS 18 – Apresentação e Divulgação) obrigatório para companhias abertas a partir de 01/01/2027",
+     "fonte": "https://capitalaberto.com.br/regulacao/2025/12/cvm-edita-normas-sobre-novas-regras-contabeis-relativas-a-ifrs-18"
+    },
+    {
+     "data": "09/01/2027",
+     "setor": "fiscal",
+     "titulo": "ICMS-BA regime normal — fatos geradores de dezembro/2026: dia 9/01/2027 cai em sábado",
+     "fonte": "https://www.contadores.cnt.br/agenda-tributaria/estadual/bahia/2026/10.html"
+    },
+    {
+     "data": "20/01/2027",
+     "setor": "fiscal",
+     "titulo": "DAS do Simples Nacional — competência dezembro/2026: vencimento em 20/01/2027",
+     "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade"
+    },
+    {
+     "data": "25/01/2027",
+     "setor": "fiscal",
+     "titulo": "PIS/Pasep e Cofins — fatos geradores de dezembro/2026 (último período antes da CBS): vencimento previsto em 25/01/2027",
+     "fonte": "https://normas.receita.fazenda.gov.br/sijut2consulta/"
+    },
+    {
+     "data": "29/01/2027",
+     "setor": "fiscal",
+     "titulo": "IRPJ e CSLL — 4º trimestre/2026 (quota única ou 1ª quota) e estimativa de dezembro: vencimento previsto em 29/01/2027",
+     "fonte": "https://normas.receita.fazenda.gov.br/sijut2consulta/"
+    },
+    {
+     "data": "29/01/2027",
+     "setor": "fiscal",
+     "titulo": "DCTFWeb — competência dezembro/2026: vencimento previsto em 29/01/2027",
+     "fonte": "https://fenacon.org.br/noticias/contribuintes-ganham-mais-tempo-para-entregar-a-dctfweb/"
+    },
+    {
+     "data": "29/01/2027",
+     "setor": "fiscal",
+     "titulo": "PGFN: transação do Edital PGDAU 6/2026 (dívidas até R$ 45 milhões) com adesão prorrogada até 29/01/2027",
+     "fonte": "https://www.gov.br/pgfn/pt-br/servicos/orientacoes-contribuintes/acordo-de-transacao/edital-no-6-2026"
+    },
+    {
+     "data": "29/01/2027",
+     "setor": "fiscal",
+     "titulo": "PGFN: Desenrola MEI (Edital PGDAU 9/2026) com adesão prorrogada até 29/01/2027",
+     "fonte": "https://www.gov.br/pgfn/pt-br/servicos/orientacoes-contribuintes/acordo-de-transacao/transacao-por-adesao-destinada-ao-microempreendedor-individual-mei-edital-no-9-2026"
+    }
+   ],
+   "recomendacoes": [
+    {
+     "setor": "pessoal",
+     "texto": "Fechar com cada cliente, até 15/12, a nova escala de 42h (acordo/CCT ou cinco dias de até 8h24), atualizar o divisor na folha e comunicar os empregados."
+    },
+    {
+     "setor": "fiscal",
+     "texto": "Simular para clientes do Lucro Presumido com receita acima de R$ 5 milhões o efeito da LC 239/2026 em 2027 e avaliar o regime antes da opção de janeiro."
+    },
+    {
+     "setor": "fiscal",
+     "texto": "Revisar créditos de PIS/Cofins acumulados antes da migração para a CBS (01/01/2027) e preparar a primeira DeRE (15/12)."
+    },
+    {
+     "setor": "contabil",
+     "texto": "No fechamento de 2026, avaliar o efeito da LC 239/2026 (corte de benefícios e crédito presumido a 80%) sobre ativos fiscais e incentivos reconhecidos."
+    },
+    {
+     "setor": "automacao",
+     "texto": "Confirmar com os fornecedores de sistemas a atualização para a NT 009 da NFS-e (produção prevista em dezembro, com divergência de datas) e para as notas técnicas do eSocial."
+    },
+    {
+     "setor": "geral",
+     "texto": "Conferir o saldo de pontos do PEPC de 2026 dos profissionais obrigados (prazo 31/12)."
+    }
+   ]
+  },
+  "acompanhamento": [
+   {
+    "titulo": "Resolução do Senado sobre a alíquota de referência da CBS 2027 (relatório na CAE previsto até 09/12)",
+    "status": "Em tramitação",
+    "fonte": "https://www.contabeis.com.br/noticias/81234/aliquota-da-cbs-relator-preve-recalculo-e-relatorio-ate-9-de-dezembro/"
+   },
+   {
+    "titulo": "Ato do Executivo que regulamentará a limitação de compensações da LC 239/2026",
+    "status": "Não publicado",
+    "fonte": "https://www.lex.com.br/lei-complementar-no-239-de-24-de-novembro-de-2026/"
+   },
+   {
+    "titulo": "Conversão em lei da MP 1.399/2026 (Imposto Seletivo 2027)",
+    "status": "Em tramitação",
+    "fonte": "https://www12.senado.leg.br/noticias/materias/2026/11/05/mp-define-as-aliquotas-do-imposto-seletivo-para-2027"
+   },
+   {
+    "titulo": "Internalização no RICMS-BA dos Convênios ICMS 132 a 134/2026",
+    "status": "Não verificada",
+    "fonte": "https://sindaspcg.org.br/cad-no-403-26-ref-publicacoes-no-dou-de-24-11-2026/"
+   },
+   {
+    "titulo": "Nota técnica de NF-e/NFC-e com regras de rejeição de IBS/CBS para 01/01/2027",
+    "status": "Não localizada",
+    "fonte": "https://jornalcontabil.com.br/noticia/receita-federal-altera-validacoes-da-nf-e-de-olho-em-2027/"
+   },
+   {
+    "titulo": "Resolução BCB nº 587/2026 — cobrança híbrida boleto + Pix (01/02/2027) e Pix Automático em conta-salário (01/07/2027)",
+    "status": "Em vigor a partir de 01/02/2027",
+    "fonte": "https://asbz.com.br/circuito-pix-banco-central-esclarece-as-principais-alteracoes-introduzidas-pela-resolucao-bcb-no-587-2026/"
+   },
+   {
+    "titulo": "Resolução BCB nº 603/2026 — oferta de crédito na iniciação do Pix (autorização prévia do pagador), vigência 01/07/2027",
+    "status": "Publicada; vigência em 01/07/2027",
+    "fonte": "https://atlaspublico.com.br/regulacao/bcb/resolucao-bcb-603-2026"
+   },
+   {
+    "titulo": "ANPD — revisão do Regulamento de Dosimetria e Aplicação de Sanções (Consulta Pública nº 3/2026)",
+    "status": "Consulta pública",
+    "fonte": "https://www.gov.br/participamaisbrasil/regulamento-de-dosimetria-e-aplicacao-de-sancoes-administrativas"
+   },
+   {
+    "titulo": "Split payment CBS/IBS — ato conjunto RFB/CGIBS com cronograma de adoção facultativa em 2027 ainda não publicado",
+    "status": "Previsto",
+    "fonte": "https://cgibs.gov.br/atos-conjuntos"
+   },
+   {
+    "titulo": "e-CAC — data de encerramento e migração total para o Portal de Serviços (IN RFB 2.320/2026) sem confirmação oficial",
+    "status": "Vigente (transição gradual)",
+    "fonte": "https://souzaokawa.com.br/fim-do-e-cac-portal-de-servicos-sera-a-porta-unica-de-acesso-a-partir-de-2027/"
+   },
+   {
+    "titulo": "Omie — itens 'Planejado' (conciliação com IA, duplicata escritural) e comunicados da Sala de Imprensa com datas de dezembro",
+    "status": "Previsto",
+    "fonte": "https://www.omie.com.br/novidades/"
+   },
+   {
+    "titulo": "Salvador: votação, sanção e publicação no DOM do pacote fiscal (IPTU limitado ao IPCA, incentivos de ISS/ITIV, Renova Baixa dos Sapateiros/Itapagipe); votação prevista para 09/12/2026",
+    "status": "Em tramitação",
+    "fonte": "https://cafecominformacao.com.br/em-reuniao-do-colegio-de-lideres-vereadores-definem-votacoes-para-os-dias-9-e-15-de-dezembro/"
+   },
+   {
+    "titulo": "Salvador e Feira de Santana: calendário e descontos do IPTU/TFF 2027 (não publicados até 01/12/2026)",
+    "status": "Não localizado",
+    "fonte": "https://jornalgrandebahia.com.br/2026/04/sefaz-de-feira-de-santana-amplia-atendimento-e-encerra-prazo-do-iptu-2026-com-20-de-desconto/"
+   },
+   {
+    "titulo": "STF: referendo da cautelar e mérito das ADIs 7.912/7.914 (prazo de aprovação dos lucros de 2025, Lei 15.270/2025)",
+    "status": "Em tramitação (resultado não localizado)",
+    "fonte": "https://noticias.stf.jus.br/postsnoticias/stf-prorroga-prazo-para-aprovacao-de-lucros-e-dividendos-ate-janeiro-de-2026/"
+   },
+   {
+    "titulo": "Reforma do Código Civil (PL 4/2025): a Comissão Temporária do Senado tem prazo até dezembro/2026; votação não localizada",
+    "status": "Em tramitação",
+    "fonte": "https://www25.senado.leg.br/web/atividade/materias/-/materia/166998"
+   },
+   {
+    "titulo": "ITCMD/BA: adequação da lei baiana à progressividade obrigatória (LC 227/2026); alíquotas de doação divergentes entre fontes",
+    "status": "Não localizado (lei estadual nova)",
+    "fonte": "https://jornalgrandebahia.com.br/2026/07/baianos-antecipam-doacao-de-imoveis-antes-de-mudanca-no-itcmd-que-pode-elevar-imposto-em-2027/"
+   },
+   {
+    "titulo": "STF: julgamento de mérito das ADIs 8.041/8.042 (EC 141/2026) no plenário presencial sem data marcada; AGU pediu revogação da liminar",
+    "status": "Em tramitação",
+    "fonte": "https://www.cnnbrasil.com.br/politica/fim-da-escala-6x1-deve-furar-fila-de-julgamentos-no-plenario-do-stf/"
+   },
+   {
+    "titulo": "ADI 8.051 (CNI) contra o Decreto 13.173 e a Portaria MTE 2.041: pedido de suspensão aguarda análise",
+    "status": "Em tramitação",
+    "fonte": "https://www.congressoemfoco.com.br/noticia/131861/cni-aciona-stf-contra-regulamentacao-do-fim-da-escala-6x1"
+   },
+   {
+    "titulo": "Salário mínimo 2027: decreto depende do INPC de novembro (IBGE, dezembro); PLOA prevê R$ 1.741",
+    "status": "Previsto",
+    "fonte": "https://www.congressoemfoco.com.br/noticia/121825/projeto-de-orcamento-de-2027-preve-salario-minimo-de-r-1-741"
+   },
+   {
+    "titulo": "Teto do INSS 2027: projeção de R$ 8.893,39 (PLOA); tabela oficial só após portaria interministerial em janeiro",
+    "status": "Previsto",
+    "fonte": "https://concursosnobrasil.com/beneficios-sociais/2026/11/18/novo-teto-dos-beneficios-do-inss-ja-tem-valor-previsto-para-2027/"
+   },
+   {
+    "titulo": "Pejotização (Tema 1.389/STF): mérito pendente, sem data",
+    "status": "Em tramitação",
+    "fonte": "https://noticias.stf.jus.br/postsnoticias/stf-retira-suspensao-de-processos-sobre-pejotizacao-na-primeira-instancia-e-nos-trts/"
+   },
+   {
+    "titulo": "Resolução do Senado que fixa a alíquota de referência da CBS para 2027 (prazo 15/12; sem decisão vale o cálculo do TCU)",
+    "status": "Em tramitação",
+    "fonte": "https://www12.senado.leg.br/noticias/materias/2026/11/26/ifi-entrega-estudo-sobre-aliquota-da-cbs-para-eduardo-braga"
+   },
+   {
+    "titulo": "STF: proposta de súmula vinculante sobre leis de benefícios fiscais sem estimativa de impacto — plenário virtual de 11 a 18/12",
+    "status": "Em tramitação",
+    "fonte": "https://conjur.com.br/2026-nov-30/stf-vai-analisar-proposta-de-gilmar-para-barrar-pautas-bomba-do-congresso/"
+   },
+   {
+    "titulo": "Regulamentação da LC 239/2026: ato do Executivo que fixará percentuais de limitação das compensações",
+    "status": "Não localizado (aguardando ato)",
+    "fonte": "https://www.camara.leg.br/noticias/1322586-lei-do-ajuste-fiscal-e-sancionada-sem-vetos-e-ja-esta-em-vigor"
+   },
+   {
+    "titulo": "CVM: Tomada Pública de Subsídios ASA/CVM 02/2026 sobre o regime da Resolução CVM 193 (relatórios de sustentabilidade), contribuições até 28/02/2027",
+    "status": "Consulta pública",
+    "fonte": "https://www.gov.br/cvm/pt-br/centrais-de-conteudo/publicacoes/estudos/edital_tps_resolucao_193.pdf"
+   },
+   {
+    "titulo": "Versões finais do CPC 52 (controladas sem prestação pública de contas) e das Revisões NBC 50 a 53",
+    "status": "Consulta pública encerrada; aguardando versão final",
+    "fonte": "https://cfc.org.br/?p=94262"
+   },
+   {
+    "titulo": "Última plenária do CFC de 2026 (9 e 10/12), com entrega do Prêmio Olivio Koliver; possível aprovação de normas",
+    "status": "Previsto",
+    "fonte": "https://cfc.org.br/noticias/cfc-publica-resultado-do-premio-olivio-koliver-e-destaca-pesquisa-sobre-hedge-no-agronegocio/"
+   }
+  ],
+  "cursos": [
+   {
+    "titulo": "Fundamentos da Lei Geral de Proteção de Dados (LGPD) – Enap/EV.G (15h, certificado gratuito)",
+    "data_publicacao": "25/11/2026",
+    "status": "Divulgado em 25/11/2026; inscrição não reverificada em 01/12/2026 — confirmar na página",
+    "base": "Página oficial do curso (conteúdo indexado)",
+    "impacto": "Divulgado em 25/11/2026; continuidade da inscrição não reverificada em 01/12/2026 (limite de buscas atingido). Conferir no link antes de divulgar.",
+    "fonte": "https://www.escolavirtual.gov.br/curso/603",
+    "categoria": "GERAL",
+    "setor": "cursos"
+   },
+   {
+    "titulo": "Reforma Tributária do Consumo – SEFAZ-CE/EV.G, certificação Enap (20h, certificado gratuito)",
+    "data_publicacao": "25/11/2026",
+    "status": "Divulgado em 25/11/2026; inscrição não reverificada em 01/12/2026 — confirmar na página",
+    "base": "Página oficial do curso (conteúdo indexado)",
+    "impacto": "Divulgado em 25/11/2026; continuidade da inscrição não reverificada em 01/12/2026 (limite de buscas atingido). Conferir no link antes de divulgar.",
+    "fonte": "https://www.escolavirtual.gov.br/cursos/reforma-tributaria-do-consumo",
+    "categoria": "FISCAL",
+    "setor": "cursos"
+   },
+   {
+    "titulo": "Controle Financeiro – Fluxo de Caixa para Pessoa Jurídica – Sebrae (3h, certificado gratuito)",
+    "data_publicacao": "25/11/2026",
+    "status": "Divulgado em 25/11/2026; inscrição não reverificada em 01/12/2026 — confirmar na página",
+    "base": "Página oficial do curso (conteúdo indexado)",
+    "impacto": "Divulgado em 25/11/2026; continuidade da inscrição não reverificada em 01/12/2026 (limite de buscas atingido). Conferir no link antes de divulgar.",
+    "fonte": "https://m.sebrae.com.br/sites/PortalSebrae/cursosonline/fluxo-de-caixa-para-pessoa-juridica,9770b8a6a28bb610VgnVCM1000004c00210aRCRD",
+    "categoria": "BPO",
+    "setor": "cursos"
+   },
+   {
+    "titulo": "Gestão Financeira – Sebrae (certificado gratuito; carga horária diverge entre páginas)",
+    "data_publicacao": "25/11/2026",
+    "status": "Divulgado em 25/11/2026; inscrição não reverificada em 01/12/2026 — confirmar na página",
+    "base": "Página oficial do curso (conteúdo indexado)",
+    "impacto": "Divulgado em 25/11/2026; continuidade da inscrição não reverificada em 01/12/2026 (limite de buscas atingido). Conferir no link antes de divulgar.",
+    "fonte": "https://sebrae.com.br/sites/PortalSebrae/cursosonline/gestao-financeira,e059d743ad3a8910VgnVCM1000001b00320aRCRD",
+    "categoria": "BPO",
+    "setor": "cursos"
+   },
+   {
+    "titulo": "Processos Trabalhistas no eSocial – ENIT/MTE (8h, certificado gratuito)",
+    "data_publicacao": "25/11/2026",
+    "status": "Divulgado em 25/11/2026; inscrição não reverificada em 01/12/2026 — confirmar na página",
+    "base": "Página oficial do curso (conteúdo indexado)",
+    "impacto": "Divulgado em 25/11/2026; continuidade da inscrição não reverificada em 01/12/2026 (limite de buscas atingido). Conferir no link antes de divulgar.",
+    "fonte": "https://ead.sit.trabalho.gov.br/course/index.php",
+    "categoria": "PESSOAL",
+    "setor": "cursos"
+   },
+   {
+    "titulo": "Contabilidade pública e conformidade na gestão – Enap/EV.G (10h, certificado gratuito)",
+    "data_publicacao": "25/11/2026",
+    "status": "Divulgado em 25/11/2026; inscrição não reverificada em 01/12/2026 — confirmar na página",
+    "base": "Página oficial do curso (conteúdo indexado)",
+    "impacto": "Divulgado em 25/11/2026; continuidade da inscrição não reverificada em 01/12/2026 (limite de buscas atingido). Conferir no link antes de divulgar.",
+    "fonte": "https://www.escolavirtual.gov.br/curso/480",
+    "categoria": "CONTÁBIL",
+    "setor": "cursos"
+   },
+   {
+    "titulo": "Excel Intermediário – EV.G, certificação Enap (30h, certificado gratuito)",
+    "data_publicacao": "25/11/2026",
+    "status": "Divulgado em 25/11/2026; inscrição não reverificada em 01/12/2026 — confirmar na página",
+    "base": "Página oficial do curso (conteúdo indexado)",
+    "impacto": "Divulgado em 25/11/2026; continuidade da inscrição não reverificada em 01/12/2026 (limite de buscas atingido). Conferir no link antes de divulgar.",
+    "fonte": "https://www.escolavirtual.gov.br/curso/1275",
+    "categoria": "AUTOMAÇÃO",
+    "setor": "cursos"
+   },
+   {
+    "titulo": "Aprendendo com Python – Enap/EV.G (20h, certificado gratuito)",
+    "data_publicacao": "25/11/2026",
+    "status": "Divulgado em 25/11/2026; inscrição não reverificada em 01/12/2026 — confirmar na página",
+    "base": "Página oficial do curso (conteúdo indexado)",
+    "impacto": "Divulgado em 25/11/2026; continuidade da inscrição não reverificada em 01/12/2026 (limite de buscas atingido). Conferir no link antes de divulgar.",
+    "fonte": "https://www.escolavirtual.gov.br/curso/629",
+    "categoria": "AUTOMAÇÃO",
+    "setor": "cursos"
+   },
+   {
+    "titulo": "Gestão de Pessoas – EV.G, certificação Enap (20h, certificado gratuito)",
+    "data_publicacao": "25/11/2026",
+    "status": "Divulgado em 25/11/2026; inscrição não reverificada em 01/12/2026 — confirmar na página",
+    "base": "Página oficial do curso (conteúdo indexado)",
+    "impacto": "Divulgado em 25/11/2026; continuidade da inscrição não reverificada em 01/12/2026 (limite de buscas atingido). Conferir no link antes de divulgar.",
+    "fonte": "https://www.escolavirtual.gov.br/curso/1338",
+    "categoria": "RH",
+    "setor": "cursos"
+   },
+   {
+    "titulo": "Como formalizar seu negócio como microempreendedor individual – Sebrae (4h, certificado gratuito)",
+    "data_publicacao": "25/11/2026",
+    "status": "Divulgado em 25/11/2026; inscrição não reverificada em 01/12/2026 — confirmar na página",
+    "base": "Página oficial do curso (conteúdo indexado)",
+    "impacto": "Divulgado em 25/11/2026; continuidade da inscrição não reverificada em 01/12/2026 (limite de buscas atingido). Conferir no link antes de divulgar.",
+    "fonte": "https://sebrae.com.br/sites/PortalSebrae/cursosonline/como-formalizar-seu-negocio-como-microempreendedor-individual,3180b8a6a28bb610VgnVCM1000004c00210aRCRD",
+    "categoria": "SOCIETÁRIO",
+    "setor": "cursos"
+   }
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara de Notícias",
+    "url": "https://www.camara.leg.br/noticias/1322586-lei-do-ajuste-fiscal-e-sancionada-sem-vetos-e-ja-esta-em-vigor",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Agência Senado",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/11/26/ifi-entrega-estudo-sobre-aliquota-da-cbs-para-eduardo-braga",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Rádio Senado",
+    "url": "https://www12.senado.leg.br/radio/1/noticia/2026/11/26/ifi-analisa-cenarios-para-a-aliquota-da-cbs-e-impacto-das-isencoes-fiscais",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Congresso Nacional — PLP 299/2026",
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176328",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "CFC — posicionamento contra o PLP 299/2026",
+    "url": "https://cfc.org.br/noticias/cfc-e-conselhos-regionais-se-posicionam-contra-aumento-da-carga-tributaria-e-restricoes-a-compensacao-de-tributos/",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "LegisWeb — Resolução CFC 1.807/2026",
+    "url": "https://www.legisweb.com.br/legislacao/?id=504919",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Contábeis — anuidade 2027",
+    "url": "https://www.contabeis.com.br/noticias/81160/cfc-define-anuidades-de-2027-contador-pagara-r-749/",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "ConJur — STF/pautas-bomba",
+    "url": "https://conjur.com.br/2026-nov-30/stf-vai-analisar-proposta-de-gilmar-para-barrar-pautas-bomba-do-congresso/",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Felsberg Advogados — STJ Tema 1412",
+    "url": "https://www.felsberg.com.br/stj-tema-1412-pis-cofins-descontos-bonificacoes/",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Ministério do Planejamento — LC 239/2026",
+    "url": "https://www.gov.br/planejamento/pt-br/assuntos/noticias/2026/sancionada-nesta-terca-24-11-a-lei-complementar-no-239-2026-que-promove-ajuste-nas-contas-publicas",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Agência Senado — MP 1.399/2026",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/11/05/mp-define-as-aliquotas-do-imposto-seletivo-para-2027",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "PGFN — Edital 6/2026",
+    "url": "https://www.gov.br/pgfn/pt-br/servicos/orientacoes-contribuintes/acordo-de-transacao/edital-no-6-2026",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Receita Federal — Normas (Sijut)",
+    "url": "https://normas.receita.fazenda.gov.br/sijut2consulta/",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Receita Federal — Simples Nacional 2027",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "CGIBS — opção Simples x regime regular",
+    "url": "https://www.cgibs.gov.br/embora-os-periodos-sejam-parecidos-tratam-de-escolhas-diferentes-por-isso-e-importante-entender-cada-situacao",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Lex — texto da LC 239/2026",
+    "url": "https://www.lex.com.br/lei-complementar-no-239-de-24-de-novembro-de-2026/",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "JOTA — LC 239",
+    "url": "https://www.jota.info/opiniao-e-analise/artigos/lc-239-26-faz-do-credito-tributario-uma-variavel-de-risco",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Contábeis — alíquota CBS",
+    "url": "https://www.contabeis.com.br/noticias/81234/aliquota-da-cbs-relator-preve-recalculo-e-relatorio-ate-9-de-dezembro/",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Contábeis — agenda dezembro/2026",
+    "url": "https://www.contabeis.com.br/noticias/81276/receita-federal-libera-agenda-tributaria-de-dezembro-de-2026/",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Fenacon — DCTFWeb",
+    "url": "https://fenacon.org.br/noticias/contribuintes-ganham-mais-tempo-para-entregar-a-dctfweb/",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Sindaspcg — DOU 24/11/2026 (AD Confaz 30)",
+    "url": "https://sindaspcg.org.br/cad-no-403-26-ref-publicacoes-no-dou-de-24-11-2026/",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Abapa — diferimento ICMS BA",
+    "url": "https://abapa.com.br/noticias/apos-articulacao-da-abapa-governo-da-bahia-restabelece-regras-do-diferimento-do-icms/",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Atlas Público — Decreto BA 24.925",
+    "url": "https://atlaspublico.com.br/estados/ba/noticias/bahia-prorroga-ate-2032-efeitos-do-decreto-sobre-deposito-105099",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Contadores.cnt — agenda estadual BA",
+    "url": "https://www.contadores.cnt.br/agenda-tributaria/estadual/bahia/2026/10.html",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Mixvale — agenda dezembro",
+    "url": "https://www.mixvale.com.br/2026/11/30/receita-federal-divulga-agenda-tributaria-de-dezembro-de-2026-com-11-entregas/",
+    "verificada_em": "01/12/2026",
+    "nivel": 3
+   },
+   {
+    "nome": "Barbieri Advogados — LC 239",
+    "url": "https://www.barbieriadvogados.com/lc-239-2026-lucro-presumido/",
+    "verificada_em": "01/12/2026",
+    "nivel": 3
+   },
+   {
+    "nome": "MRS Advogados — LC 239",
+    "url": "https://mrsadvogados.com/lc-no-239-2026-corte-de-beneficios-fiscais-sobe-para-20-e-compensacao-de-creditos-federais-podera-ser-limitada/",
+    "verificada_em": "01/12/2026",
+    "nivel": 3
+   },
+   {
+    "nome": "Agência Brasil — Pix terá novas regras de segurança e melhorias em 2027",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pix-tera-novas-regras-de-seguranca-e-melhorias-em-2027",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Omie — Novidades",
+    "url": "https://www.omie.com.br/novidades/",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Central de Ajuda Omie — Novembro 2026",
+    "url": "https://ajuda.omie.com.br/pt-BR/articles/17827079-novembro-2026",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Central de Ajuda Omie — Dados da Minha Empresa",
+    "url": "https://ajuda.omie.com.br/pt-BR/articles/1592470-acessando-e-configurando-os-dados-da-minha-empresa",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Omie — Sala de Imprensa",
+    "url": "https://www.omie.com.br/sala-de-imprensa/",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Fenacon — SC Cosit 219/2026 (retenção 3,5% CPRB)",
+    "url": "https://fenacon.org.br/noticias/receita-esclarece-aliquota-de-retencao-previdenciaria-para-empresas-optantes-pela-cprb/",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Atlas Público — DOU: Solução de Consulta nº 219/2026",
+    "url": "https://atlaspublico.com.br/regulacao/dou/solucao-de-consulta-n-219-de-6-de-novembro-de-2026-906574",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "ASBZ — Circuito Pix: Resolução BCB nº 587/2026",
+    "url": "https://asbz.com.br/circuito-pix-banco-central-esclarece-as-principais-alteracoes-introduzidas-pela-resolucao-bcb-no-587-2026/",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "ConJur – Dino manda julgar fim da escala 6x1 no mérito",
+    "url": "https://conjur.com.br/2026-nov-17/fim-da-escala-6x1-sera-julgado-diretamente-no-merito-decide-dino/",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Congresso em Foco – CNI aciona STF contra regulamentação do fim da 6x1",
+    "url": "https://www.congressoemfoco.com.br/noticia/131861/cni-aciona-stf-contra-regulamentacao-do-fim-da-escala-6x1",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "JOTA – AGU diz ao STF que decreto torna liminar de Dino desnecessária",
+    "url": "https://www.jota.info/trabalho/agu-diz-ao-stf-que-decreto-sobre-fim-da-escala-6x1-torna-liminar-de-dino-desnecessaria",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "CNN Brasil – Fim da 6x1 deve furar fila no plenário do STF",
+    "url": "https://www.cnnbrasil.com.br/politica/fim-da-escala-6x1-deve-furar-fila-de-julgamentos-no-plenario-do-stf/",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Atlas Público – Portaria consolidada de EPIs",
+    "url": "https://atlaspublico.com.br/noticias/ministerio-do-trabalho-consolida-em-portaria-regras-de-105840",
+    "verificada_em": "01/12/2026",
+    "nivel": 3
+   },
+   {
+    "nome": "eSocial – NT S-1.3 nº 07/2026 rev. 20/10/2026",
+    "url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/nota-tecnica-s-1-3-07-2026-rev-20-10-2026.pdf",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Buscador NCM – natureza 4052 (salário-paternidade)",
+    "url": "https://buscadorncm.com.br/esocial/rubrica/4052",
+    "verificada_em": "01/12/2026",
+    "nivel": 3
+   },
+   {
+    "nome": "Legisweb – Governo regulamenta jornada na escala 5x2",
+    "url": "https://www.legisweb.com.br/noticia/?id=34902",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Gazeta SP – 13º salário 2026",
+    "url": "https://www.gazetasp.com.br/economia/13o-salario-de-2026-tem-primeira-parcela-ate-30-de-novembro-e-segunda-deve-ser-antecipada-para-18-de-dezembro/",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Folha PE – Trabalhador poderá autorizar bancos a consultar extrato do FGTS",
+    "url": "https://www.folhape.com.br/economia/trabalhador-podera-autorizar-bancos-a-consultar-extrato-do-fgts/523508/",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "CFC — consulta OCPC 06 (R1)",
+    "url": "https://cfc.org.br/noticias/cfc-cpc-e-cvm-abrem-consulta-publica-sobre-novas-regras-para-informacoes-financeiras/",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "CFC — Revisão CPC 31",
+    "url": "https://cfc.org.br/?p=94406",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "CFC — Conferência Nacional de Perícia Contábil",
+    "url": "https://cfc.org.br/noticias/conheca-a-programacao-da-conferencia-nacional-de-pericia-contabil/",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "CVM — Edital Tomada Pública de Subsídios Res. 193",
+    "url": "https://www.gov.br/cvm/pt-br/centrais-de-conteudo/publicacoes/estudos/edital_tps_resolucao_193.pdf",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "CVM — Resolução CVM 251",
+    "url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol251.html",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "KLA Advogados — LC 239/2026",
+    "url": "https://www.klalaw.com.br/lc-239-2026-amplia-corte-de-incentivos-fiscais-em-2027/",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Grupo CPCon — CPC 34",
+    "url": "https://grupocpcon.com/artigos/cpc-34-recursos-minerais",
+    "verificada_em": "01/12/2026",
+    "nivel": 3
+   },
+   {
+    "nome": "Atlas Público — IN BCB 786/2026",
+    "url": "https://atlaspublico.com.br/regulacao/dou/instrucao-normativa-bcb-n-786-de-5-de-novembro-de-2026-906561",
+    "verificada_em": "01/12/2026",
+    "nivel": 3
+   },
+   {
+    "nome": "Portal Nacional da NFS-e — Release 2 da NT 009",
+    "url": "https://www.gov.br/nfse/pt-br/noticias/cgnfs-e-informa-disponibilizado-no-ambiente-de-testes-o-release-2-das-evolucoes-da-nota-tecnica-009",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Mauro Negruni — cronograma de produção da NT 009",
+    "url": "https://mauronegruni.com.br/2026/11/25/nfse-libera-novas-funcoes-para-testes-de-adequacao-a-reforma-tributaria/",
+    "verificada_em": "01/12/2026",
+    "nivel": 3
+   },
+   {
+    "nome": "Contadores.cnt.br — CGNFS-e informa Release 2",
+    "url": "https://www.contadores.cnt.br/noticias/tecnicas/2026/11/26/cgnfs-e-informa-disponibilizado-no-ambiente-de-testes-o-release-2-das-evolucoes-da-nota-tecnica-009.html",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "eSocial — Nota Técnica S-1.3 nº 08/2026",
+    "url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/nota-tecnica-s-1-3-08-2026.pdf",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Central de Ajuda Omie — Conector MCP",
+    "url": "https://ajuda.omie.com.br/pt-BR/articles/17173343-conectando-o-omie-a-um-assistente-de-ia-mcp",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "ABES — Omie integra ERP a ChatGPT, Claude e Grok",
+    "url": "https://abes.org.br/omie-integra-erp-a-chatgpt-claude-e-grok-para-automatizar-rotinas-de-pmes/",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Biblioteca Digital MJ — Resolução CD/ANPD nº 35/2026",
+    "url": "https://bibliotecadigital.mj.gov.br/handle/1/17860",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Agência Brasil – Caged outubro/2026",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/caged-brasil-cria-32-mil-empregos-de-carteira-assinada-em-outubro",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Agência Gov – 1,26 milhão de empregos de janeiro a outubro",
+    "url": "https://agenciagov.ebc.com.br/noticias/202611/brasil-gera-1-26-milhao-de-empregos-formais-de-janeiro-a-outubro-de-2026",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Agência Gov – PNAD: desemprego iguala menor patamar da série",
+    "url": "https://agenciagov.ebc.com.br/noticias/202611/desemprego-cai-no-pais-e-iguala-menor-patamar-da-serie",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Mix Vale – Desemprego 5,1% no trimestre até outubro",
+    "url": "https://www.mixvale.com.br/2026/11/27/taxa-de-desemprego-cai-para-51-no-trimestre-ate-outubro-no-brasil-e-iguala-minima-historica-do-ibge/",
+    "verificada_em": "01/12/2026",
+    "nivel": 3
+   },
+   {
+    "nome": "Café com Informação – Colégio de Líderes define votações de 9 e 15/12",
+    "url": "https://cafecominformacao.com.br/em-reuniao-do-colegio-de-lideres-vereadores-definem-votacoes-para-os-dias-9-e-15-de-dezembro/",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Correio – Projeto limita reajuste do IPTU de Salvador à inflação por mais dois anos",
+    "url": "https://www.correio24horas.com.br/salvador/projeto-limita-reajuste-do-iptu-de-salvador-a-inflacao-por-mais-dois-anos-entenda-1126",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Correio – Teleférico e Copa do Mundo Feminina têm incentivos fiscais previstos",
+    "url": "https://www.correio24horas.com.br/salvador/teleferico-de-salvador-e-copa-do-mundo-feminina-tem-incentivos-fiscais-previstos-em-projeto-da-prefeitura-1126",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "BNews – Prefeitura de Salvador propõe pacote de incentivos fiscais",
+    "url": "https://www.bnews.com.br/noticias/politica/prefeitura-de-salvador-propoe-pacote-de-incentivos-fiscais-com-beneficios-para-iptu-turismo-e-investimentos.html",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "DREI – IN DREI/MEMP nº 1/2026",
+    "url": "https://www.gov.br/empresas-e-negocios/pt-br/drei/legislacao/instrucoes-normativas/arquivos-instrucoes-normativas-em-vigor/IN_DREI_MEMP_1_2026_anexo_ajustado.pdf",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "JUCEB – Notícias",
+    "url": "https://www.ba.gov.br/juceb/noticias",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Legisweb – ISS/Salvador: atualização da tabela de correlação IBS/CBS",
+    "url": "https://legisweb.com.br/noticia/?id=34709",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Diário Oficial de Feira de Santana",
+    "url": "https://diariooficial.feiradesantana.ba.gov.br/atos/executivo/12IN3WXH050520261740.pdf",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Jornal Grande Bahia – Câmara de Feira aprova isenção para imóveis vinculados a PPPs (nov/2025)",
+    "url": "https://jornalgrandebahia.com.br/2025/11/camara-municipal-aprova-isencao-tributaria-para-imoveis-vinculados-a-ppps-e-amplia-incentivos-fiscais-em-feira-de-santana/",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "STF – Prorrogação do prazo de aprovação de lucros (ADI 7.912)",
+    "url": "https://noticias.stf.jus.br/postsnoticias/stf-prorroga-prazo-para-aprovacao-de-lucros-e-dividendos-ate-janeiro-de-2026/",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Senado – PL 4/2025 (reforma do Código Civil)",
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/166998",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Receita Federal – Atualização das regras cadastrais do CNPJ (IN RFB 2.333/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/julho/receita-federal-atualiza-regras-cadastrais-do-cnpj",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Jornal Grande Bahia – ITCMD na Bahia (alíquotas de doação)",
+    "url": "https://jornalgrandebahia.com.br/2026/07/baianos-antecipam-doacao-de-imoveis-antes-de-mudanca-no-itcmd-que-pode-elevar-imposto-em-2027/",
+    "verificada_em": "01/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "CRCSP — Plataforma de cursos do CFC (EduCont)",
+    "url": "https://online.crcsp.org.br/portal/noticias/noticia.asp?c=11399",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Escola Virtual de Governo — Gestão Tributária Municipal",
+    "url": "https://www.escolavirtual.gov.br/curso/125",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Escola Virtual de Governo — IA para Simplificar o Dia a Dia",
+    "url": "https://www.escolavirtual.gov.br/curso/861",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "EFAPE-SP — Liderança e Gestão de Equipes (EV.G)",
+    "url": "https://efape.educacao.sp.gov.br/acao-formacao/lideranca-e-gestao-de-equipes/",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "FGV Educação Executiva — Introdução à Sociedade Limitada",
+    "url": "https://educacao-executiva.fgv.br/cursos/online/curta-media-duracao-online/introducao-sociedade-limitada",
+    "verificada_em": "01/12/2026",
+    "nivel": 1
+   }
+  ]
+ }
+}
