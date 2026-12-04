@@ -1,0 +1,3159 @@
+{
+ "meta": {
+  "data_execucao": "2026-12-04",
+  "periodo": "01/12/2026 a 04/12/2026",
+  "tipo": "edicao",
+  "logo_base64": "",
+  "eh_sexta": true,
+  "subtitulo": "Edição de sexta-feira, 04/12/2026 · novidades publicadas entre 01/12 e 04/12/2026 · com Resumo da semana",
+  "aviso": "Pesquisa com limitação técnica nesta edição: as páginas oficiais (gov.br, cfc.org.br, Omie, SEFAZ e prefeituras) não puderam ser abertas a partir do ambiente, e a verificação foi feita pelo conteúdo indexado nos resultados de busca. O mínimo de buscas por setor não foi atingido em todos os setores (192 buscas no total). Categorias 'sem novidades' podem refletir falta de cobertura. Confirme no órgão oficial antes de agir; veja 'Limitações desta edição'."
+ },
+ "setores": {
+  "geral": {
+   "categorias": [
+    {
+     "nome": "TRIBUTÁRIO FEDERAL",
+     "eventos": [
+      "ger-1204-01"
+     ]
+    },
+    {
+     "nome": "TRIBUTÁRIO ESTADUAL E MUNICIPAL",
+     "eventos": [
+      "ger-1204-02"
+     ]
+    },
+    {
+     "nome": "TRABALHISTA E PREVIDENCIÁRIO",
+     "eventos": []
+    },
+    {
+     "nome": "NORMAS CONTÁBEIS",
+     "eventos": []
+    },
+    {
+     "nome": "OBRIGAÇÕES ACESSÓRIAS E SISTEMAS",
+     "eventos": [
+      "ger-1204-04"
+     ]
+    },
+    {
+     "nome": "PARCELAMENTOS, NEGOCIAÇÕES E PROGRAMAS",
+     "eventos": []
+    },
+    {
+     "nome": "JURISPRUDÊNCIA E DECISÕES",
+     "eventos": [
+      "ger-1204-03"
+     ]
+    },
+    {
+     "nome": "PROFISSÃO, ÉTICA E MERCADO",
+     "eventos": []
+    }
+   ]
+  },
+  "fiscal": {
+   "categorias": [
+    {
+     "nome": "REFORMA TRIBUTÁRIA — IBS, CBS E IS",
+     "eventos": [
+      "fis-1204-01",
+      "fis-1204-02",
+      "fis-1204-03",
+      "fis-1204-04"
+     ]
+    },
+    {
+     "nome": "ICMS",
+     "eventos": [
+      "fis-1204-06"
+     ]
+    },
+    {
+     "nome": "IRPJ",
+     "eventos": [
+      "fis-1204-07"
+     ]
+    },
+    {
+     "nome": "PIS E COFINS",
+     "eventos": []
+    },
+    {
+     "nome": "CSLL",
+     "eventos": []
+    },
+    {
+     "nome": "DEMAIS TRIBUTOS",
+     "eventos": [
+      "fis-1204-05"
+     ]
+    },
+    {
+     "nome": "OBRIGAÇÕES ACESSÓRIAS E CONTROLE",
+     "eventos": [
+      "fis-1204-08"
+     ]
+    },
+    {
+     "nome": "SIMPLES NACIONAL",
+     "eventos": [
+      "fis-1204-09"
+     ]
+    },
+    {
+     "nome": "LUCRO PRESUMIDO",
+     "eventos": []
+    },
+    {
+     "nome": "LUCRO REAL",
+     "eventos": []
+    },
+    {
+     "nome": "PARCELAMENTOS E NEGOCIAÇÕES",
+     "eventos": [
+      "fis-1204-10",
+      "fis-1204-11"
+     ]
+    },
+    {
+     "nome": "ANISTIAS, REMISSÕES, REFIS E PROGRAMAS ESPECIAIS",
+     "eventos": [
+      "fis-1204-12"
+     ]
+    },
+    {
+     "nome": "ISENÇÕES E BENEFÍCIOS FISCAIS",
+     "eventos": []
+    }
+   ]
+  },
+  "bpo": {
+   "categorias": [
+    {
+     "nome": "SISTEMAS FINANCEIROS E ERP (OMIE)",
+     "eventos": []
+    },
+    {
+     "nome": "ROTINAS DE CONTAS A PAGAR E A RECEBER",
+     "eventos": []
+    },
+    {
+     "nome": "CONCILIAÇÃO BANCÁRIA, PIX E OPEN FINANCE",
+     "eventos": []
+    },
+    {
+     "nome": "TECNOLOGIA E AUTOMAÇÃO PARA BPO",
+     "eventos": []
+    },
+    {
+     "nome": "ALÍQUOTAS E TRIBUTOS QUE AFETAM O FINANCEIRO",
+     "eventos": []
+    },
+    {
+     "nome": "OBRIGAÇÕES DOS CLIENTES COM IMPACTO NA OPERAÇÃO",
+     "eventos": [
+      "bpo-1204-01"
+     ]
+    },
+    {
+     "nome": "CONTRATOS E RELAÇÃO COM TERCEIROS",
+     "eventos": []
+    }
+   ]
+  },
+  "pessoal": {
+   "categorias": [
+    {
+     "nome": "LEGISLAÇÃO TRABALHISTA",
+     "eventos": [
+      "pes-1204-01"
+     ]
+    },
+    {
+     "nome": "ESOCIAL",
+     "eventos": [
+      "pes-1204-03"
+     ]
+    },
+    {
+     "nome": "ENCARGOS E CONTRIBUIÇÕES",
+     "eventos": []
+    },
+    {
+     "nome": "IMPOSTO DE RENDA RETIDO NA FONTE",
+     "eventos": []
+    },
+    {
+     "nome": "BENEFÍCIOS",
+     "eventos": []
+    },
+    {
+     "nome": "CONVENÇÕES COLETIVAS E SINDICATOS",
+     "eventos": []
+    },
+    {
+     "nome": "DESONERAÇÃO E REFORMA TRIBUTÁRIA NA FOLHA",
+     "eventos": []
+    },
+    {
+     "nome": "JURISPRUDÊNCIA TRABALHISTA E PREVIDENCIÁRIA",
+     "eventos": [
+      "pes-1204-02"
+     ]
+    },
+    {
+     "nome": "PRAZOS E OBRIGAÇÕES DA FOLHA",
+     "eventos": []
+    }
+   ]
+  },
+  "contabil": {
+   "categorias": [
+    {
+     "nome": "NORMAS CONTÁBEIS",
+     "eventos": [
+      "cont-1204-01",
+      "cont-1204-03"
+     ]
+    },
+    {
+     "nome": "ORIENTAÇÕES E COMUNICADOS TÉCNICOS",
+     "eventos": []
+    },
+    {
+     "nome": "DEMONSTRAÇÕES FINANCEIRAS E NOTAS EXPLICATIVAS",
+     "eventos": []
+    },
+    {
+     "nome": "ESCRITURAÇÃO DIGITAL",
+     "eventos": []
+    },
+    {
+     "nome": "AUDITORIA, PERÍCIA E NORMAS PROFISSIONAIS",
+     "eventos": []
+    },
+    {
+     "nome": "REGULADORES DO MERCADO",
+     "eventos": [
+      "cont-1204-02"
+     ]
+    },
+    {
+     "nome": "ESTIMATIVAS, PROVISÕES E ATIVOS",
+     "eventos": []
+    },
+    {
+     "nome": "SUSTENTABILIDADE E RELATÓRIOS",
+     "eventos": []
+    },
+    {
+     "nome": "DECISÕES COM IMPACTO CONTÁBIL",
+     "eventos": []
+    }
+   ]
+  },
+  "automacao": {
+   "categorias": [
+    {
+     "nome": "AUTOMAÇÕES EM ESCRITÓRIOS",
+     "eventos": []
+    },
+    {
+     "nome": "APIS, WEBSERVICES E PLATAFORMAS",
+     "eventos": [
+      "aut-1204-01"
+     ]
+    },
+    {
+     "nome": "SEGURANÇA DA INFORMAÇÃO E LGPD",
+     "eventos": [
+      "aut-1204-03"
+     ]
+    },
+    {
+     "nome": "GOVERNO DIGITAL",
+     "eventos": [
+      "aut-1204-02"
+     ]
+    },
+    {
+     "nome": "FERRAMENTAS E TENDÊNCIAS",
+     "eventos": []
+    }
+   ]
+  },
+  "rh": {
+   "categorias": [
+    {
+     "nome": "GESTÃO DE PESSOAS E CARREIRA",
+     "eventos": []
+    },
+    {
+     "nome": "BENEFÍCIOS NO MERCADO",
+     "eventos": []
+    },
+    {
+     "nome": "CLIMA, CULTURA E ENGAJAMENTO",
+     "eventos": []
+    },
+    {
+     "nome": "MOVIMENTOS DE GRANDES EMPRESAS",
+     "eventos": [
+      "rh-1204-01",
+      "rh-1204-02"
+     ]
+    },
+    {
+     "nome": "AUTOMAÇÃO E TECNOLOGIA EM RH",
+     "eventos": [
+      "rh-1204-03"
+     ]
+    },
+    {
+     "nome": "LEGISLAÇÃO E COMPLIANCE EM GESTÃO DE PESSOAS",
+     "eventos": []
+    },
+    {
+     "nome": "DATAS, EVENTOS E MOTIVAÇÃO",
+     "eventos": [
+      "rh-1204-04",
+      "rh-1204-05"
+     ]
+    }
+   ]
+  },
+  "societario": {
+   "categorias": [
+    {
+     "nome": "ALTERAÇÕES CONTRATUAIS E REGISTRO",
+     "eventos": []
+    },
+    {
+     "nome": "ABERTURA, ALTERAÇÃO E BAIXA DE EMPRESAS",
+     "eventos": []
+    },
+    {
+     "nome": "GOVERNANÇA E SOCIEDADES",
+     "eventos": []
+    },
+    {
+     "nome": "FEIRA DE SANTANA",
+     "eventos": [
+      "soc-1204-01"
+     ]
+    },
+    {
+     "nome": "SALVADOR",
+     "eventos": [
+      "soc-1204-02"
+     ]
+    },
+    {
+     "nome": "ITCMD, ITBI E OPERAÇÕES SOCIETÁRIAS",
+     "eventos": []
+    },
+    {
+     "nome": "DISTRIBUIÇÃO DE LUCROS E PRÓ-LABORE",
+     "eventos": []
+    }
+   ]
+  },
+  "cursos": {
+   "categorias": [
+    {
+     "nome": "GERAL",
+     "eventos": [
+      "cur-1204-01",
+      "cur-1204-02"
+     ]
+    },
+    {
+     "nome": "FISCAL",
+     "eventos": [
+      "cur-1204-03",
+      "cur-1204-04"
+     ]
+    },
+    {
+     "nome": "BPO",
+     "eventos": [
+      "cur-1204-05",
+      "cur-1204-06"
+     ]
+    },
+    {
+     "nome": "PESSOAL",
+     "eventos": [
+      "cur-1204-07",
+      "cur-1204-08"
+     ]
+    },
+    {
+     "nome": "CONTÁBIL",
+     "eventos": [
+      "cur-1204-09"
+     ]
+    },
+    {
+     "nome": "AUTOMAÇÃO",
+     "eventos": [
+      "cur-1204-10"
+     ]
+    },
+    {
+     "nome": "RH",
+     "eventos": [
+      "cur-1204-11"
+     ]
+    },
+    {
+     "nome": "SOCIETÁRIO",
+     "eventos": [
+      "cur-1204-12"
+     ]
+    }
+   ]
+  }
+ },
+ "eventos": [
+  {
+   "setor": "fiscal",
+   "tipo": "noticia",
+   "data": "2026-12-02",
+   "status": "Vigente (alguns dispositivos a partir de 01/01/2027 e 01/01/2029)",
+   "prazo": "Não se aplica",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": true,
+   "regime": "Todos",
+   "alerta_janela": "novidade",
+   "titulo": "Regulamentos da CBS e do IBS mudam: Decreto 13.194/2026 e Resolução CGIBS 23/2026 alteram cerca de 80 artigos cada",
+   "categoria": "REFORMA TRIBUTÁRIA — IBS, CBS E IS",
+   "informacoes": "Publicados em 02/12/2026 (Decreto em edição extra do DOU), alteram o Regulamento da CBS (Decreto 12.955/2026) e o do IBS (Resolução CGIBS 6/2026), de forma alinhada: pagamento antecipado, documentos fiscais e correção de notas, brindes e doações, créditos, serviços financeiros, imóveis/loteamentos em curso em 31/12/2026 e ZFM. A maior parte vale desde a publicação; parte dos artigos do IBS vale a partir de 01/01/2027 e outros de 01/01/2029. Número exato de artigos alterados varia entre as fontes.",
+   "acao": "Revisar parametrizações de ERP e emissão (brindes, doações, adiantamentos, devoluções/correções) e créditos de CBS/IBS antes de 01/01/2027, à luz do texto consolidado.",
+   "data_publicacao": "02/12/2026",
+   "publico": "Todas as empresas contribuintes de CBS/IBS; construção civil, imobiliário, financeiro, agro",
+   "base": "Decreto nº 13.194/2026; Resolução CGIBS nº 23/2026",
+   "fonte": "https://fenacon.org.br/noticias/governo-publica-alteracoes-nos-regulamentos-do-ibs-e-da-cbs/",
+   "fonte_nome": "Fenacon (resumo); texto em LegisWeb: https://www.legisweb.com.br/legislacao/?id=505480",
+   "id": "fis-1204-01"
+  },
+  {
+   "setor": "fiscal",
+   "tipo": "noticia",
+   "data": "2026-12-02",
+   "status": "Vigente até 31/12/2027",
+   "prazo": "Não se aplica",
+   "confiabilidade": "Alta",
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": false,
+   "regime": "Todos",
+   "alerta_janela": "novidade",
+   "titulo": "Ato Conjunto RFB/CGIBS 9/2026 regulamenta o Programa Nacional de Conformidade Tributária para 2027 (proteção contra multa por interpretação de boa-fé)",
+   "categoria": "REFORMA TRIBUTÁRIA — IBS, CBS E IS",
+   "informacoes": "Assinado em 01/12 e publicado em 02/12/2026, o ato rege o PNCT do IBS/CBS em 2027: contribuinte que adotar interpretação razoável e tecnicamente fundamentada, cumprindo requisitos de boa-fé, não é penalizado por divergências em obrigações acessórias e pode autorregularizar. Adesão automática (salvo opção contrária); é possível indicar profissional com CRC para receber comunicações. Sucede o Ato Conjunto 5/2026 (PNCT de 2026).",
+   "acao": "Indicar o contador responsável no programa e documentar (memória técnica) as interpretações adotadas em 2027 para usufruir da proteção.",
+   "data_publicacao": "02/12/2026",
+   "publico": "Contribuintes de IBS/CBS e escritórios contábeis",
+   "base": "Ato Conjunto RFB/CGIBS nº 9, de 01/12/2026",
+   "fonte": "https://cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf",
+   "fonte_nome": "CGIBS (texto do ato)",
+   "id": "fis-1204-02"
+  },
+  {
+   "setor": "fiscal",
+   "tipo": "prazo",
+   "data": "2026-12-15",
+   "status": "Prorrogado (decisão judicial)",
+   "prazo": "15/12/2026",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": true,
+   "regime": "Cooperativas",
+   "alerta_janela": "calendario",
+   "titulo": "Cooperativas: opção pelo regime específico de IBS/CBS para 2027 vai até 15/12 (não 30/11, como aparece no sistema)",
+   "categoria": "REFORMA TRIBUTÁRIA — IBS, CBS E IS",
+   "informacoes": "Receita Federal e CGIBS informaram que, por decisão judicial, o prazo para as cooperativas optarem pelo regime específico vale até 15/12/2026, embora a versão 2 do sistema da CBS mostre 30/11. A opção é feita no Portal de Serviços da Receita e exige o envio da lista de associados (identificação e data de admissão); só registrar a opção não basta. Já há 5.173 opções e 4.802 listagens.",
+   "acao": "Cooperativas clientes: confirmar opção e envio da listagem de associados até 15/12/2026.",
+   "data_publicacao": "03/12/2026",
+   "publico": "Cooperativas",
+   "base": "LC 214/2025; Decreto 12.955/2026; Resolução CGIBS 6/2026; comunicado conjunto RFB/CGIBS",
+   "fonte": "https://fenacon.org.br/reforma-tributaria/receita-federal-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs/",
+   "fonte_nome": "Fenacon (reproduz comunicado RFB/CGIBS)",
+   "id": "fis-1204-03"
+  },
+  {
+   "setor": "fiscal",
+   "tipo": "noticia",
+   "data": "2026-12-02",
+   "status": "Em tramitação",
+   "prazo": "Não se aplica",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": false,
+   "regime": "Todos",
+   "alerta_janela": "novidade",
+   "titulo": "STF: Toffoli pede informações em 5 dias sobre ação de CNA, CNC e CNT para adiar a etapa de 2027 da reforma (ADI 8053)",
+   "categoria": "REFORMA TRIBUTÁRIA — IBS, CBS E IS",
+   "informacoes": "As confederações apontam 13 pendências de regulamentação e pedem adiar a fase que começa em 01/01/2027, mantendo a transição atual. O relator, ministro Dias Toffoli, deu 5 dias corridos para manifestação de governo e Congresso e depois 3 dias para AGU e PGR, sem decidir a cautelar. Nada muda por ora: o cronograma de 01/01/2027 segue valendo.",
+   "acao": "Manter a preparação para CBS em 01/01/2027; acompanhar eventual decisão cautelar.",
+   "data_publicacao": "02/12/2026",
+   "publico": "Todas as empresas",
+   "base": "ADI 8053 (STF) — despacho do relator",
+   "fonte": "https://atlaspublico.com.br/stf/noticias/toffoli-pede-informacoes-em-cinco-dias-sobre-acao-que-quer-107391",
+   "fonte_nome": "Atlas Público / Correio Braziliense",
+   "id": "fis-1204-04"
+  },
+  {
+   "setor": "fiscal",
+   "tipo": "noticia",
+   "data": "2026-12-02",
+   "status": "Em tramitação",
+   "prazo": "Não se aplica",
+   "confiabilidade": "Alta",
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": false,
+   "regime": "Todos",
+   "alerta_janela": "novidade",
+   "titulo": "Imposto Seletivo: instalada a comissão mista da MP 1.399/2026; relator é o deputado Reginaldo Lopes",
+   "categoria": "DEMAIS TRIBUTOS",
+   "informacoes": "Fato novo no acompanhamento: a comissão mista foi instalada em 02/12/2026, com a senadora Eliziane Gama na presidência e Reginaldo Lopes (PT-MG) como relator; a votação do parecer é esperada para a semana seguinte (não confirmada). São 179 emendas; a MP tranca a pauta a partir de 19/12/2026 e vale até 12/02/2027. Divergência entre fontes quanto ao partido da presidente, confirmar no órgão oficial.",
+   "acao": "Clientes de bebidas, fumo, veículos e minerais: acompanhar o parecer, que pode alterar as alíquotas do IS de 2027.",
+   "data_publicacao": "02/12/2026",
+   "publico": "Fabricantes/importadores de bens sujeitos ao IS",
+   "base": "MP nº 1.399/2026",
+   "fonte": "https://www12.senado.leg.br/noticias/materias/2026/12/02/congresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027",
+   "fonte_nome": "Agência Senado",
+   "id": "fis-1204-05"
+  },
+  {
+   "setor": "fiscal",
+   "tipo": "noticia",
+   "data": "2026-12-01",
+   "status": "Vigente",
+   "prazo": "Não se aplica",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": true,
+   "regime": "Todos",
+   "alerta_janela": "novidade",
+   "titulo": "BA: Decreto 24.931/2026 prorroga até 31/01/2027 hipóteses de diferimento do ICMS para quem já tem habilitação",
+   "categoria": "ICMS",
+   "informacoes": "Corrige a informação da edição de 01/12 (sem prorrogação localizada): o Decreto 24.931, de 30/11/2026 (DOE de 01/12), mantém até 31/01/2027, nas redações vigentes em 31/08/2026, os incisos I, V e VI do art. 286 do RICMS-BA (ex.: saídas internas de produtos agrícolas in natura, como cacau em amêndoas) para contribuintes com habilitação vinculada a esses incisos. A prorrogação não é automática para todos e não afasta as exigências de credenciamento do Decreto 24.776/2026.",
+   "acao": "Conferir habilitações de diferimento dos clientes do agro/atacado e planejar o credenciamento pelos novos critérios até 31/01/2027.",
+   "data_publicacao": "01/12/2026",
+   "publico": "Produtores, cooperativas e atacadistas do agro na Bahia",
+   "base": "Decreto BA nº 24.931/2026",
+   "fonte": "https://taxesbrasil.com.br/boletins-diarios/decreto-n-24-931-de-30-de-novembro-de-2026/",
+   "fonte_nome": "TaxesBrasil (texto do decreto) / Cacau & Chocolate",
+   "id": "fis-1204-06"
+  },
+  {
+   "setor": "fiscal",
+   "tipo": "prazo",
+   "data": "2026-12-09",
+   "status": "Consulta pública",
+   "prazo": "09/12/2026",
+   "confiabilidade": "Alta",
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": false,
+   "regime": "Lucro Real, Lucro Presumido",
+   "alerta_janela": "calendario",
+   "titulo": "Consulta pública da minuta de IN sobre tributação mínima das altas rendas e dividendos recebe contribuições até 09/12",
+   "categoria": "IRPJ",
+   "informacoes": "Aberta em 27/11/2026 pela Receita, a minuta regulamenta o imposto mínimo para quem tem rendimentos acima de R$ 600 mil/ano, o redutor sobre dividendos, a retenção de 10% sobre lucros e dividendos remetidos ao exterior e o tratamento dos lucros até 2025 aprovados até 31/01/2026. É minuta, ainda não está em vigor.",
+   "acao": "Se houver interesse dos clientes (sócios com dividendos altos), enviar contribuições até 09/12 e simular o redutor para 2027.",
+   "data_publicacao": "27/11/2026",
+   "publico": "PJ que distribuem lucros; sócios PF de alta renda; beneficiários no exterior",
+   "base": "Minuta de IN RFB em consulta pública (Lei 15.270/2025)",
+   "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos",
+   "fonte_nome": "Receita Federal",
+   "id": "fis-1204-07"
+  },
+  {
+   "setor": "fiscal",
+   "tipo": "noticia",
+   "data": "2026-12-04",
+   "status": "Vigente",
+   "prazo": "15/12/2026",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": true,
+   "regime": "Regimes específicos de IBS/CBS",
+   "alerta_janela": "novidade",
+   "titulo": "DeRE: produção beta passa a receber eventos mensais hoje (04/12); entrega de novembro vence em 15/12",
+   "categoria": "OBRIGAÇÕES ACESSÓRIAS E CONTROLE",
+   "informacoes": "Fato do dia: Receita e CGIBS informaram que, a partir das 9h de 04/12/2026, o ambiente de produção beta da Declaração de Regimes Específicos recebe os eventos periódicos mensais, permitindo transmitir novembro/2026 até 15/12. Os eventos de tabela (D-1001, D-1011) devem ser enviados e validados antes, e o dia 15 não é prorrogado em fim de semana ou feriado.",
+   "acao": "Clientes de regimes específicos (financeiras, planos de saúde, prognósticos): transmitir eventos de tabela e mensais de novembro antes de 15/12.",
+   "data_publicacao": "04/12/2026",
+   "publico": "Contribuintes de regimes específicos de IBS/CBS",
+   "base": "Ato Conjunto RFB/CGIBS 7/2026 (prazo); comunicado RFB/CGIBS",
+   "fonte": "https://fenacon.org.br/reforma-tributaria/dere-ambiente-de-producao-beta-comeca-a-receber-eventos-mensais-nesta-sexta-feira-4/",
+   "fonte_nome": "Fenacon (comunicado RFB/CGIBS)",
+   "id": "fis-1204-08"
+  },
+  {
+   "setor": "fiscal",
+   "tipo": "noticia",
+   "data": "2026-12-03",
+   "status": "Vigente",
+   "prazo": "Não se aplica",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": false,
+   "regime": "Simples Nacional",
+   "alerta_janela": "novidade",
+   "titulo": "Simples Nacional: novos regulamentos reforçam que quem recebeu ressarcimento de IBS/CBS não pode voltar a recolhê-los no DAS",
+   "categoria": "SIMPLES NACIONAL",
+   "informacoes": "Segundo a cobertura do Decreto 13.194/2026 e da Resolução CGIBS 23/2026, o optante que recebeu ressarcimento de créditos de IBS/CBS no ano corrente ou anterior não pode deixar o regime regular desses tributos (regra já prevista no art. 41, § 5º, da LC 214/2025 e na Resolução CGSN 190/2026). Divergência entre fontes quanto ao alcance temporal, confirmar no órgão oficial.",
+   "acao": "Antes de pedir ressarcimento de IBS/CBS para cliente do Simples 'híbrido', avaliar o travamento no regime regular nos anos seguintes.",
+   "data_publicacao": "03/12/2026",
+   "publico": "ME/EPP optantes pelo regime regular de IBS/CBS",
+   "base": "Decreto 13.194/2026; Resolução CGIBS 23/2026; LC 214/2025, art. 41",
+   "fonte": "https://www.mixvale.com.br/2026/12/03/decreto-veda-saida-do-simples-nacional-apos-ressarcimento-de-ibs-e-cbs/",
+   "fonte_nome": "Mix Vale",
+   "id": "fis-1204-09"
+  },
+  {
+   "setor": "fiscal",
+   "tipo": "prazo",
+   "data": "2026-12-29",
+   "status": "Vigente",
+   "prazo": "29/12/2026",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": false,
+   "regime": "Todos",
+   "alerta_janela": "calendario",
+   "titulo": "Editais conjuntos PGFN/RFB 4 e 5/2026: são dois editais distintos, ambos com adesão até 29/12",
+   "categoria": "PARCELAMENTOS E NEGOCIAÇÕES",
+   "informacoes": "Esclarece a divergência das edições anteriores: o Edital PGFN/RFB 4/2026 trata do IRRF de investidores não residentes (descontos de até 65%) e o Edital 5/2026 (15/09/2026) trata de contencioso tributário, como multas substitutivas do perdimento na importação; ambos aceitam adesão até 19h de 29/12/2026 (e-CAC para débitos na Receita; Regularize para inscritos). A adesão implica confissão e desistência de discussões.",
+   "acao": "Mapear clientes com contencioso elegível e decidir a adesão até 29/12.",
+   "data_publicacao": "04/12/2026",
+   "publico": "Contribuintes com débitos em contencioso",
+   "base": "Editais de Transação PGFN/RFB nº 4/2026 e nº 5/2026",
+   "fonte": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/receita-federal-e-pgfn-publicam-novo-edital-de-transacao-para-controversia-sobre-irrf-de-investidores-nao-residentes",
+   "fonte_nome": "Ministério da Fazenda / Hondatar Advogados",
+   "id": "fis-1204-10"
+  },
+  {
+   "setor": "fiscal",
+   "tipo": "prazo",
+   "data": "2026-12-20",
+   "status": "Vigente",
+   "prazo": "20/12/2026",
+   "confiabilidade": "Baixa",
+   "nivel3": true,
+   "gratuito": null,
+   "destaque": false,
+   "regime": "Produtor rural",
+   "alerta_janela": "calendario",
+   "titulo": "PGFN: renegociação de dívidas de agricultores familiares e pequenos produtores (Desenrola Rural) vai até 20/12",
+   "categoria": "PARCELAMENTOS E NEGOCIAÇÕES",
+   "informacoes": "Transação por adesão no Regularize para agricultores e pequenos produtores inscritos em dívida ativa: descontos de até 100% de juros, multas e encargos e até 145 parcelas, conforme capacidade de pagamento. Divergência entre fontes quanto ao número do edital (PGDAU 5/2026 ou 8/2026), confirmar no órgão oficial. 20/12 é domingo.",
+   "acao": "Clientes rurais com débitos na PGFN: simular no Regularize e aderir antes de 18/12 (último dia útil).",
+   "data_publicacao": "11/05/2026",
+   "publico": "Agricultores familiares e pequenos produtores rurais",
+   "base": "Edital PGDAU (Desenrola Rural) — número divergente",
+   "fonte": "https://www.contadores.cnt.br/projetos/39/noticias/tecnicas/2026/05/11/pgfn-lanca-novo-edital-do-desenrola-rural.html",
+   "fonte_nome": "Contadores CNT (reproduz PGFN) / Oliveira, Augusto, Maaze Advogados",
+   "id": "fis-1204-11"
+  },
+  {
+   "setor": "fiscal",
+   "tipo": "noticia",
+   "data": "2026-12-04",
+   "status": "Alerta",
+   "prazo": "Não se aplica",
+   "confiabilidade": "Alta",
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": false,
+   "regime": "Todos",
+   "alerta_janela": "alerta",
+   "titulo": "Alerta de golpes: dezembro concentra prazos de transação; Receita e PGFN não cobram nem oferecem 'perdão' por WhatsApp ou link",
+   "categoria": "ANISTIAS, REMISSÕES, REFIS E PROGRAMAS ESPECIAIS",
+   "informacoes": "Mesmo alerta de 25/11, reforçado porque os prazos se acumulam: transação ICMS-BA (18/12), Desenrola Rural (20/12), editais PGFN/RFB (29/12) e RFB 9/10 (30/12). A Receita orienta que débitos só são confirmados no e-CAC/gov.br e que não envia cobranças por aplicativo, e-mail ou link externo. Nenhum novo 'Refis' ou anistia federal foi publicado na semana.",
+   "acao": "Orientar clientes a só aderir por e-CAC, Regularize ou portal da SEFAZ-BA e a desconfiar de mensagens oferecendo 'perdão' de dívidas.",
+   "data_publicacao": "04/12/2026",
+   "publico": "Todos os contribuintes",
+   "base": "Orientações oficiais da Receita Federal sobre golpes",
+   "fonte": "https://agenciagov.ebc.com.br/noticias/202604/receita-federal-alerta-para-golpe-digital-envolvendo-falsas-pendencias-do-irpf",
+   "fonte_nome": "Agência Gov (Receita Federal)",
+   "id": "fis-1204-12"
+  },
+  {
+   "setor": "geral",
+   "tipo": "noticia",
+   "data": "2026-12-02",
+   "status": "Vigente (parte a partir de 01/01/2027)",
+   "prazo": "Não se aplica",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": true,
+   "alerta_janela": "novidade",
+   "titulo": "Governo e Comitê Gestor alteram os regulamentos da CBS e do IBS a um mês do início da cobrança",
+   "categoria": "TRIBUTÁRIO FEDERAL",
+   "informacoes": "Ver também: Fiscal. O Decreto 13.194/2026 e a Resolução CGIBS 23/2026 (02/12) mudam regras de adiantamentos, brindes, doações, créditos, imóveis e serviços financeiros; no mesmo dia saiu o Ato Conjunto 9/2026, que protege de multa quem interpretar de boa-fé as obrigações do IBS/CBS em 2027.",
+   "acao": "Revisar sistemas e rotinas de emissão antes de 01/01/2027.",
+   "data_publicacao": "02/12/2026",
+   "publico": "Todas as empresas",
+   "base": "Decreto 13.194/2026; Resolução CGIBS 23/2026; Ato Conjunto RFB/CGIBS 9/2026",
+   "fonte": "https://fenacon.org.br/noticias/governo-publica-alteracoes-nos-regulamentos-do-ibs-e-da-cbs/",
+   "fonte_nome": "Fenacon",
+   "id": "ger-1204-01",
+   "regime": null
+  },
+  {
+   "setor": "geral",
+   "tipo": "noticia",
+   "data": "2026-12-01",
+   "status": "Vigente",
+   "prazo": "Não se aplica",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": true,
+   "alerta_janela": "novidade",
+   "titulo": "Bahia prorroga até 31/01/2027 o diferimento do ICMS para operações já habilitadas",
+   "categoria": "TRIBUTÁRIO ESTADUAL E MUNICIPAL",
+   "informacoes": "Ver também: Fiscal. O Decreto 24.931/2026 (DOE de 01/12) mantém até 31/01/2027 as regras anteriores de diferimento (art. 286, I, V e VI, do RICMS-BA) para quem já tem habilitação, dando prazo extra para o credenciamento exigido pelo Decreto 24.776/2026.",
+   "acao": "Verificar habilitações dos clientes do agro.",
+   "data_publicacao": "01/12/2026",
+   "publico": "Agro e atacado na Bahia",
+   "base": "Decreto BA nº 24.931/2026",
+   "fonte": "https://taxesbrasil.com.br/boletins-diarios/decreto-n-24-931-de-30-de-novembro-de-2026/",
+   "fonte_nome": "TaxesBrasil",
+   "id": "ger-1204-02",
+   "regime": null
+  },
+  {
+   "setor": "geral",
+   "tipo": "noticia",
+   "data": "2026-12-02",
+   "status": "Em tramitação",
+   "prazo": "Não se aplica",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": false,
+   "alerta_janela": "novidade",
+   "titulo": "STF pede informações sobre ação que tenta adiar a etapa de 2027 da reforma tributária",
+   "categoria": "JURISPRUDÊNCIA E DECISÕES",
+   "informacoes": "Ver também: Fiscal. Na ADI 8053 (CNA, CNC e CNT), o ministro Dias Toffoli deu 5 dias para governo e Congresso se manifestarem, sem decidir a liminar. Por ora, a CBS começa normalmente em 01/01/2027.",
+   "acao": "Não alterar o planejamento de 2027; acompanhar.",
+   "data_publicacao": "02/12/2026",
+   "publico": "Todas as empresas",
+   "base": "ADI 8053 (STF)",
+   "fonte": "https://atlaspublico.com.br/stf/noticias/toffoli-pede-informacoes-em-cinco-dias-sobre-acao-que-quer-107391",
+   "fonte_nome": "Atlas Público",
+   "id": "ger-1204-03",
+   "regime": null
+  },
+  {
+   "gratuito": null,
+   "nivel3": true,
+   "destaque": true,
+   "setor": "pessoal",
+   "tipo": "noticia",
+   "data": "2026-12-03",
+   "titulo": "MTE publica Portaria nº 2.141/2026: compensação de jornada por negociação coletiva em regimes especiais e transição no telemarketing",
+   "categoria": "LEGISLAÇÃO TRABALHISTA",
+   "status": "Vigente (publicação em 03/12/2026, segundo a imprensa)",
+   "prazo": "Não se aplica",
+   "informacoes": "Segundo a cobertura, a Portaria MTE nº 2.141, assinada em 02/12 e publicada em edição extra do DOU de 03/12/2026, permite compensar jornada e repousos por acordo ou convenção coletiva em sete categorias com regime especial (entre elas telemarketing, mineiros, radialistas e jornalistas), altera a NR-17 (Anexo II) e a Portaria MTE 2.041/2026. No telemarketing, admite por norma coletiva turnos de até 7h12 com limite de 36h semanais e dois repousos entre 16/12/2026 e 15/12/2027, com limite de 6h diárias/30h semanais a partir de 16/12/2028. O texto integral não foi conferido no DOU: confirmar no órgão oficial.",
+   "acao": "Identificar clientes com empregados em regimes especiais (telemarketing, mineração, radiodifusão, jornalismo) e conferir no DOU a Portaria 2.141 antes de 15/12 para ajustar escalas e cláusulas coletivas.",
+   "data_publicacao": "03/12/2026",
+   "publico": "Empregadores com categorias de jornada especial (telemarketing, mineiros, jornalistas, radialistas etc.)",
+   "base": "Portaria MTE nº 2.141/2026 (texto oficial não conferido)",
+   "fonte": "https://atlaspublico.com.br/noticias/portaria-do-mte-permite-compensar-jornada-por-acordo-107707",
+   "fonte_nome": "Atlas Público",
+   "confiabilidade": "Baixa",
+   "alerta_janela": "novidade",
+   "id": "pes-1204-01",
+   "regime": null
+  },
+  {
+   "gratuito": null,
+   "nivel3": false,
+   "destaque": true,
+   "setor": "pessoal",
+   "tipo": "noticia",
+   "data": "2026-12-02",
+   "titulo": "STF: Dino dá cinco dias para Presidência e MTE explicarem Decreto 13.173 e Portaria 2.041; calendário de 16/12 mantido",
+   "categoria": "JURISPRUDÊNCIA TRABALHISTA E PREVIDENCIÁRIA",
+   "status": "Em tramitação",
+   "prazo": "Não se aplica",
+   "informacoes": "Fato novo em relação à edição de 01/12: em 02/12/2026 o ministro Flávio Dino determinou que o Presidente da República e o ministro do Trabalho prestem informações em cinco dias sobre os fundamentos do decreto e da portaria questionados pela CNI, e reuniu quatro ações sobre o fim da escala 6x1 para julgamento conjunto no plenário. O despacho não suspende a EC 141/2026 nem altera o início da jornada de 42h em 16/12/2026; o mérito segue sem data. Pedido empresarial de 12 meses adicionais de adaptação não foi atendido até o momento.",
+   "acao": "Manter o cronograma de implantação da jornada de 42h em 16/12 e não condicionar a adequação a uma decisão do STF; acompanhar o fim do prazo de informações (cerca de 09/12).",
+   "data_publicacao": "02/12/2026",
+   "publico": "Todos os empregadores",
+   "base": "ADIs 8.041/8.042 e ação da CNI contra o Decreto 13.173/2026 e a Portaria MTE 2.041/2026 (despacho de 02/12/2026)",
+   "fonte": "https://jornaldaparaiba.com.br/cotidiano/escala-6x1-stf-da-cinco-dias-para-governo-lula-explicar-regras-de-decreto",
+   "fonte_nome": "Jornal da Paraíba",
+   "confiabilidade": "Média",
+   "alerta_janela": "novidade",
+   "id": "pes-1204-02",
+   "regime": null
+  },
+  {
+   "gratuito": null,
+   "nivel3": false,
+   "destaque": true,
+   "setor": "pessoal",
+   "tipo": "noticia",
+   "data": "2026-12-01",
+   "titulo": "eSocial: empregadores devem atualizar jornadas (S-2206) até 15/01/2027; regra das 42h vale desde 16/12/2026",
+   "categoria": "ESOCIAL",
+   "status": "Vigente",
+   "prazo": "15/01/2027",
+   "informacoes": "Comunicado oficial do eSocial: a alteração da jornada decorrente da EC 141/2026 deve ser informada pelo S-2206 com os novos códigos de tpJornada e a carga em qtdHrsSem; admissões a partir de 16/12 usam os novos códigos no S-2200. Só ficam dispensados os vínculos com jornada já informada de até 42h e tpJornada 2, 7 ou 9; a maioria dos códigos antigos deixa de ser aceita para alterações e admissões a partir de 16/12/2026. O prazo de 15/01/2027 é só para envio — as novas regras valem desde 16/12. Empregador doméstico deve revisar todos os contratos.",
+   "acao": "Levantar a jornada cadastrada de todos os empregados, mapear quem exige S-2206 e programar os envios até 15/01/2027, usando os novos códigos nas admissões a partir de 16/12.",
+   "data_publicacao": "01/12/2026",
+   "publico": "Todos os empregadores, inclusive domésticos",
+   "base": "EC nº 141/2026; NT S-1.3 nº 08/2026; notícia e FAQ do eSocial",
+   "fonte": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro",
+   "fonte_nome": "eSocial (gov.br)",
+   "confiabilidade": "Alta",
+   "alerta_janela": "novidade",
+   "id": "pes-1204-03",
+   "regime": null
+  },
+  {
+   "gratuito": null,
+   "nivel3": false,
+   "destaque": false,
+   "setor": "pessoal",
+   "tipo": "prazo",
+   "data": "2027-01-15",
+   "titulo": "15/01/2027: prazo para informar no eSocial (S-2206) a nova jornada decorrente da EC 141/2026",
+   "categoria": "PRAZOS E OBRIGAÇÕES DA FOLHA",
+   "status": "Em vigor a partir de 16/12/2026",
+   "prazo": "15/01/2027",
+   "informacoes": "Prazo novo, divulgado pelo eSocial: envio dos S-2206 com a jornada adequada às 42h e aos dois repousos semanais. O prazo não adia a aplicação das regras, vigentes desde 16/12/2026. Na mesma data vencem os eventos periódicos da competência dezembro/2026.",
+   "acao": "Incluir 15/01/2027 no calendário da folha e concluir os S-2206 junto com o fechamento de dezembro.",
+   "data_publicacao": "01/12/2026",
+   "publico": "Todos os empregadores",
+   "base": "Notícia oficial do eSocial; EC nº 141/2026",
+   "fonte": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro",
+   "fonte_nome": "eSocial (gov.br)",
+   "confiabilidade": "Alta",
+   "alerta_janela": "calendario",
+   "id": "pes-1204-04",
+   "regime": null
+  },
+  {
+   "gratuito": null,
+   "nivel3": false,
+   "destaque": true,
+   "setor": "rh",
+   "tipo": "noticia",
+   "data": "2026-12-02",
+   "titulo": "TIM leva escala 5x2 às lojas próprias",
+   "categoria": "MOVIMENTOS DE GRANDES EMPRESAS",
+   "status": "Vigente (implantação até janeiro/2027)",
+   "prazo": "Não se aplica",
+   "informacoes": "Segundo a imprensa (02/12/2026), a TIM adotou a escala 5x2 nas lojas próprias, abrangendo cerca de 2 mil empregados em 166 pontos de venda até janeiro de 2027. A Mercado&Consumo fala em jornada de 40 horas; outra fonte diz que a mudança foi formalizada por acordo coletivo em setembro, sem informar a carga semanal. Divergência entre fontes, confirmar no comunicado da empresa.",
+   "acao": "Usar o caso como referência para clientes de varejo/serviços que ainda desenham a escala 5x2, comparando opção de 40h (sem 8h24 diárias) com a de 42h.",
+   "data_publicacao": "02/12/2026",
+   "publico": "Varejo e serviços com lojas",
+   "base": "Não localizado (comunicado da empresa não consultado)",
+   "fonte": "https://mercadoeconsumo.com.br/02/12/2026/noticias/tim-adota-escala-5x2-e-jornada-de-40-horas-nas-lojas-proprias",
+   "fonte_nome": "Mercado&Consumo",
+   "confiabilidade": "Média",
+   "alerta_janela": "novidade",
+   "id": "rh-1204-01",
+   "regime": null
+  },
+  {
+   "gratuito": null,
+   "nivel3": false,
+   "destaque": false,
+   "setor": "rh",
+   "tipo": "noticia",
+   "data": "2026-12-01",
+   "titulo": "Globo inicia rodada de demissões, cancela festa de fim de ano e reduz temporários e freelancers",
+   "categoria": "MOVIMENTOS DE GRANDES EMPRESAS",
+   "status": "Vigente",
+   "prazo": "Não se aplica",
+   "informacoes": "Segundo a imprensa, os desligamentos começaram em 01/12/2026 após queda de cerca de 65% no Ebitda ajustado do 3º trimestre (de R$ 485 milhões para R$ 172 milhões); a empresa também reduz contratações de temporários e freelancers e prevê ano difícil em 2027. O número de desligados não foi confirmado oficialmente.",
+   "acao": "Em reestruturações, planejar a comunicação interna e o cálculo correto de rescisões (aviso prévio proporcional, 13º e férias proporcionais) e oferecer apoio à recolocação.",
+   "data_publicacao": "02/12/2026",
+   "publico": "Gestores de RH; setor de mídia e serviços",
+   "base": "Não se aplica",
+   "fonte": "https://www.terra.com.br/diversao/tv/globo-inicia-demissoes-deixa-funcionarios-sem-festa-de-natal-e-preve-ano-dificil,56bca8bdeb6b84960f8c80eae42ba73fliuixiks.html",
+   "fonte_nome": "Terra",
+   "confiabilidade": "Média",
+   "alerta_janela": "novidade",
+   "id": "rh-1204-02",
+   "regime": null
+  },
+  {
+   "gratuito": null,
+   "nivel3": false,
+   "destaque": false,
+   "setor": "rh",
+   "tipo": "noticia",
+   "data": "2026-12-01",
+   "titulo": "C&A chega a 62 lojas em 5x2 e usa algoritmo para distribuir tarefas e horas",
+   "categoria": "AUTOMAÇÃO E TECNOLOGIA EM RH",
+   "status": "Vigente",
+   "prazo": "Não se aplica",
+   "informacoes": "Fato novo em relação à edição de 25/11: até 30/11/2026, 62 de mais de 340 lojas operavam em 5x2, com 2.692 empregados treinados; a empresa relata queda de faltas, mas pressão de custo, e contratou uma ferramenta de algoritmos para distribuir tarefas e horas. Não há cronograma para as demais lojas, e a virada ocorre a uma semana do pico de vendas de Natal.",
+   "acao": "Avaliar ferramentas de escala automatizada (workforce management) para clientes com muitos turnos antes de 16/12.",
+   "data_publicacao": "01/12/2026",
+   "publico": "Varejo",
+   "base": "Não se aplica",
+   "fonte": "https://diariodocomercio.com.br/negocios/ca-testa-5x2-em-lojas/",
+   "fonte_nome": "Diário do Comércio",
+   "confiabilidade": "Média",
+   "alerta_janela": "novidade",
+   "id": "rh-1204-03",
+   "regime": null
+  },
+  {
+   "gratuito": null,
+   "nivel3": false,
+   "destaque": false,
+   "setor": "rh",
+   "tipo": "evento",
+   "data": "2026-12-10",
+   "titulo": "10/12 — Dia Internacional dos Direitos Humanos (ONU)",
+   "categoria": "DATAS, EVENTOS E MOTIVAÇÃO",
+   "status": "Vigente",
+   "prazo": "10/12/2026",
+   "informacoes": "Data anual que lembra a adoção da Declaração Universal dos Direitos Humanos (1948); em 2026 cai numa quinta-feira. Boa oportunidade para reforçar canais de denúncia, prevenção ao assédio e diversidade.",
+   "acao": "Divulgar internamente o canal de denúncias e a política de prevenção ao assédio (exigida pela Lei 14.457/2022 nas empresas com CIPA).",
+   "data_publicacao": "04/12/2026",
+   "publico": "Todos os colaboradores",
+   "base": "Resolução da Assembleia Geral da ONU (Dia dos Direitos Humanos)",
+   "fonte": "https://unric.org/pt/dia-dos-direitos-humanos/",
+   "fonte_nome": "UNRIC (ONU)",
+   "confiabilidade": "Alta",
+   "alerta_janela": "calendario",
+   "id": "rh-1204-04",
+   "regime": null
+  },
+  {
+   "gratuito": null,
+   "nivel3": false,
+   "destaque": false,
+   "setor": "rh",
+   "tipo": "evento",
+   "data": "2027-01-01",
+   "titulo": "Janeiro Branco 2027 — mês de conscientização sobre saúde mental",
+   "categoria": "DATAS, EVENTOS E MOTIVAÇÃO",
+   "status": "Previsto",
+   "prazo": "Não se aplica",
+   "informacoes": "A campanha Janeiro Branco foi instituída em lei federal (Lei nº 14.556/2023); o tema de 2026 foi 'Paz – Equilíbrio – Saúde Mental' e o de 2027 não foi localizado. Combina com a fiscalização dos riscos psicossociais no PGR (NR-1) e com a adaptação às novas escalas.",
+   "acao": "Planejar em dezembro as ações de janeiro (rodas de conversa, comunicação sobre apoio psicológico) e registrá-las no PGR como medida de prevenção psicossocial.",
+   "data_publicacao": "04/12/2026",
+   "publico": "Todos os colaboradores",
+   "base": "Lei nº 14.556/2023",
+   "fonte": "https://www.es.gov.br/Noticia/janeiro-branco-2026-campanha-destaca-a-necessidade-de-ressignificar-o-cuidado-com-a-saude-mental",
+   "fonte_nome": "Governo do Espírito Santo",
+   "confiabilidade": "Média",
+   "alerta_janela": "alerta",
+   "id": "rh-1204-05",
+   "regime": null
+  },
+  {
+   "setor": "bpo",
+   "tipo": "prazo",
+   "data": "2026-12-14",
+   "titulo": "14/12/2026: NF-e de saída não poderá mais referenciar NFC-e (Ajuste SINIEF 29/2026; rejeição 375), salvo NF-e complementar",
+   "categoria": "OBRIGAÇÕES DOS CLIENTES COM IMPACTO NA OPERAÇÃO",
+   "status": "Em vigor a partir de 14/12/2026",
+   "prazo": "14/12/2026",
+   "informacoes": "O Ajuste SINIEF 29/2026 (DOU de 14/09/2026) adiou para 14/12/2026 a vedação de emitir NF-e de saída referenciando NFC-e, mantida a exceção para a NF-e complementar; segundo as fontes, a NT 2026.002 v1.11 fixa a rejeição 375 na mesma data. Clientes de varejo que emitem NF-e a partir de cupom (NFC-e) para atender pedido de nota do comprador precisarão mudar o fluxo de faturamento.",
+   "acao": "Mapear clientes varejistas que hoje emitem NF-e referenciando NFC-e e alinhar com eles e com o emissor o novo fluxo de faturamento antes de 14/12.",
+   "data_publicacao": "14/09/2026",
+   "publico": "Clientes do varejo (emissores de NFC-e) e equipe de faturamento do BPO",
+   "base": "Ajuste SINIEF 29/2026; NT 2026.002 v1.11 (rejeição 375)",
+   "fonte": "https://inventti.com.br/ajuste-sinief-29-2026-prorroga-para-dezembro-fim-do-referenciamento-de-nfc-e-em-nf-e/",
+   "fonte_nome": "Inventti (fornecedor de software fiscal)",
+   "confiabilidade": "Baixa",
+   "nivel3": true,
+   "gratuito": null,
+   "destaque": true,
+   "alerta_janela": "calendario",
+   "id": "bpo-1204-01",
+   "regime": null
+  },
+  {
+   "setor": "automacao",
+   "tipo": "prazo",
+   "data": "2026-12-14",
+   "titulo": "NF-e/NFC-e: notas técnicas que entrariam em produção em 16/11 passam para 14/12/2026 (aviso SVRS); lista exata de NTs diverge entre fontes",
+   "categoria": "APIS, WEBSERVICES E PLATAFORMAS",
+   "status": "Previsto",
+   "prazo": "14/12/2026",
+   "informacoes": "Aviso do Portal dos DF-e (SVRS) de 12/11/2026 postergou para 14/12/2026 a ativação de NTs de diversos DF-e; as matérias citam atualizações sobre Simples Nacional, vinculação entre documentos fiscais e pagamentos e valor líquido dos produtos (grupo vProdLiq). Há divergência sobre se as versões da NT 2025.002 (v1.50/v1.52/v1.53) e da NT 2026.007 ficaram em 16/11 ou foram para 14/12. Divergência entre fontes, confirmar no órgão oficial.",
+   "acao": "Pedir ao fornecedor do emissor de NF-e/NFC-e a relação de NTs homologadas para 14/12 e testar emissão em homologação antes da data.",
+   "data_publicacao": "12/11/2026",
+   "publico": "Emissores de NF-e/NFC-e e integradores",
+   "base": "Aviso SVRS 'Alteração em datas de implantação de Notas Técnicas'",
+   "fonte": "https://dfe-portal.svrs.rs.gov.br/Dce/Avisos",
+   "fonte_nome": "Portal dos Documentos Fiscais Eletrônicos — SVRS",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": true,
+   "alerta_janela": "calendario",
+   "id": "aut-1204-01",
+   "regime": null
+  },
+  {
+   "setor": "automacao",
+   "tipo": "prazo",
+   "data": "2026-12-07",
+   "titulo": "eSocial: validações do S-5001 (NT S-1.3 nº 08/2026) entram em produção restrita em 07/12 e em produção em 14/12/2026",
+   "categoria": "GOVERNO DIGITAL",
+   "status": "Previsto",
+   "prazo": "07/12/2026",
+   "informacoes": "O documento oficial da NT S-1.3 nº 08/2026 prevê produção restrita em 07/12/2026 e produção em 14/12/2026 da etapa que altera descrições e validações do totalizador S-5001 ligadas a códigos de incidência do S-1010 (incluindo campos de 13º). A imprensa especializada aponta que a NT 07/2026 também prevê para 14/12 novo tipo de valor no S-5001 para o salário-paternidade.",
+   "acao": "Usar a produção restrita a partir de 07/12 para testar a folha de dezembro/13º e conferir o S-5001 contra a base de cálculo antes de 14/12.",
+   "data_publicacao": "24/11/2026",
+   "publico": "Departamento pessoal e integradores de folha (eSocial)",
+   "base": "NT S-1.3 nº 08/2026",
+   "fonte": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/nota-tecnica-s-1-3-08-2026.pdf",
+   "fonte_nome": "eSocial — Documentação Técnica",
+   "confiabilidade": "Alta",
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": false,
+   "alerta_janela": "calendario",
+   "id": "aut-1204-02",
+   "regime": null
+  },
+  {
+   "setor": "automacao",
+   "tipo": "noticia",
+   "data": "2026-12-04",
+   "titulo": "ANPD encerra consulta pública sobre a revisão do Regulamento de Dosimetria e Sanções; minuta segue para consolidação",
+   "categoria": "SEGURANÇA DA INFORMAÇÃO E LGPD",
+   "status": "Consulta pública encerrada",
+   "prazo": "Não se aplica",
+   "informacoes": "Segundo o portal IPNews, a consulta sobre a revisão do Regulamento de Dosimetria (Resolução CD/ANPD nº 4/2023) foi encerrada no início de dezembro com 432 comentários e 36 propostas; a Superintendência de Regulação deve consolidar a minuta e enviá-la ao Conselho Diretor. Não há texto final nem data de aprovação; data exata do encerramento não confirmada na fonte oficial.",
+   "acao": "Sem ação imediata; manter mapeamento de dados e registro de incidentes atualizados e acompanhar a publicação da nova resolução.",
+   "data_publicacao": "Não localizado",
+   "publico": "Escritório e clientes que tratam dados pessoais",
+   "base": "Resolução CD/ANPD nº 4/2023 (em revisão)",
+   "fonte": "https://ipnews.com.br/anpd-encerra-consulta-publica-sobre-dosimetria/",
+   "fonte_nome": "IPNews",
+   "confiabilidade": "Baixa",
+   "nivel3": true,
+   "gratuito": null,
+   "destaque": false,
+   "alerta_janela": "novidade",
+   "id": "aut-1204-03",
+   "regime": null
+  },
+  {
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": true,
+   "setor": "contabil",
+   "tipo": "noticia",
+   "data": "2026-12-02",
+   "titulo": "CFC publica a NBC TSP 36: ativos mantidos para venda e operações descontinuadas no setor público, com vigência prevista para 01/01/2027",
+   "categoria": "NORMAS CONTÁBEIS",
+   "status": "Em vigor a partir de 01/01/2027",
+   "prazo": "01/01/2027",
+   "informacoes": "O CFC divulgou em 02/12/2026 a publicação da NBC TSP 36 (correlata à IPSAS 44), que, segundo a notícia do Conselho, saiu no DOU de 27/11/2026. A norma define quando um ativo não circulante passa a ser classificado como mantido para venda (disponível para venda imediata, plano aprovado e venda altamente provável em até 12 meses) e como apresentar operações descontinuadas; NBC TSP 11 (R1) e NBC TSP 16 (R1) remetem a ela. A minuta havia passado por audiência complementar até 17/09/2026.",
+   "acao": "Conferir no DOU de 27/11/2026 o texto final e a vigência; para clientes do setor público (consórcios, autarquias, entidades), mapear ativos com plano de alienação aprovado antes do fechamento de 2026.",
+   "data_publicacao": "02/12/2026",
+   "publico": "Entidades do setor público e contadores públicos",
+   "base": "NBC TSP 36 (DOU de 27/11/2026, conforme notícia do CFC; texto no DOU não aberto nesta pesquisa)",
+   "fonte": "https://cfc.org.br/noticias/cfc-publica-nova-norma-sobre-ativos-mantidos-para-venda-e-operacoes-descontinuadas-no-setor-publico/",
+   "fonte_nome": "CFC",
+   "confiabilidade": "Alta",
+   "alerta_janela": "novidade",
+   "id": "cont-1204-01",
+   "regime": null
+  },
+  {
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": true,
+   "setor": "contabil",
+   "tipo": "noticia",
+   "data": "2026-12-01",
+   "titulo": "CVM publica a Resolução CVM 252, que ajusta a Resolução 160 (ofertas públicas) e altera as Resoluções 17, 80 e 86",
+   "categoria": "REGULADORES DO MERCADO",
+   "status": "Em vigor a partir de 04/01/2027",
+   "prazo": "04/01/2027",
+   "informacoes": "A Resolução CVM 252 foi publicada em 01/12/2026 (edição extra do DOU, segundo o Atlas Público; assinada em 27/11/2026) e retoca as regras de ofertas públicas da Resolução 160, com ajustes acessórios nas Resoluções 17, 80 e 86 e, segundo a mesma fonte, exigências para debêntures incentivadas. A vigência em 04/01/2027 consta de uma única fonte; a Capital Aberto confirma a publicação, mas não traz a data de vigência.",
+   "acao": "Para clientes emissores ou com operação de dívida prevista (debêntures, notas comerciais), conferir no site da CVM o texto e a vigência da Resolução 252 antes de estruturar ofertas em 2027.",
+   "data_publicacao": "01/12/2026",
+   "publico": "Companhias abertas, emissores de valores mobiliários, auditores",
+   "base": "Resolução CVM nº 252/2026",
+   "fonte": "https://atlaspublico.com.br/noticias/cvm-altera-regras-de-ofertas-e-registro-de-emissores-e-cria-106666",
+   "fonte_nome": "Atlas Público / Capital Aberto",
+   "confiabilidade": "Média",
+   "alerta_janela": "novidade",
+   "id": "cont-1204-02",
+   "regime": null
+  },
+  {
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": false,
+   "setor": "contabil",
+   "tipo": "noticia",
+   "data": "2026-11-29",
+   "titulo": "IASB emite emenda 'Consolidation Exception' à IFRS for SMEs: controladas elegíveis de entidade de investimento podem deixar de consolidar",
+   "categoria": "NORMAS CONTÁBEIS",
+   "status": "Vigente (emitida pelo IASB); internalização no Brasil não localizada",
+   "prazo": "Não se aplica",
+   "informacoes": "O IASB emitiu emendas pontuais à 3ª edição da IFRS for SMEs que permitem (sem obrigar) que PMEs elegíveis com controladora entidade de investimento deixem de apresentar demonstrações consolidadas; pela decisão de outubro/2026, a vigência acompanha a 3ª edição, para períodos iniciados a partir de 01/01/2027. A emenda ainda precisa ser avaliada pelo CPC/CFC para o CPC PME / NBC TG 1000; nenhum ato brasileiro foi localizado.",
+   "acao": "Acompanhar eventual revisão do CPC PME pelo CPC/CFC; por ora, não aplicar no Brasil sem norma local.",
+   "data_publicacao": "29/11/2026",
+   "publico": "PMEs que seguem o CPC PME e grupos com controladora entidade de investimento",
+   "base": "IFRS for SMEs – Consolidation Exception (IASB, nov/2026); norma brasileira não localizada",
+   "fonte": "https://www.ifrs.org/news-and-events/news/2026/11/iasb-extends-consolidation-exception-for-eligible-smes/",
+   "fonte_nome": "IFRS Foundation / IASB",
+   "confiabilidade": "Alta",
+   "alerta_janela": "novidade",
+   "id": "cont-1204-03",
+   "regime": null
+  },
+  {
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": true,
+   "setor": "geral",
+   "tipo": "noticia",
+   "data": "2026-12-02",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 9/2026 regulamenta o Programa Nacional de Conformidade Tributária de 2027 e reconhece o contador na assistência à conformidade",
+   "categoria": "OBRIGAÇÕES ACESSÓRIAS E SISTEMAS",
+   "status": "Vigente",
+   "prazo": "31/12/2027",
+   "informacoes": "O ato, de 01/12/2026 e publicado no DOU de 02/12, rege o programa de conformidade do IBS/CBS até 31/12/2027: divergência de interpretação não é tratada como descumprimento de obrigação acessória se cinco requisitos cumulativos forem cumpridos, e comunicações de monitoramento não abrem fiscalização. O contribuinte pode indicar um contador, com consentimento expresso, para receber comunicações e prestar esclarecimentos, sem transferir responsabilidade tributária; as fontes divergem sobre a exigência de registro no CRC (confirmar no órgão oficial). Ver também: fiscal, contabil.",
+   "acao": "Ler o texto oficial e definir com cada cliente quem será o contador indicado no programa e como a indicação será formalizada.",
+   "data_publicacao": "02/12/2026",
+   "publico": "Contribuintes de IBS/CBS e profissionais da contabilidade",
+   "base": "Ato Conjunto RFB/CGIBS nº 9, de 01/12/2026",
+   "fonte": "https://cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf",
+   "fonte_nome": "CGIBS",
+   "confiabilidade": "Alta",
+   "alerta_janela": "novidade",
+   "id": "ger-1204-04",
+   "regime": null
+  },
+  {
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": true,
+   "setor": "societario",
+   "tipo": "prazo",
+   "data": "2026-12-23",
+   "titulo": "Feira de Santana: Refis municipal com até 100% de desconto em juros e multas; adesão até 23/12/2026",
+   "categoria": "FEIRA DE SANTANA",
+   "status": "Vigente",
+   "prazo": "23/12/2026",
+   "informacoes": "A Câmara aprovou em 01/12 o Programa de Recuperação e Estímulo à Quitação de Débitos Fiscais e, segundo a Prefeitura, a lei foi publicada no Diário Oficial em 02/12 (número não localizado). Segundo a imprensa local, o desconto é de 100% à vista e de 70%, 50% ou 35% no parcelamento em até 12, 24 ou 36 vezes, com entrada mínima de 10%; o programa alcança débitos vencidos até a publicação, exceto multas de trânsito e ambientais. Ver também: fiscal.",
+   "acao": "Levantar débitos municipais (ISS, TFF, IPTU) dos clientes de Feira de Santana e simular adesão à vista ou parcelada na Sefaz municipal antes de 23/12.",
+   "data_publicacao": "02/12/2026",
+   "publico": "Empresas e pessoas com débitos com o Município de Feira de Santana",
+   "base": "Lei municipal publicada no DO de Feira de Santana de 02/12/2026, segundo a Prefeitura (número não localizado)",
+   "fonte": "http://www.feiradesantana.ba.gov.br/secom/whats_app.asp?idn=40325",
+   "fonte_nome": "Prefeitura de Feira de Santana",
+   "confiabilidade": "Média",
+   "alerta_janela": "novidade",
+   "id": "soc-1204-01",
+   "regime": null
+  },
+  {
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": true,
+   "setor": "societario",
+   "tipo": "noticia",
+   "data": "2026-11-30",
+   "titulo": "Salvador: comissões da Câmara aprovam os três projetos do pacote fiscal (PLC 05 e 06/2026 e PLE 318/2026); votação em plenário segue em 09/12",
+   "categoria": "SALVADOR",
+   "status": "Em tramitação",
+   "prazo": "Não se aplica",
+   "informacoes": "Fato novo desde 01/12: em reunião conjunta em 30/11, as comissões da Câmara aprovaram o PLC 05/2026 (previdência dos servidores), o PLC 06/2026 (cessão de servidores ao Comitê Gestor do IBS e isenção de taxas) e o PLE 318/2026 (incentivos fiscais). O PLE 318 limita o reajuste do IPTU ao IPCA por mais dois anos e, segundo a imprensa, reduz o ISS de 5% para 2% e o IPTU em até 40% para atividades enquadradas nas áreas incentivadas (Baixa dos Sapateiros, Barroquinha, Itapagipe). Não há ato publicado no DOM.",
+   "acao": "Aguardar votação de 09/12 e publicação no DOM antes de comunicar efeitos a clientes; identificar clientes com imóveis ou atividades nas áreas incentivadas.",
+   "data_publicacao": "30/11/2026",
+   "publico": "Contribuintes de IPTU e ISS de Salvador",
+   "base": "Não localizado (projetos PLC 05/2026, PLC 06/2026 e PLE 318/2026 em tramitação)",
+   "fonte": "https://acessepolitica.com.br/noticia/184780/comissoes-aprovam-projetos-da-prefeitura-e-liberam-votacao-em-plenario-no-dia-9",
+   "fonte_nome": "Acesse Política / Bahia Notícias / BNews",
+   "confiabilidade": "Média",
+   "alerta_janela": "novidade",
+   "id": "soc-1204-02",
+   "regime": null
+  },
+  {
+   "setor": "cursos",
+   "tipo": "curso",
+   "data": "2026-12-04",
+   "titulo": "Reforma Tributária — Sebrae",
+   "categoria": "GERAL",
+   "status": "Inscrições abertas",
+   "prazo": "Não informado",
+   "informacoes": "Curso online e gratuito (3h, 30 dias para concluir) sobre os principais pontos da Reforma Tributária (IBS/CBS) e seus impactos para MEI, ME e EPP, inclusive Simples Nacional, obrigações acessórias e notas fiscais. Por que é útil ao setor: nivela toda a equipe e prepara o atendimento às dúvidas de clientes de pequeno porte na transição de 2027. Gratuidade conferida no conteúdo indexado da página oficial (a página não pôde ser aberta diretamente nesta sessão); confirme na inscrição.",
+   "acao": "Sugestão de estudo",
+   "data_publicacao": "Não informado",
+   "publico": "Toda a equipe; atendimento a clientes",
+   "base": "Não se aplica",
+   "fonte": "https://sebrae.com.br/sites/PortalSebrae/cursosonline/reforma-tributaria,cc200852acf0c910VgnVCM1000001b00320aRCRD",
+   "fonte_nome": "Sebrae",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": true,
+   "destaque": true,
+   "alerta_janela": "novidade",
+   "modalidade": "EAD autoinstrucional",
+   "carga_horaria": "3h",
+   "inscricoes_ate": "Não informado",
+   "certificado": "Não informado",
+   "id": "cur-1204-01",
+   "regime": null
+  },
+  {
+   "setor": "cursos",
+   "tipo": "curso",
+   "data": "2026-12-04",
+   "titulo": "Inteligência Artificial Generativa — Enap / Escola Virtual de Governo",
+   "categoria": "GERAL",
+   "status": "Inscrições abertas",
+   "prazo": "Não informado",
+   "informacoes": "Curso aberto, gratuito e com certificado (2h, módulo único) sobre o que é IA generativa, geração de linguagem natural e impactos no mercado de trabalho; página indica Turma DEZ/2026 (outra versão da página cita NOV/2026). Por que é útil ao setor: introdução rápida para todos os setores usarem IA generativa com critério no dia a dia do escritório. Gratuidade conferida no conteúdo indexado da página oficial (a página não pôde ser aberta diretamente nesta sessão); confirme na inscrição.",
+   "acao": "Sugestão de estudo",
+   "data_publicacao": "Não informado",
+   "publico": "Toda a equipe",
+   "base": "Não se aplica",
+   "fonte": "https://www.escolavirtual.gov.br/curso/1091",
+   "fonte_nome": "Enap / Escola Virtual de Governo",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": true,
+   "destaque": false,
+   "alerta_janela": "novidade",
+   "modalidade": "EAD autoinstrucional",
+   "carga_horaria": "2h",
+   "inscricoes_ate": "Não informado",
+   "certificado": "Gratuito",
+   "id": "cur-1204-02",
+   "regime": null
+  },
+  {
+   "setor": "cursos",
+   "tipo": "curso",
+   "data": "2026-12-04",
+   "titulo": "Simples Nacional — Sebrae",
+   "categoria": "FISCAL",
+   "status": "Inscrições abertas",
+   "prazo": "Não informado",
+   "informacoes": "Curso online gratuito em seis módulos, do básico ao cálculo do DAS para comércio, indústria e serviços, incluindo saída do regime; certificado com verificação de autenticidade 100% gratuito. Carga de 3h na página (há menção a 4h em outra listagem). Por que é útil ao setor: reforça cálculo e enquadramento do Simples, regime da maior parte da carteira de pequenas empresas. Gratuidade conferida no conteúdo indexado da página oficial (a página não pôde ser aberta diretamente nesta sessão); confirme na inscrição.",
+   "acao": "Sugestão de estudo",
+   "data_publicacao": "Não informado",
+   "publico": "Setor fiscal; clientes do Simples Nacional",
+   "base": "Não se aplica",
+   "fonte": "https://m.sebrae.com.br/sites/PortalSebrae/cursosonline/simples-nacional,5b90b8a6a28bb610VgnVCM1000004c00210aRCRD",
+   "fonte_nome": "Sebrae",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": true,
+   "destaque": true,
+   "alerta_janela": "novidade",
+   "modalidade": "EAD autoinstrucional",
+   "carga_horaria": "3h",
+   "inscricoes_ate": "Não informado",
+   "certificado": "Gratuito",
+   "id": "cur-1204-03",
+   "regime": null
+  },
+  {
+   "setor": "cursos",
+   "tipo": "curso",
+   "data": "2026-12-04",
+   "titulo": "Desenquadramento do MEI e novas possibilidades de tributação — Sebrae",
+   "categoria": "FISCAL",
+   "status": "Inscrições abertas",
+   "prazo": "Não informado",
+   "informacoes": "Curso online gratuito (2h, 15 dias para concluir) sobre o desenquadramento do MEI, cálculo do Simples Nacional e comparação com Lucro Presumido e Lucro Real; certificado com verificação de autenticidade 100% gratuito. Por que é útil ao setor: apoia a orientação de MEIs que ultrapassam o limite ou precisam migrar para ME, demanda típica de fim de ano. Gratuidade conferida no conteúdo indexado da página oficial (a página não pôde ser aberta diretamente nesta sessão); confirme na inscrição.",
+   "acao": "Sugestão de estudo",
+   "data_publicacao": "Não informado",
+   "publico": "Setor fiscal; clientes MEI",
+   "base": "Não se aplica",
+   "fonte": "https://sebrae.com.br/sites/PortalSebrae/cursosonline/desenquadramento-do-mei-e-novas-possibilidades-de-tributacao,0181464a23538810VgnVCM1000001b00320aRCRD",
+   "fonte_nome": "Sebrae",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": true,
+   "destaque": false,
+   "alerta_janela": "novidade",
+   "modalidade": "EAD autoinstrucional",
+   "carga_horaria": "2h",
+   "inscricoes_ate": "Não informado",
+   "certificado": "Gratuito",
+   "id": "cur-1204-04",
+   "regime": null
+  },
+  {
+   "setor": "cursos",
+   "tipo": "curso",
+   "data": "2026-12-04",
+   "titulo": "Aplicação do Power BI para Aprimoramento da Gestão — Enap / Escola Virtual de Governo",
+   "categoria": "BPO",
+   "status": "Inscrições abertas",
+   "prazo": "Não informado",
+   "informacoes": "Curso aberto, gratuito e com certificado (25h), da importação e transformação de dados à modelagem, cálculos, visualização, publicação e automação no Power BI Online; página indica Turma DEZ/2026 (outra listagem citava NOV/2026). Por que é útil ao setor: permite montar painéis financeiros e relatórios gerenciais para clientes de BPO a partir dos dados de contas a pagar/receber. Gratuidade conferida no conteúdo indexado da página oficial (a página não pôde ser aberta diretamente nesta sessão); confirme na inscrição.",
+   "acao": "Sugestão de estudo",
+   "data_publicacao": "Não informado",
+   "publico": "Setor BPO financeiro",
+   "base": "Não se aplica",
+   "fonte": "https://www.escolavirtual.gov.br/cursos/aplicacao-do-power-bi-para-aprimoramento-da-gestao",
+   "fonte_nome": "Enap / Escola Virtual de Governo",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": true,
+   "destaque": true,
+   "alerta_janela": "novidade",
+   "modalidade": "EAD autoinstrucional",
+   "carga_horaria": "25h",
+   "inscricoes_ate": "Não informado",
+   "certificado": "Gratuito",
+   "id": "cur-1204-05",
+   "regime": null
+  },
+  {
+   "setor": "cursos",
+   "tipo": "curso",
+   "data": "2026-12-04",
+   "titulo": "Finanças no Dia a Dia (Trilha do Conhecimento) — Sebrae/PR",
+   "categoria": "BPO",
+   "status": "Inscrições abertas",
+   "prazo": "Não informado",
+   "informacoes": "Trilha online 100% gratuita (5h06) com módulos sobre apuração de resultado (Demonstrativo do Resultado), ponto de equilíbrio e índices de liquidez, lucratividade e rentabilidade. Por que é útil ao setor: dá base para interpretar e explicar ao cliente de BPO os números do fluxo financeiro e do resultado. Gratuidade conferida no conteúdo indexado da página oficial (a página não pôde ser aberta diretamente nesta sessão); confirme na inscrição.",
+   "acao": "Sugestão de estudo",
+   "data_publicacao": "Não informado",
+   "publico": "Setor BPO financeiro",
+   "base": "Não se aplica",
+   "fonte": "https://trilhas-apps.pr.sebrae.com.br/trilhas/trilha/financas-no-dia-a-dia",
+   "fonte_nome": "Sebrae/PR",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": true,
+   "destaque": false,
+   "alerta_janela": "novidade",
+   "modalidade": "EAD autoinstrucional",
+   "carga_horaria": "5h06",
+   "inscricoes_ate": "Não informado",
+   "certificado": "Não informado",
+   "id": "cur-1204-06",
+   "regime": null
+  },
+  {
+   "setor": "cursos",
+   "tipo": "curso",
+   "data": "2026-12-04",
+   "titulo": "Contrato de trabalho — Sebrae",
+   "categoria": "PESSOAL",
+   "status": "Inscrições abertas",
+   "prazo": "Não informado",
+   "informacoes": "Curso online gratuito (8h, 15 dias para concluir, 4 módulos) sobre formas de contratação, contratos e rescisões; certificado com verificação de autenticidade 100% gratuito. Uma das URLs do Sebrae aparece em área de 'despublicados', mas a listagem atual de cursos online ainda exibe o curso. Por que é útil ao setor: revisa regras de admissão, modalidades contratuais e rescisão que o DP aplica no eSocial. Gratuidade conferida no conteúdo indexado da página oficial (a página não pôde ser aberta diretamente nesta sessão); confirme na inscrição.",
+   "acao": "Sugestão de estudo",
+   "data_publicacao": "Não informado",
+   "publico": "Departamento pessoal",
+   "base": "Não se aplica",
+   "fonte": "https://m.sebrae.com.br/sites/PortalSebrae/cursosonline/contrato-de-trabalho,06c0b8a6a28bb610VgnVCM1000004c00210aRCRD",
+   "fonte_nome": "Sebrae",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": true,
+   "destaque": true,
+   "alerta_janela": "novidade",
+   "modalidade": "EAD autoinstrucional",
+   "carga_horaria": "8h",
+   "inscricoes_ate": "Não informado",
+   "certificado": "Gratuito",
+   "id": "cur-1204-07",
+   "regime": null
+  },
+  {
+   "setor": "cursos",
+   "tipo": "curso",
+   "data": "2026-12-04",
+   "titulo": "eSocial Aprenda Ponto a Ponto — Ministério do Trabalho e Emprego (ENIT)",
+   "categoria": "PESSOAL",
+   "status": "Disponível (acesso livre)",
+   "prazo": "Não informado",
+   "informacoes": "Curso completo e gratuito em videoaulas organizadas por capítulos (YouTube), produzido com integrantes da equipe que desenvolveu o eSocial; a página não menciona certificado. Por que é útil ao setor: material oficial de consulta para os eventos do eSocial usados na rotina de folha. Gratuidade conferida no conteúdo indexado da página oficial (a página não pôde ser aberta diretamente nesta sessão); confirme na inscrição.",
+   "acao": "Sugestão de estudo",
+   "data_publicacao": "Não informado",
+   "publico": "Departamento pessoal",
+   "base": "Não se aplica",
+   "fonte": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/escola/e-social-aprenda-ponto-a-ponto",
+   "fonte_nome": "Ministério do Trabalho e Emprego",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": true,
+   "destaque": false,
+   "alerta_janela": "novidade",
+   "modalidade": "EAD (videoaulas)",
+   "carga_horaria": "Não informado",
+   "inscricoes_ate": "Não informado",
+   "certificado": "Não informado",
+   "id": "cur-1204-08",
+   "regime": null
+  },
+  {
+   "setor": "cursos",
+   "tipo": "curso",
+   "data": "2026-12-04",
+   "titulo": "Contabilidade com foco na gestão da informação contábil — Enap / Escola Virtual de Governo",
+   "categoria": "CONTÁBIL",
+   "status": "Inscrições abertas",
+   "prazo": "Não informado",
+   "informacoes": "Curso aberto, gratuito e com certificado (20h, 5 módulos), Turma NOV/2026, sobre evidenciação nas demonstrações, DFC, DMPL, consolidação e notas explicativas, com foco no setor público (DCASP/NBC TSP 11). Por que é útil ao setor: atualiza a elaboração e evidenciação de demonstrações e notas explicativas; mais aderente a clientes do terceiro setor/entes públicos. Gratuidade conferida no conteúdo indexado da página oficial (a página não pôde ser aberta diretamente nesta sessão); confirme na inscrição.",
+   "acao": "Sugestão de estudo",
+   "data_publicacao": "Não informado",
+   "publico": "Setor contábil",
+   "base": "Não se aplica",
+   "fonte": "https://www.escolavirtual.gov.br/curso/548",
+   "fonte_nome": "Enap / Escola Virtual de Governo",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": true,
+   "destaque": false,
+   "alerta_janela": "novidade",
+   "modalidade": "EAD autoinstrucional",
+   "carga_horaria": "20h",
+   "inscricoes_ate": "Não informado",
+   "certificado": "Gratuito",
+   "id": "cur-1204-09",
+   "regime": null
+  },
+  {
+   "setor": "cursos",
+   "tipo": "curso",
+   "data": "2026-12-04",
+   "titulo": "Excel Avançado — Escola Virtual de Governo (certificação Enap)",
+   "categoria": "AUTOMAÇÃO",
+   "status": "Inscrições abertas",
+   "prazo": "Não informado",
+   "informacoes": "Curso aberto, gratuito e com certificado (30h, 30 dias), Turma DEZ/2026, com fórmulas complexas, validação e filtros avançados, tabelas dinâmicas, importação de dados, banco de dados e automação com Macros/VBA. Sequência do Excel Intermediário já divulgado. Por que é útil ao setor: VBA e importação de dados são base para automatizar conciliações e planilhas de importação para o Domínio. Gratuidade conferida no conteúdo indexado da página oficial (a página não pôde ser aberta diretamente nesta sessão); confirme na inscrição.",
+   "acao": "Sugestão de estudo",
+   "data_publicacao": "Não informado",
+   "publico": "Automação e todos os setores que usam planilhas",
+   "base": "Não se aplica",
+   "fonte": "https://www.escolavirtual.gov.br/curso/1274",
+   "fonte_nome": "Escola Virtual de Governo / Enap",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": true,
+   "destaque": true,
+   "alerta_janela": "novidade",
+   "modalidade": "EAD autoinstrucional",
+   "carga_horaria": "30h",
+   "inscricoes_ate": "Não informado",
+   "certificado": "Gratuito",
+   "id": "cur-1204-10",
+   "regime": null
+  },
+  {
+   "setor": "cursos",
+   "tipo": "curso",
+   "data": "2026-12-04",
+   "titulo": "Assédio Moral: O que saber e fazer — Serpro / Escola Virtual de Governo",
+   "categoria": "RH",
+   "status": "Inscrições abertas",
+   "prazo": "Não informado",
+   "informacoes": "Curso aberto, gratuito e com certificado (12h), de conteúdo do Serpro, sobre conceito, legislação e como o assédio moral ocorre. Por que é útil ao setor: apoia o RH na prevenção de assédio e na gestão de riscos psicossociais exigida pela NR-1 (GRO) desde 26/05/2026. Gratuidade conferida no conteúdo indexado da página oficial (a página não pôde ser aberta diretamente nesta sessão); confirme na inscrição.",
+   "acao": "Sugestão de estudo",
+   "data_publicacao": "Não informado",
+   "publico": "RH e lideranças",
+   "base": "Não se aplica",
+   "fonte": "https://www.escolavirtual.gov.br/curso/836",
+   "fonte_nome": "Serpro / Escola Virtual de Governo",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": true,
+   "destaque": false,
+   "alerta_janela": "novidade",
+   "modalidade": "EAD autoinstrucional",
+   "carga_horaria": "12h",
+   "inscricoes_ate": "Não informado",
+   "certificado": "Gratuito",
+   "id": "cur-1204-11",
+   "regime": null
+  },
+  {
+   "setor": "cursos",
+   "tipo": "curso",
+   "data": "2026-12-04",
+   "titulo": "Compliance Concorrencial — CADE / Escola Virtual de Governo",
+   "categoria": "SOCIETÁRIO",
+   "status": "Inscrições abertas",
+   "prazo": "Não informado",
+   "informacoes": "Curso aberto, gratuito e com certificado (22h, 7 módulos), Turma DEZ/2026, produzido pelo CADE, sobre mapeamento de riscos concorrenciais, estrutura de programa de compliance, monitoramento e medidas disciplinares; público inclui empresas do setor privado. Por que é útil ao setor: apoia a orientação de clientes em governança e compliance em operações societárias (fusões, aquisições, acordos entre sócios/concorrentes). Gratuidade conferida no conteúdo indexado da página oficial (a página não pôde ser aberta diretamente nesta sessão); confirme na inscrição.",
+   "acao": "Sugestão de estudo",
+   "data_publicacao": "Não informado",
+   "publico": "Setor societário; clientes de médio porte",
+   "base": "Não se aplica",
+   "fonte": "https://escolavirtual.gov.br/curso/513",
+   "fonte_nome": "CADE / Escola Virtual de Governo",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": true,
+   "destaque": false,
+   "alerta_janela": "novidade",
+   "modalidade": "EAD autoinstrucional",
+   "carga_horaria": "22h",
+   "inscricoes_ate": "Não informado",
+   "certificado": "Gratuito",
+   "id": "cur-1204-12",
+   "regime": null
+  },
+  {
+   "id": "fis-1201-01",
+   "setor": "fiscal",
+   "tipo": "prazo",
+   "data": "2026-12-15",
+   "titulo": "CBS 2027: relator no Senado prevê relatório até 09/12 com recálculo da alíquota e revisão trimestral; prazo final 14 ou 15/12",
+   "categoria": "REFORMA TRIBUTÁRIA — IBS, CBS E IS",
+   "status": "Em tramitação",
+   "prazo": "15/12/2026",
+   "informacoes": "Já divulgado em 25/11; volta por urgência e com fato novo: o relator Eduardo Braga (CAE) pretende apresentar o relatório até 09/12, reavaliar os 11,3% calculados pelo TCU e incluir revisão trimestral da CBS a partir de 2027 com base no hiato de conformidade. Se o Senado não aprovar a resolução no prazo, vale a alíquota do TCU. Divergência entre fontes quanto ao prazo final (14/12 x 15/12, com menção a possível extensão até 22/12), confirmar no órgão oficial; data exata de publicação da matéria não confirmada (consultada em 01/12/2026).",
+   "acao": "Não parametrizar a alíquota da CBS 2027 nos sistemas dos clientes antes da resolução do Senado (ou do fim do prazo); acompanhar a votação na CAE a partir de 09/12.",
+   "data_publicacao": "01/12/2026",
+   "publico": "Todos os clientes (preço e sistemas a partir de 01/01/2027)",
+   "base": "Não localizado (projeto de resolução do Senado em tramitação; cálculo do TCU de 28/10/2026)",
+   "fonte": "https://www.contabeis.com.br/noticias/81234/aliquota-da-cbs-relator-preve-recalculo-e-relatorio-ate-9-de-dezembro/",
+   "fonte_nome": "Contábeis (com Reformatributaria.com e Brasil 247)",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": false,
+   "regime": "Todos",
+   "alerta_janela": "calendario"
+  },
+  {
+   "id": "fis-1201-02",
+   "setor": "fiscal",
+   "tipo": "prazo",
+   "data": "2026-12-15",
+   "titulo": "DeRE: primeira entrega mensal (competência novembro/2026) vence em 15/12 — confirmada na agenda tributária de dezembro",
+   "categoria": "REFORMA TRIBUTÁRIA — IBS, CBS E IS",
+   "status": "Vigente",
+   "prazo": "15/12/2026",
+   "informacoes": "Já divulgado em 25/11; volta por urgência. A Declaração de Regimes Específicos (IBS/CBS — serviços financeiros, planos de saúde, prognósticos etc.) tem primeira entrega mensal em 15/12/2026 (Ato Conjunto RFB/CGIBS 7/2026) e consta da agenda tributária de dezembro divulgada pela Receita (ADE Corat 95/2026, segundo a imprensa). A DeRE é uma por CNPJ raiz e há entrega 'sem movimento' quando a atividade é de regime específico.",
+   "acao": "Identificar clientes com atividade de regime específico (inclusive sem movimento) e transmitir a DeRE de novembro até 15/12/2026.",
+   "data_publicacao": "30/11/2026",
+   "publico": "Clientes sujeitos a regimes específicos de IBS/CBS",
+   "base": "Ato Conjunto RFB/CGIBS nº 7/2026; ADE Corat nº 95/2026 (agenda de dezembro)",
+   "fonte": "https://www.contabeis.com.br/noticias/81276/receita-federal-libera-agenda-tributaria-de-dezembro-de-2026/",
+   "fonte_nome": "Contábeis",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": false,
+   "regime": "Presumido/Real",
+   "alerta_janela": "calendario"
+  },
+  {
+   "id": "fis-1201-05",
+   "setor": "fiscal",
+   "tipo": "prazo",
+   "data": "2026-12-09",
+   "titulo": "ICMS-BA regime normal (conta corrente fiscal) — fatos geradores de novembro/2026 vence em 09/12",
+   "categoria": "ICMS",
+   "status": "Vigente",
+   "prazo": "09/12/2026",
+   "informacoes": "Já divulgado em 25/11; volta por urgência (vence em 8 dias, quarta-feira). Recolhimento do ICMS apurado no regime normal até o dia 9 do mês subsequente, inclusive DIFAL de uso/consumo e ativo, segundo agenda estadual (agregador). Calendário oficial da SEFAZ-BA de dezembro não localizado.",
+   "acao": "Fechar a apuração de novembro e emitir os DAEs até 09/12/2026.",
+   "data_publicacao": "01/12/2026",
+   "publico": "Contribuintes de ICMS do regime normal (BA)",
+   "base": "RICMS-BA (Decreto 13.780/2012) — data via agenda de agregador",
+   "fonte": "https://www.contadores.cnt.br/agenda-tributaria/estadual/bahia/2026/10.html",
+   "fonte_nome": "Contadores.cnt (agenda estadual BA)",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": false,
+   "regime": "Presumido/Real",
+   "alerta_janela": "calendario"
+  },
+  {
+   "id": "fis-1201-06",
+   "setor": "fiscal",
+   "tipo": "prazo",
+   "data": "2027-01-09",
+   "titulo": "ICMS-BA regime normal — fatos geradores de dezembro/2026: dia 9/01/2027 cai em sábado",
+   "categoria": "ICMS",
+   "status": "Vigente",
+   "prazo": "09/01/2027",
+   "informacoes": "Pela regra do dia 9 do mês subsequente, o vencimento de janeiro cai em sábado (09/01/2027). Não foi localizada regra/calendário oficial da SEFAZ-BA indicando se há antecipação ou prorrogação.",
+   "acao": "Programar o recolhimento até sexta-feira, 08/01/2027, salvo confirmação diversa da SEFAZ-BA.",
+   "data_publicacao": "01/12/2026",
+   "publico": "Contribuintes de ICMS do regime normal (BA)",
+   "base": "RICMS-BA — calendário oficial não localizado",
+   "fonte": "https://www.contadores.cnt.br/agenda-tributaria/estadual/bahia/2026/10.html",
+   "fonte_nome": "Contadores.cnt (agenda estadual BA)",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": false,
+   "regime": "Presumido/Real",
+   "alerta_janela": "alerta"
+  },
+  {
+   "id": "fis-1201-07",
+   "setor": "fiscal",
+   "tipo": "prazo",
+   "data": "2027-01-29",
+   "titulo": "IRPJ e CSLL — 4º trimestre/2026 (quota única ou 1ª quota) e estimativa de dezembro: vencimento previsto em 29/01/2027",
+   "categoria": "IRPJ",
+   "status": "Vigente",
+   "prazo": "29/01/2027",
+   "informacoes": "Pela regra legal, o IRPJ/CSLL trimestral (Presumido e Real trimestral) e a estimativa mensal de dezembro vencem no último dia útil do mês seguinte; 31/01/2027 é domingo, logo 29/01/2027 (sexta). Data calculada pela regra legal; agenda oficial de janeiro/2027 ainda não publicada.",
+   "acao": "Fechar a apuração do 4º trimestre e o balanço de dezembro a tempo de recolher até 29/01/2027.",
+   "data_publicacao": "01/12/2026",
+   "publico": "Lucro Presumido e Lucro Real",
+   "base": "Lei 9.430/1996 (regra de vencimento) — agenda oficial de jan/2027 não localizada",
+   "fonte": "https://normas.receita.fazenda.gov.br/sijut2consulta/",
+   "fonte_nome": "Receita Federal — Normas (consulta)",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": false,
+   "regime": "Presumido/Real",
+   "alerta_janela": "alerta"
+  },
+  {
+   "id": "fis-1201-09",
+   "setor": "fiscal",
+   "tipo": "prazo",
+   "data": "2026-12-14",
+   "titulo": "EFD-Contribuições — competência outubro/2026 vence em 14/12",
+   "categoria": "PIS E COFINS",
+   "status": "Vigente",
+   "prazo": "14/12/2026",
+   "informacoes": "Já divulgado em 25/11; volta por urgência e agora com a data citada na agenda tributária de dezembro (ADE Corat 95/2026, segundo a imprensa): 10º dia útil do 2º mês subsequente.",
+   "acao": "Transmitir a EFD-Contribuições de outubro até 14/12/2026.",
+   "data_publicacao": "30/11/2026",
+   "publico": "Lucro Real e Presumido",
+   "base": "ADE Corat nº 95/2026 (agenda de dezembro)",
+   "fonte": "https://www.mixvale.com.br/2026/11/30/receita-federal-divulga-agenda-tributaria-de-dezembro-de-2026-com-11-entregas/",
+   "fonte_nome": "Mixvale",
+   "confiabilidade": "Baixa",
+   "nivel3": true,
+   "gratuito": null,
+   "destaque": false,
+   "regime": "Presumido/Real",
+   "alerta_janela": "calendario"
+  },
+  {
+   "id": "fis-1201-10",
+   "setor": "fiscal",
+   "tipo": "prazo",
+   "data": "2027-01-25",
+   "titulo": "PIS/Pasep e Cofins — fatos geradores de dezembro/2026 (último período antes da CBS): vencimento previsto em 25/01/2027",
+   "categoria": "PIS E COFINS",
+   "status": "Vigente",
+   "prazo": "25/01/2027",
+   "informacoes": "Pela regra do dia 25 do mês seguinte, a última apuração mensal de PIS/Cofins (dezembro/2026) vence em 25/01/2027 (segunda-feira). Data calculada pela regra legal; agenda oficial de janeiro/2027 não publicada.",
+   "acao": "Recolher PIS/Cofins de dezembro até 25/01/2027 e encerrar a apuração dos créditos remanescentes.",
+   "data_publicacao": "01/12/2026",
+   "publico": "Lucro Real e Presumido",
+   "base": "Lei 10.637/2002 e 10.833/2003 (regra de vencimento)",
+   "fonte": "https://normas.receita.fazenda.gov.br/sijut2consulta/",
+   "fonte_nome": "Receita Federal — Normas (consulta)",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": false,
+   "regime": "Presumido/Real",
+   "alerta_janela": "alerta"
+  },
+  {
+   "id": "fis-1201-14",
+   "setor": "fiscal",
+   "tipo": "prazo",
+   "data": "2026-12-15",
+   "titulo": "EFD-Reinf — competência novembro/2026 vence em 15/12",
+   "categoria": "OBRIGAÇÕES ACESSÓRIAS E CONTROLE",
+   "status": "Vigente",
+   "prazo": "15/12/2026",
+   "informacoes": "Já divulgado em 25/11; volta por urgência e agora com a data citada na agenda de dezembro (ADE Corat 95/2026, segundo a imprensa). A NT 05/2026 (R-2010 com saldo líquido para a DCTFWeb) é obrigatória desde a competência 09/2026.",
+   "acao": "Transmitir a EFD-Reinf de novembro até 15/12/2026, antes de fechar a DCTFWeb.",
+   "data_publicacao": "30/11/2026",
+   "publico": "Todos os clientes com retenções/eventos Reinf",
+   "base": "ADE Corat nº 95/2026",
+   "fonte": "https://www.contabeis.com.br/noticias/81276/receita-federal-libera-agenda-tributaria-de-dezembro-de-2026/",
+   "fonte_nome": "Contábeis",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": false,
+   "regime": "Todos",
+   "alerta_janela": "calendario"
+  },
+  {
+   "id": "fis-1201-15",
+   "setor": "fiscal",
+   "tipo": "prazo",
+   "data": "2027-01-29",
+   "titulo": "DCTFWeb — competência dezembro/2026: vencimento previsto em 29/01/2027",
+   "categoria": "OBRIGAÇÕES ACESSÓRIAS E CONTROLE",
+   "status": "Vigente",
+   "prazo": "29/01/2027",
+   "informacoes": "Desde a IN RFB 2.248/2025, a DCTFWeb mensal vence no último dia útil do mês seguinte; 31/01/2027 é domingo, logo 29/01/2027. Data calculada pela regra; agenda de janeiro/2027 não publicada.",
+   "acao": "Programar a transmissão da DCTFWeb de dezembro até 29/01/2027.",
+   "data_publicacao": "01/12/2026",
+   "publico": "Todos os clientes",
+   "base": "IN RFB nº 2.248/2025",
+   "fonte": "https://fenacon.org.br/noticias/contribuintes-ganham-mais-tempo-para-entregar-a-dctfweb/",
+   "fonte_nome": "Fenacon",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": false,
+   "regime": "Todos",
+   "alerta_janela": "alerta"
+  },
+  {
+   "id": "fis-1201-16",
+   "setor": "fiscal",
+   "tipo": "prazo",
+   "data": "2027-01-20",
+   "titulo": "DAS do Simples Nacional — competência dezembro/2026: vencimento em 20/01/2027",
+   "categoria": "SIMPLES NACIONAL",
+   "status": "Vigente",
+   "prazo": "20/01/2027",
+   "informacoes": "Vencimento no dia 20 do mês subsequente; 20/01/2027 é quarta-feira. É o último DAS antes da inclusão de IBS/CBS no Simples (a partir das competências de 2027). Data calculada pela regra legal.",
+   "acao": "Transmitir o PGDAS-D e emitir o DAS de dezembro até 20/01/2027.",
+   "data_publicacao": "01/12/2026",
+   "publico": "Optantes pelo Simples Nacional",
+   "base": "LC 123/2006, art. 21 (regra de vencimento)",
+   "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade",
+   "fonte_nome": "Receita Federal",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": false,
+   "regime": "Simples",
+   "alerta_janela": "alerta"
+  },
+  {
+   "id": "fis-1201-19",
+   "setor": "fiscal",
+   "tipo": "prazo",
+   "data": "2027-01-29",
+   "titulo": "PGFN: transação do Edital PGDAU 6/2026 (dívidas até R$ 45 milhões) com adesão prorrogada até 29/01/2027",
+   "categoria": "PARCELAMENTOS E NEGOCIAÇÕES",
+   "status": "Vigente",
+   "prazo": "29/01/2027",
+   "informacoes": "Segundo a página da PGFN e análises de escritórios, o Edital 10/2026 reabriu a adesão ao Edital 6/2026 até 29/01/2027, para débitos inscritos até 03/07/2026. Divergência entre fontes quanto às datas de corte das inscrições (03/03 x 03/07/2026), confirmar no órgão oficial; adesão pelo Regularize.",
+   "acao": "Levantar débitos inscritos dos clientes no Regularize e simular a adesão antes de 29/01/2027.",
+   "data_publicacao": "01/10/2026",
+   "publico": "Empresas com débitos inscritos em dívida ativa da União",
+   "base": "Edital PGDAU nº 6/2026, com redação do Edital nº 10/2026",
+   "fonte": "https://www.gov.br/pgfn/pt-br/servicos/orientacoes-contribuintes/acordo-de-transacao/edital-no-6-2026",
+   "fonte_nome": "PGFN",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": false,
+   "regime": "Todos",
+   "alerta_janela": "alerta"
+  },
+  {
+   "tipo": "prazo",
+   "prazo": "07/12/2026",
+   "regime": null,
+   "gratuito": null,
+   "destaque": false,
+   "nivel3": false,
+   "alerta_janela": "calendario",
+   "id": "aut-1201-01",
+   "setor": "automacao",
+   "data": "2026-12-07",
+   "titulo": "NFS-e Nacional: Release 2 da NT 009 em testes desde 24/11; produção dos releases 1 a 3 passa a ser prevista para 07/12 e a do release 4 (Simples Nacional) para 24/12/2026",
+   "categoria": "APIS, WEBSERVICES E PLATAFORMAS",
+   "status": "Previsto",
+   "informacoes": "O comunicado do CGNFS-e no Portal Nacional da NFS-e informa o Release 2 das evoluções da NT 009 (itens 2.9 a 2.14: versão da calculadora de IBS/CBS, dados do tomador, comércio exterior, entre outros) disponível em produção restrita desde 24/11/2026. Fontes secundárias que citam o cronograma oficial indicam produção dos releases 1, 2 e 3 em 07/12/2026 e do release 4 (ajustes do Simples Nacional) em 24/12/2026 — diferente dos 01/12 divulgados em 25/11. Divergência entre fontes, confirmar no órgão oficial.",
+   "acao": "Testar a emissão em produção restrita e confirmar com os fornecedores de emissores/ERP a versão compatível com a NT 009 antes de 07/12; revisar integrações que leem o XML da NFS-e.",
+   "data_publicacao": "25/11/2026",
+   "publico": "Escritório / clientes emissores de NFS-e e equipes de integração",
+   "base": "Nota Técnica SE/CGNFS-e nº 009 (v1.01)",
+   "fonte": "https://www.gov.br/nfse/pt-br/noticias/cgnfs-e-informa-disponibilizado-no-ambiente-de-testes-o-release-2-das-evolucoes-da-nota-tecnica-009",
+   "fonte_nome": "Portal Nacional da NFS-e (CGNFS-e)",
+   "confiabilidade": "Média"
+  },
+  {
+   "id": "soc-1201-02",
+   "setor": "societario",
+   "tipo": "prazo",
+   "data": "2026-12-22",
+   "titulo": "IN DREI/MEMP nº 1/2026: prazo de 180 dias para as Juntas Comerciais adequarem sistemas ao Cadastro Estadual de Empresas termina por volta de 22/12/2026",
+   "categoria": "ALTERAÇÕES CONTRATUAIS E REGISTRO",
+   "status": "Vigente",
+   "prazo": "22/12/2026",
+   "informacoes": "Já divulgado em 25/11; volta por urgência: contados 180 dias da publicação no DOU de 25/06/2026 (conforme indexação), o prazo de adequação das Juntas, inclusive a JUCEB, termina por volta de 22/12/2026. A data foi calculada pela equipe e não consta de ato da JUCEB. O prazo pode ser prorrogado pelo DREI a pedido justificado, e não se exige adequação retroativa dos registros anteriores.",
+   "acao": "Providência: antes de protocolar atos na JUCEB no fim de dezembro, conferir se o formulário ou integrador mudou (novos atributos cadastrais e naturezas jurídicas) e prever folga de prazo para exigências.",
+   "data_publicacao": "25/06/2026",
+   "publico": "Equipe societária (registro na JUCEB)",
+   "base": "IN DREI/MEMP nº 1, de 22/06/2026",
+   "fonte": "https://www.gov.br/empresas-e-negocios/pt-br/drei/legislacao/instrucoes-normativas/arquivos-instrucoes-normativas-em-vigor/IN_DREI_MEMP_1_2026_anexo_ajustado.pdf",
+   "fonte_nome": "DREI / gov.br",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "gratuito": null,
+   "destaque": false,
+   "regime": null,
+   "alerta_janela": "calendario"
+  },
+  {
+   "regime": null,
+   "gratuito": null,
+   "nivel3": false,
+   "destaque": false,
+   "id": "pes-1201-02",
+   "setor": "pessoal",
+   "tipo": "prazo",
+   "data": "2026-12-15",
+   "titulo": "Jornada de 42h: 15/12 é o último dia para fechar acordo ou convenção coletiva antes da vigência em 16/12; STF ainda sem data para o mérito",
+   "categoria": "LEGISLAÇÃO TRABALHISTA",
+   "status": "Em vigor a partir de 16/12/2026 (liminar do STF vigente; mérito pendente)",
+   "prazo": "15/12/2026",
+   "informacoes": "Já divulgado em 25/11; volta por urgência (faltam 14 dias). Pela liminar de Flávio Dino (ADIs 8.041/8.042), sem acordo coletivo até 15/12/2026 a empresa pode distribuir as 42 horas em cinco dias de até 8h24, mantidos os dois repousos. Até 01/12 não foi localizada data de julgamento no plenário presencial (Fachin sinalizou prioridade após liberação pelo relator); a AGU pediu a revogação da liminar e a ADI 8.051 da CNI contra o Decreto 13.173 e a Portaria MTE 2.041 aguarda análise. Nenhuma das ações suspende o calendário.",
+   "acao": "Fechar até 15/12 com cada cliente a nova escala (acordo/CCT ou distribuição em 5 dias de até 8h24), atualizar o horário contratual e o divisor (210) na folha e comunicar os empregados.",
+   "data_publicacao": "17/11/2026",
+   "publico": "DP e todos os clientes com empregados em jornada de 44h/escala 6x1",
+   "base": "EC nº 141/2026; Decreto nº 13.173/2026; Portaria MTE nº 2.041/2026; decisão cautelar nas ADIs 8.041/8.042",
+   "fonte": "https://conjur.com.br/2026-nov-17/fim-da-escala-6x1-sera-julgado-diretamente-no-merito-decide-dino/",
+   "fonte_nome": "ConJur",
+   "confiabilidade": "Média",
+   "alerta_janela": "calendario"
+  },
+  {
+   "regime": null,
+   "gratuito": null,
+   "nivel3": false,
+   "destaque": false,
+   "id": "pes-1201-04",
+   "setor": "pessoal",
+   "tipo": "prazo",
+   "data": "2026-12-14",
+   "titulo": "eSocial: produção restrita em 07/12 e produção em 14/12 da etapa seguinte da NT S-1.3 nº 07/2026",
+   "categoria": "ESOCIAL",
+   "status": "Previsto",
+   "prazo": "14/12/2026",
+   "informacoes": "Já divulgado em 25/11; volta por urgência (produção restrita em 07/12 e produção em 14/12/2026, dentro de 15 dias). O cronograma da NT 07/2026 indica ainda a última etapa em produção em 18/01/2027.",
+   "acao": "Confirmar com o fornecedor do software de folha a atualização dos leiautes antes de 14/12 e testar em produção restrita a partir de 07/12.",
+   "data_publicacao": "20/10/2026",
+   "publico": "DP / TI de folha",
+   "base": "NT S-1.3 nº 07/2026 (rev. 20/10/2026)",
+   "fonte": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/nota-tecnica-s-1-3-07-2026-rev-20-10-2026.pdf",
+   "fonte_nome": "eSocial (gov.br)",
+   "confiabilidade": "Média",
+   "alerta_janela": "calendario"
+  },
+  {
+   "regime": null,
+   "gratuito": null,
+   "nivel3": true,
+   "destaque": false,
+   "id": "pes-1201-05",
+   "setor": "pessoal",
+   "tipo": "prazo",
+   "data": "2026-12-15",
+   "titulo": "eSocial: eventos periódicos da competência novembro/2026 até 15/12/2026 (terça-feira)",
+   "categoria": "PRAZOS E OBRIGAÇÕES DA FOLHA",
+   "status": "Vigente",
+   "prazo": "15/12/2026",
+   "informacoes": "Já divulgado em 25/11; volta por urgência (vence em 14 dias). S-1200/S-1210/S-1299 da competência 11/2026 vencem no dia 15 do mês seguinte. Desde 23/11, S-1210 com dependente de CPF inválido é rejeitado (NT 07/2026), o que pode travar o fechamento.",
+   "acao": "Validar CPFs de dependentes e fechar a folha de novembro com antecedência para evitar rejeições do S-1210 próximo ao prazo.",
+   "data_publicacao": "25/11/2026",
+   "publico": "DP",
+   "base": "Manual de Orientação do eSocial (prazo dos eventos periódicos)",
+   "fonte": "https://rolmyjuncontabilidade.com.br/financas/obrigacoes-trabalhistas/esocial-prazos/",
+   "fonte_nome": "Rolmyjun Contabilidade (conteúdo explicativo)",
+   "confiabilidade": "Média",
+   "alerta_janela": "calendario"
+  },
+  {
+   "regime": null,
+   "gratuito": null,
+   "nivel3": false,
+   "destaque": false,
+   "id": "pes-1201-06",
+   "setor": "pessoal",
+   "tipo": "prazo",
+   "data": "2026-12-18",
+   "titulo": "18/12/2026: 2ª parcela do 13º, FGTS Digital, DARF da DCTFWeb (INSS e IRRF) de novembro e DCTFWeb anual do 13º",
+   "categoria": "PRAZOS E OBRIGAÇÕES DA FOLHA",
+   "status": "Vigente",
+   "prazo": "18/12/2026",
+   "informacoes": "Já divulgado em 25/11; volta como lembrete do fechamento de dezembro. Como 20/12/2026 é domingo, os vencimentos são antecipados para sexta, 18/12. No 13º, INSS e IRRF incidem sobre o valor integral na 2ª parcela; o IRRF do 13º é exclusivo na fonte e aplica a redução da Lei 15.270/2025. Divergência entre fontes sobre a 2ª parcela (18/12 x 20/12), confirmar no órgão oficial.",
+   "acao": "Programar pagamentos e guias para até 18/12 e conferir, no cálculo do 13º, a base integral de INSS/IRRF e a redução do IRRF até R$ 7.350.",
+   "data_publicacao": "25/11/2026",
+   "publico": "DP e financeiro dos clientes",
+   "base": "Lei nº 4.749/1965; Lei nº 14.438/2022; Lei nº 15.270/2025",
+   "fonte": "https://www.gazetasp.com.br/economia/13o-salario-de-2026-tem-primeira-parcela-ate-30-de-novembro-e-segunda-deve-ser-antecipada-para-18-de-dezembro/",
+   "fonte_nome": "Gazeta SP",
+   "confiabilidade": "Média",
+   "alerta_janela": "calendario"
+  },
+  {
+   "regime": null,
+   "gratuito": null,
+   "nivel3": false,
+   "destaque": false,
+   "id": "rh-1201-03",
+   "setor": "rh",
+   "tipo": "evento",
+   "data": "2026-12-29",
+   "titulo": "29/12 — IBGE divulga PNAD Contínua do trimestre encerrado em novembro/2026",
+   "categoria": "DATAS, EVENTOS E MOTIVAÇÃO",
+   "status": "Previsto",
+   "prazo": "29/12/2026",
+   "informacoes": "Data informada na divulgação de 27/11/2026. Será o primeiro retrato do mercado de trabalho com a contratação de temporários de fim de ano.",
+   "acao": "Agendar a leitura do resultado para o primeiro informe de janeiro aos clientes.",
+   "data_publicacao": "27/11/2026",
+   "publico": "RH",
+   "base": "Calendário de divulgação do IBGE (citado pela Agência Gov)",
+   "fonte": "https://agenciagov.ebc.com.br/noticias/202611/desemprego-cai-no-pais-e-iguala-menor-patamar-da-serie",
+   "fonte_nome": "Agência Gov",
+   "confiabilidade": "Média",
+   "alerta_janela": "calendario"
+  },
+  {
+   "regime": null,
+   "gratuito": null,
+   "nivel3": false,
+   "destaque": false,
+   "id": "ger-1201-03",
+   "setor": "geral",
+   "tipo": "prazo",
+   "data": "2026-12-04",
+   "titulo": "CFC fixa anuidade 2027 (Resolução CFC 1.807/2026): R$ 749 para contadores e desconto de 5% para quem aderiu ao Domicílio Eletrônico, se requerido até 04/12",
+   "categoria": "PROFISSÃO, ÉTICA E MERCADO (CFC, CRC-BA)",
+   "status": "Publicada; vigência a partir de 01/01/2027",
+   "prazo": "04/12/2026",
+   "informacoes": "A Resolução CFC nº 1.807, de 18/11/2026, publicada no DOU de 24/11/2026 segundo a imprensa especializada, fixa anuidades, taxas e multas dos CRCs para 2027: R$ 749 (contador) e R$ 662 (técnico), vencimento em 31/03/2027 e descontos para pagamento em cota única até 28/02/2027. Quem aderiu ao Domicílio Eletrônico em 2026 tem 5% adicional, desde que requerido até 04/12/2026. Texto oficial não aberto nesta pesquisa; conferir valores no DOU/CFC.",
+   "acao": "Conferir até 04/12 se todos os profissionais e a organização contábil aderiram ao Domicílio Eletrônico e fizeram o requerimento do desconto junto ao CRC-BA.",
+   "data_publicacao": "24/11/2026",
+   "publico": "Contadores, técnicos e organização contábil registrados no CRC-BA",
+   "base": "Resolução CFC nº 1.807, de 18/11/2026",
+   "fonte": "https://www.contabeis.com.br/noticias/81160/cfc-define-anuidades-de-2027-contador-pagara-r-749/",
+   "fonte_nome": "Contábeis (reprodução da Resolução CFC 1.807/2026)",
+   "confiabilidade": "Média",
+   "alerta_janela": "calendario"
+  },
+  {
+   "regime": null,
+   "gratuito": null,
+   "nivel3": true,
+   "destaque": false,
+   "id": "cont-1201-01",
+   "setor": "contabil",
+   "tipo": "prazo",
+   "data": "2026-12-07",
+   "titulo": "CPC 34 (exploração de recursos minerais, correlato à IFRS 6) em audiência pública até 07/12/2026",
+   "categoria": "NORMAS CONTÁBEIS",
+   "status": "Consulta pública",
+   "prazo": "07/12/2026",
+   "informacoes": "Comentário especializado informa que a minuta do CPC 34, pronunciamento até hoje não editado, está em audiência pública (Edital 05/2026) até 07/12/2026, ligada à IFRS 6. Ata do CFC de setembro/2026 registra aprovação do CPC 34 para audiência, mas o edital oficial não foi aberto; data e escopo dependem de confirmação no CPC/CFC/CVM.",
+   "acao": "Verificar no site do CPC o edital e o prazo; se houver cliente de mineração ou exploração mineral, avaliar se vale enviar comentários.",
+   "data_publicacao": "Não confirmada",
+   "publico": "Equipe contábil; clientes de mineração",
+   "base": "Edital de audiência pública CPC 05/2026 (não aberto; citado por fonte secundária)",
+   "fonte": "https://grupocpcon.com/artigos/cpc-34-recursos-minerais",
+   "fonte_nome": "Grupo CPCon (artigo)",
+   "confiabilidade": "Baixa",
+   "alerta_janela": "calendario"
+  },
+  {
+   "regime": null,
+   "gratuito": null,
+   "nivel3": false,
+   "destaque": false,
+   "id": "cont-1201-02",
+   "setor": "contabil",
+   "tipo": "prazo",
+   "data": "2026-12-07",
+   "titulo": "Encerram em 07/12 as consultas públicas da Revisão CPC nº 31 e da OCPC 06 (R1) — já divulgado em 25/11; volta por urgência",
+   "categoria": "NORMAS CONTÁBEIS",
+   "status": "Consulta pública",
+   "prazo": "07/12/2026",
+   "informacoes": "Já divulgado em 25/11; volta por urgência (vence em 6 dias). A Revisão CPC 31 (Consulta Pública SNC 04/26) incorpora alterações do IASB com vigência prevista para 2027, inclusive reflexos do CPC 51; a OCPC 06 (R1) (SNC 05/26) revisa as informações financeiras pro forma. Sem fato novo sobre o conteúdo.",
+   "acao": "Conferir se há comentários a enviar até 07/12 e registrar quais alterações da Revisão 31 afetam clientes no fechamento de 2027.",
+   "data_publicacao": "25/11/2026",
+   "publico": "Equipe contábil",
+   "base": "Consultas Públicas CVM/SNC 04/26 e 05/26 (CFC, CPC e CVM)",
+   "fonte": "https://cfc.org.br/noticias/cfc-cpc-e-cvm-abrem-consulta-publica-sobre-novas-regras-para-informacoes-financeiras/",
+   "fonte_nome": "CFC",
+   "confiabilidade": "Alta",
+   "alerta_janela": "calendario"
+  },
+  {
+   "id": "fis-11",
+   "setor": "fiscal",
+   "tipo": "prazo",
+   "data": "2026-12-18",
+   "titulo": "BA: adesão ao edital de transação de ICMS da PGE/SEFAZ-BA até 18/12/2026",
+   "categoria": "PARCELAMENTOS E NEGOCIAÇÕES",
+   "status": "Vigente",
+   "prazo": "18/12/2026",
+   "informacoes": "[Já divulgado em 25/11/2026; mantido apenas no calendário, sem nova verificação nesta edição.] Cerca de 50 mil contribuintes podem aderir até 18/12 ao Edital de Transação por Adesão nº 02/2026 (créditos de ICMS inscritos em dívida ativa de difícil recuperação, pequeno valor ou de empresas em recuperação judicial), com descontos de até 95% sobre multas e acréscimos moratórios (não sobre o principal) e parcelamento em até 6 vezes; adesão por Processo Administrativo Fiscal, na Carta de Serviços da SEFAZ-BA (modelo 'Edital – PGE').",
+   "acao": "Levantar débitos inscritos dos clientes na Bahia, simular e protocolar a adesão antes de 18/12/2026.",
+   "data_publicacao": "16/10/2026",
+   "publico": "Contribuintes do ICMS-BA com débitos em dívida ativa",
+   "base": "Edital de Transação por Adesão PGE-BA nº 02/2026",
+   "fonte": "https://www.ba.gov.br/pge/transacao-fiscal",
+   "fonte_nome": "PGE-BA",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "regime": "Todos",
+   "gratuito": null,
+   "destaque": false,
+   "alerta_janela": "calendario"
+  },
+  {
+   "id": "fis-12",
+   "setor": "fiscal",
+   "tipo": "prazo",
+   "data": "2026-12-30",
+   "titulo": "Receita Federal: adesão aos Editais de Transação RFB 9 e 10/2026 prorrogada até 30/12/2026",
+   "categoria": "PARCELAMENTOS E NEGOCIAÇÕES",
+   "status": "Vigente",
+   "prazo": "30/12/2026",
+   "informacoes": "[Já divulgado em 25/11/2026; mantido apenas no calendário, sem nova verificação nesta edição.] A Portaria RFB 742/2026 (DOU de 29/10/2026) prorrogou só o prazo: Edital 9 (contencioso administrativo, débitos até R$ 50 milhões por processo; adesão até 23h59) e Edital 10 (pequeno valor, até 60 salários mínimos por processo, para PF, MEI, ME e EPP; adesão até 20h59). Débitos do Simples Nacional não entram (exceto multas por atraso de obrigações acessórias). Divergência entre fontes quanto aos percentuais de desconto do Edital 9 (65%, 70% ou até 100% de juros/multas), confirmar no órgão oficial.",
+   "acao": "Revisar processos administrativos em contencioso dos clientes e avaliar adesão via e-CAC até 30/12/2026.",
+   "data_publicacao": "29/10/2026",
+   "publico": "Contribuintes com débitos em contencioso administrativo na RFB",
+   "base": "Portaria RFB 742/2026; Editais RFB 9 e 10/2026",
+   "fonte": "https://online.crcsp.org.br/portal/noticias/noticia.asp?c=11432",
+   "fonte_nome": "CRC-SP (reprodução de notícia da RFB)",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "regime": "Todos",
+   "gratuito": null,
+   "destaque": false,
+   "alerta_janela": "calendario"
+  },
+  {
+   "id": "fis-13",
+   "setor": "fiscal",
+   "tipo": "prazo",
+   "data": "2027-01-29",
+   "titulo": "PGFN: Desenrola MEI (Edital PGDAU 9/2026) com adesão prorrogada até 29/01/2027",
+   "categoria": "PARCELAMENTOS E NEGOCIAÇÕES",
+   "status": "Vigente",
+   "prazo": "29/01/2027",
+   "informacoes": "[Já divulgado em 25/11/2026; mantido apenas no calendário, sem nova verificação nesta edição.] O Edital PGDAU nº 10/2026 (DOU de 01/10/2026) prorrogou a adesão à transação do MEI até 19h de 29/01/2027, para débitos inscritos até 03/07/2026, pelo Regularize. Prazo além da janela de 60 dias, registrado como contexto.",
+   "acao": "Clientes MEI com débitos inscritos: avaliar adesão no Regularize.",
+   "data_publicacao": "01/10/2026",
+   "publico": "MEI",
+   "base": "Edital PGDAU 9/2026, alterado pelo Edital PGDAU 10/2026",
+   "fonte": "https://www.gov.br/pgfn/pt-br/servicos/orientacoes-contribuintes/acordo-de-transacao/transacao-por-adesao-destinada-ao-microempreendedor-individual-mei-edital-no-9-2026",
+   "fonte_nome": "PGFN",
+   "confiabilidade": "Alta",
+   "nivel3": false,
+   "regime": "Simples",
+   "gratuito": null,
+   "destaque": false,
+   "alerta_janela": "alerta"
+  },
+  {
+   "id": "fis-18",
+   "setor": "fiscal",
+   "tipo": "prazo",
+   "data": "2026-12-20",
+   "titulo": "Simples Nacional: cancelamento das opções para 2027 (Simples e regime regular de IBS/CBS) até 20/12/2026",
+   "categoria": "SIMPLES NACIONAL",
+   "status": "Vigente",
+   "prazo": "20/12/2026",
+   "informacoes": "[Já divulgado em 25/11/2026; mantido apenas no calendário, sem nova verificação nesta edição.] A Resolução CGSN 194/2026 (DOU de 28/09/2026) fixou de 03/11 a 20/12/2026 o período para cancelar, em caráter irretratável, as opções feitas (Simples para 2027 até 15/10; regime regular de IBS/CBS fora do DAS de 01/09 a 30/10/2026, válido para jan–jun/2027). 20/12/2026 é domingo — confirmar no Portal do Simples se o sistema aceita até essa data. Proposta do CFC de estender o prazo ao fim de dezembro não foi confirmada como aprovada.",
+   "acao": "Revisar com cada cliente do Simples a opção pelo regime regular de IBS/CBS (efeito no crédito dos adquirentes) e cancelar, se for o caso, até 18/12/2026 (último dia útil antes do prazo).",
+   "data_publicacao": "28/09/2026",
+   "publico": "Optantes pelo Simples Nacional (exceto MEI)",
+   "base": "Resolução CGSN 194/2026 (altera Res. CGSN 186/2026)",
+   "fonte": "https://fenacon.org.br/wp-content/uploads/2026/09/Resolucao-CGSN-no-194-DE-25-DE-setembro-DE-2026-Resolucao-CGSN-no-194-DE-25-DE-setembro-DE-2026-DOU-Imprensa-Naciona.pdf",
+   "fonte_nome": "Fenacon (reprodução do DOU)",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "regime": "Simples",
+   "gratuito": null,
+   "destaque": false,
+   "alerta_janela": "calendario"
+  },
+  {
+   "id": "fis-24",
+   "setor": "fiscal",
+   "tipo": "prazo",
+   "data": "2026-12-21",
+   "titulo": "DAS do Simples Nacional — competência novembro/2026",
+   "categoria": "SIMPLES NACIONAL",
+   "status": "Vigente",
+   "prazo": "21/12/2026",
+   "informacoes": "[Já divulgado em 25/11/2026; mantido apenas no calendário, sem nova verificação nesta edição.] Vencimento no dia 20 do mês subsequente; em 2026 o dia 20/12 cai em domingo e, pela regra do CGSN, prorroga-se para o primeiro dia útil (21/12). Em dez/2025, com o dia 20 num sábado, o PGDAS-D foi para 22/12. Data calculada pela regra legal; Agenda Tributária oficial de dezembro/2026 (ADE Corat) não localizada/acessada — confirmar.",
+   "acao": "Gerar PGDAS-D e DAS de novembro e pagar até 21/12/2026.",
+   "data_publicacao": "Não se aplica",
+   "publico": "Optantes pelo Simples Nacional",
+   "base": "Resolução CGSN 140/2018",
+   "fonte": "https://contadores.cnt.br/projetos/25/noticias/tecnicas/2025/12/22/obrigacoes-acessorias-que-vencem-antes-do-natal-e-ano-novo-exigem-atencao-redobrada-em-dezembro-veja-prazos.html",
+   "fonte_nome": "Contadores.cnt.br",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "regime": "Simples",
+   "gratuito": null,
+   "destaque": false,
+   "alerta_janela": "calendario"
+  },
+  {
+   "id": "fis-25",
+   "setor": "fiscal",
+   "tipo": "prazo",
+   "data": "2026-12-24",
+   "titulo": "PIS/Pasep e Cofins (cumulativo e não cumulativo) — fatos geradores de novembro/2026",
+   "categoria": "PIS E COFINS",
+   "status": "Vigente",
+   "prazo": "24/12/2026",
+   "informacoes": "[Já divulgado em 25/11/2026; mantido apenas no calendário, sem nova verificação nesta edição.] Vencimento no dia 25 do mês subsequente, antecipado quando não houver expediente bancário; 25/12/2026 é feriado (Natal), logo o pagamento deve ocorrer até 24/12. Data calculada pela regra legal; Agenda Tributária oficial de dezembro/2026 (ADE Corat) não localizada/acessada — confirmar.",
+   "acao": "Recolher PIS/Cofins de novembro até 24/12/2026.",
+   "data_publicacao": "Não se aplica",
+   "publico": "PJ do Lucro Presumido e Real",
+   "base": "Lei 10.637/2002; Lei 10.833/2003; Lei 9.718/1998",
+   "fonte": "https://normas.receita.fazenda.gov.br/sijut2consulta/",
+   "fonte_nome": "Receita Federal (Sijut)",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "regime": "Presumido/Real",
+   "gratuito": null,
+   "destaque": false,
+   "alerta_janela": "calendario"
+  },
+  {
+   "id": "fis-26",
+   "setor": "fiscal",
+   "tipo": "prazo",
+   "data": "2026-12-25",
+   "titulo": "EFD ICMS/IPI (Bahia) — referência novembro/2026",
+   "categoria": "OBRIGAÇÕES ACESSÓRIAS E CONTROLE",
+   "status": "Vigente (a confirmar)",
+   "prazo": "25/12/2026",
+   "informacoes": "[Já divulgado em 25/11/2026; mantido apenas no calendário, sem nova verificação nesta edição.] Comunicado da SEFAZ-BA (2014) indica o dia 25 para entrega da EFD por todos os contribuintes do ICMS, exceto Simples. 25/12/2026 é feriado: confirmar na SEFAZ-BA se o prazo é antecipado ou prorrogado. Fonte antiga; regra vigente não confirmada em texto atual do RICMS-BA.",
+   "acao": "Transmitir a EFD ICMS/IPI de novembro preferencialmente até 24/12/2026.",
+   "data_publicacao": "Não se aplica",
+   "publico": "Contribuintes do ICMS-BA (exceto Simples)",
+   "base": "RICMS-BA; Ajuste SINIEF 2/2009",
+   "fonte": "https://www.legisweb.com.br/noticia/?id=11891",
+   "fonte_nome": "LegisWeb (comunicado SEFAZ-BA)",
+   "confiabilidade": "Baixa",
+   "nivel3": false,
+   "regime": "Presumido/Real",
+   "gratuito": null,
+   "destaque": false,
+   "alerta_janela": "calendario"
+  },
+  {
+   "id": "fis-27",
+   "setor": "fiscal",
+   "tipo": "prazo",
+   "data": "2026-12-20",
+   "titulo": "DIRBI — período de apuração outubro/2026",
+   "categoria": "OBRIGAÇÕES ACESSÓRIAS E CONTROLE",
+   "status": "Vigente (data a confirmar)",
+   "prazo": "20/12/2026",
+   "informacoes": "[Já divulgado em 25/11/2026; mantido apenas no calendário, sem nova verificação nesta edição.] A DIRBI vence no dia 20 do 2º mês subsequente (a agenda de novembro/2026 a listou no dia 20). 20/12/2026 é domingo: confirmar na agenda oficial se há antecipação para 18/12. Segundo notícia, a declaração foi ampliada para 173 itens de benefícios. Data calculada pela regra legal; Agenda Tributária oficial de dezembro/2026 (ADE Corat) não localizada/acessada — confirmar.",
+   "acao": "Transmitir a DIRBI de outubro até 18/12/2026 por segurança.",
+   "data_publicacao": "Não se aplica",
+   "publico": "PJ que usufruem de benefícios fiscais federais",
+   "base": "IN RFB 2.198/2024",
+   "fonte": "https://fenacon.org.br/?p=56004",
+   "fonte_nome": "Fenacon (agenda nov/2026)",
+   "confiabilidade": "Baixa",
+   "nivel3": false,
+   "regime": "Presumido/Real",
+   "gratuito": null,
+   "destaque": false,
+   "alerta_janela": "calendario"
+  },
+  {
+   "id": "fis-28",
+   "setor": "fiscal",
+   "tipo": "prazo",
+   "data": "2027-01-01",
+   "titulo": "01/01/2027: início da cobrança da CBS, extinção de PIS/Cofins e IBS/CBS no Simples",
+   "categoria": "REFORMA TRIBUTÁRIA — IBS, CBS E IS",
+   "status": "Em vigor a partir de 01/01/2027",
+   "prazo": "01/01/2027",
+   "informacoes": "[Já divulgado em 25/11/2026; mantido apenas no calendário, sem nova verificação nesta edição.] Em 2027 começa a cobrança efetiva da CBS e extinguem-se PIS e Cofins; a Resolução CGSN 190/2026 incorpora CBS e IBS ao Simples a partir de 01/01/2027. Em 2026 seguem as alíquotas-teste (CBS 0,9% e IBS 0,1%), destacadas no XML sem recolhimento. A terceira fase da DeRE está marcada para 01/01/2027. Também a partir de 01/01/2027 os benefícios do Convênio ICMS 133/2026 exigem observância das condições de PIS/Cofins/IPI.",
+   "acao": "Concluir parametrização de cadastros, CST/cClassTrib e ERPs dos clientes até o fim de dezembro.",
+   "data_publicacao": "Não se aplica",
+   "publico": "Todos os contribuintes",
+   "base": "LC 214/2025; Resolução CGSN 190/2026",
+   "fonte": "https://www.machadomeyer.com.br/pt/inteligencia-juridica/publicacoes-ij/tributario-ij/reforma-tributaria-simples-nacional-incorpora-ibs-e-cbs-e-exige-nfs-e-nacional",
+   "fonte_nome": "Machado Meyer",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "regime": "Todos",
+   "gratuito": null,
+   "destaque": false,
+   "alerta_janela": "calendario"
+  },
+  {
+   "id": "fis-29",
+   "setor": "fiscal",
+   "tipo": "prazo",
+   "data": "2026-12-31",
+   "titulo": "DCTFWeb — competência novembro/2026 (último dia útil de dezembro)",
+   "categoria": "OBRIGAÇÕES ACESSÓRIAS E CONTROLE",
+   "status": "Vigente",
+   "prazo": "Último dia útil de dezembro/2026",
+   "informacoes": "[Já divulgado em 25/11/2026; mantido apenas no calendário, sem nova verificação nesta edição.] Desde a IN RFB 2.248/2025 a DCTFWeb mensal vence no último dia útil do mês seguinte ao fato gerador (o vencimento dos tributos não mudou). Confirmar na agenda oficial se 31/12/2026 é considerado dia útil para fins fiscais.",
+   "acao": "Transmitir a DCTFWeb de novembro até 30/12/2026 por segurança.",
+   "data_publicacao": "Não se aplica",
+   "publico": "Todos os obrigados à DCTFWeb",
+   "base": "IN RFB 2.237/2024, alterada pela IN RFB 2.248/2025",
+   "fonte": "https://fenacon.org.br/noticias/contribuintes-ganham-mais-tempo-para-entregar-a-dctfweb/",
+   "fonte_nome": "Fenacon",
+   "confiabilidade": "Média",
+   "nivel3": false,
+   "regime": "Todos",
+   "gratuito": null,
+   "destaque": false,
+   "alerta_janela": "calendario"
+  },
+  {
+   "regime": null,
+   "gratuito": null,
+   "destaque": false,
+   "nivel3": false,
+   "id": "ger-12",
+   "setor": "geral",
+   "tipo": "prazo",
+   "data": "2026-12-31",
+   "titulo": "Educação Profissional Continuada: prazo para cumprir os 40 pontos do PEPC em 2026",
+   "categoria": "PROFISSÃO, ÉTICA E MERCADO",
+   "status": "Vigente",
+   "prazo": "31/12/2026",
+   "informacoes": "[Já divulgado em 25/11/2026; mantido apenas no calendário, sem nova verificação nesta edição.] O CFC lembra que o prazo para cumprir os 40 pontos do Programa de Educação Profissional Continuada vai até 31/12/2026; capacitações da plataforma EduCont do Sistema CFC/CRCs somam mais de 70 pontos.",
+   "acao": "Conferir a pontuação PEPC dos profissionais obrigados da equipe e completar pela EduCont até 31/12.",
+   "data_publicacao": "Não localizado",
+   "publico": "Contadores obrigados ao PEPC (auditores, responsáveis técnicos etc.)",
+   "base": "NBC PG 12 (Educação Profissional Continuada) – versão não conferida",
+   "fonte": "https://cfc.org.br/noticias/",
+   "fonte_nome": "CFC",
+   "confiabilidade": "Média",
+   "alerta_janela": "calendario"
+  },
+  {
+   "regime": null,
+   "gratuito": null,
+   "destaque": false,
+   "nivel3": false,
+   "id": "cont-06",
+   "setor": "contabil",
+   "tipo": "prazo",
+   "data": "2027-01-01",
+   "titulo": "CPC 51 (IFRS 18 – Apresentação e Divulgação) obrigatório para companhias abertas a partir de 01/01/2027",
+   "categoria": "DEMONSTRAÇÕES FINANCEIRAS E NOTAS EXPLICATIVAS",
+   "status": "Em vigor a partir de 01/01/2027",
+   "prazo": "01/01/2027",
+   "informacoes": "[Já divulgado em 25/11/2026; mantido apenas no calendário, sem nova verificação nesta edição.] A Resolução CVM 237 (dez/2025) tornou obrigatório o CPC 51, alinhado à IFRS 18, para exercícios iniciados a partir de 01/01/2027, e a Resolução CVM 238 tornou obrigatória a Revisão CPC 28. A nova estrutura da DRE (categorias operacional, investimento e financiamento) e as medidas de desempenho definidas pela administração afetam as DF de 2027 e comparativos.",
+   "acao": "Verificar se clientes que seguem CPC completo já mapearam o plano de contas para a nova estrutura da DRE e os comparativos de 2026.",
+   "data_publicacao": "Dezembro/2025",
+   "publico": "Companhias abertas e entidades que adotam CPC completo",
+   "base": "Resoluções CVM 237 e 238; CPC 51; Revisão CPC 28",
+   "fonte": "https://capitalaberto.com.br/regulacao/2025/12/cvm-edita-normas-sobre-novas-regras-contabeis-relativas-a-ifrs-18",
+   "fonte_nome": "Capital Aberto",
+   "confiabilidade": "Média",
+   "alerta_janela": "calendario"
+  },
+  {
+   "regime": null,
+   "gratuito": null,
+   "destaque": false,
+   "nivel3": false,
+   "id": "pes-03",
+   "setor": "pessoal",
+   "tipo": "prazo",
+   "data": "2026-12-16",
+   "titulo": "Início da jornada máxima de 42 horas semanais com dois repousos semanais remunerados",
+   "categoria": "LEGISLAÇÃO TRABALHISTA",
+   "status": "Em vigor a partir de 16/12/2026",
+   "prazo": "16/12/2026",
+   "informacoes": "[Já divulgado em 25/11/2026; mantido apenas no calendário, sem nova verificação nesta edição.] A EC nº 141/2026 (promulgada em 16/10/2026) reduz a jornada para 42 horas a partir de 16/12/2026 e para 40 horas a partir de 16/12/2027, com dois dias de repouso semanal. Decreto 13.173/2026, Portaria MTE 2.041/2026 e a liminar do STF (ADIs 8.041/8.042) mantêm 16/12/2026; algumas fontes citam 15/12 ou 17/12. Divergência entre fontes, confirmar no órgão oficial.",
+   "acao": "Concluir até 15/12/2026 a revisão de escalas, contratos e acordos coletivos dos clientes e comunicar formalmente os empregados sobre a nova jornada.",
+   "data_publicacao": "16/10/2026",
+   "publico": "Todos os empregadores CLT (inclusive temporários)",
+   "base": "EC nº 141/2026; Decreto nº 13.173/2026; Portaria MTE nº 2.041/2026",
+   "fonte": "https://www.legisweb.com.br/noticia/?id=34578",
+   "fonte_nome": "LegisWeb / Casa Civil / Senado (legis.senado.leg.br/norma/44184944)",
+   "confiabilidade": "Média",
+   "alerta_janela": "calendario"
+  },
+  {
+   "regime": null,
+   "gratuito": null,
+   "destaque": false,
+   "nivel3": false,
+   "id": "pes-20",
+   "setor": "pessoal",
+   "tipo": "prazo",
+   "data": "2026-12-31",
+   "titulo": "DCTFWeb mensal da competência novembro/2026: até o último dia útil de dezembro (31/12/2026)",
+   "categoria": "PRAZOS E OBRIGAÇÕES DA FOLHA",
+   "status": "Vigente",
+   "prazo": "31/12/2026",
+   "informacoes": "[Já divulgado em 25/11/2026; mantido apenas no calendário, sem nova verificação nesta edição.] Fontes secundárias indicam que a DCTFWeb mensal é entregue até o último dia útil do mês seguinte ao dos fatos geradores; o DARF vence antes (18/12, ver pes-18). Confirmar na agenda tributária oficial.",
+   "acao": "Transmitir a DCTFWeb de novembro junto com a emissão do DARF, sem deixar para o último dia do ano.",
+   "data_publicacao": "Não se aplica",
+   "publico": "Empregadores obrigados à DCTFWeb",
+   "base": "IN RFB nº 2.005/2021 e alterações",
+   "fonte": "https://www.gov.br/pt-br/servicos/declarar-debitos-e-creditos-tributarios-federais",
+   "fonte_nome": "gov.br (serviço DCTFWeb)",
+   "confiabilidade": "Média",
+   "alerta_janela": "calendario"
+  },
+  {
+   "regime": null,
+   "gratuito": null,
+   "destaque": false,
+   "nivel3": false,
+   "id": "rh-04",
+   "setor": "rh",
+   "tipo": "prazo",
+   "data": "2026-12-31",
+   "titulo": "Previdência complementar: prazo para adaptar regulamentos à Resolução CNPC 50/2022 termina em 31/12/2026",
+   "categoria": "BENEFÍCIOS NO MERCADO",
+   "status": "Vigente",
+   "prazo": "31/12/2026",
+   "informacoes": "[Já divulgado em 25/11/2026; mantido apenas no calendário, sem nova verificação nesta edição.] Segundo artigo especializado, a Resolução Previc nº 26/2025 manteve até 31/12/2026 o prazo de adaptação dos regulamentos; a Resolução CNPC 65/2026 (vigente desde 01/06/2026) alterou resgate, BPD e portabilidade sem prorrogar esse prazo.",
+   "acao": "Empresas patrocinadoras devem confirmar com a entidade fechada a adaptação do regulamento do plano até 31/12/2026.",
+   "data_publicacao": "16/12/2025",
+   "publico": "Empresas patrocinadoras de planos de previdência complementar",
+   "base": "Resolução Previc nº 26/2025; Resolução CNPC nº 50/2022",
+   "fonte": "https://www.gov.br/previc/pt-br/acesso-a-informacao-1/institucional/normas/processo-normativo-air-arr-e-consultas-publicas/air/dispensas-de-air-1/resolucao-previc-no-26-de-16-de-dezembro-de-2025.pdf",
+   "fonte_nome": "Previc (gov.br); Chambers",
+   "confiabilidade": "Média",
+   "alerta_janela": "calendario"
+  },
+  {
+   "regime": null,
+   "gratuito": null,
+   "destaque": false,
+   "nivel3": false,
+   "id": "rh-11",
+   "setor": "rh",
+   "tipo": "evento",
+   "data": "2026-12-16",
+   "titulo": "16/12 — Início da nova jornada (42h e dois repousos semanais): comunicação interna",
+   "categoria": "DATAS, EVENTOS E MOTIVAÇÃO",
+   "status": "Em vigor a partir de 16/12/2026",
+   "prazo": "16/12/2026",
+   "informacoes": "[Já divulgado em 25/11/2026; mantido apenas no calendário, sem nova verificação nesta edição.] Marco da EC 141/2026 (ver pes-03 no setor Pessoal). Oportunidade de comunicação com os colaboradores sobre novas escalas e folgas.",
+   "acao": "Preparar comunicado interno e treinamento de líderes sobre novas escalas antes de 16/12/2026.",
+   "data_publicacao": "16/10/2026",
+   "publico": "Todos os colaboradores CLT",
+   "base": "EC nº 141/2026",
+   "fonte": "https://www.gov.br/casacivil/pt-br/assuntos/noticias/2026/novembro/decreto-regulamenta-novas-regras-sobre-jornada-de-trabalho-e-descanso-semanal-remunerado",
+   "fonte_nome": "Casa Civil (gov.br)",
+   "confiabilidade": "Alta",
+   "alerta_janela": "calendario"
+  },
+  {
+   "regime": null,
+   "gratuito": null,
+   "destaque": false,
+   "nivel3": false,
+   "id": "rh-12",
+   "setor": "rh",
+   "tipo": "evento",
+   "data": "2026-12-24",
+   "titulo": "24/12 (ponto facultativo após 13h no serviço público federal) e 25/12 Natal (feriado nacional)",
+   "categoria": "DATAS, EVENTOS E MOTIVAÇÃO",
+   "status": "Vigente",
+   "prazo": "25/12/2026",
+   "informacoes": "[Já divulgado em 25/11/2026; mantido apenas no calendário, sem nova verificação nesta edição.] A Portaria MGI nº 11.460/2025 define 24/12/2026 como ponto facultativo após as 13h para a administração federal e 25/12 como feriado nacional. Para empresas privadas, a dispensa no dia 24 depende de liberalidade ou norma coletiva (há fonte citando 14h; seguir a portaria).",
+   "acao": "Definir e comunicar com antecedência o expediente de 24/12 e 31/12, respeitando CCTs aplicáveis.",
+   "data_publicacao": "29/12/2025",
+   "publico": "Todos os colaboradores",
+   "base": "Portaria MGI nº 11.460/2025; Lei nº 662/1949",
+   "fonte": "https://files.cercomp.ufg.br/weby/up/67/o/Portaria_MGI_N%C2%BA_11.460_2025.pdf",
+   "fonte_nome": "Portaria MGI 11.460/2025 (cópia UFG); Correio",
+   "confiabilidade": "Alta",
+   "alerta_janela": "calendario"
+  }
+ ],
+ "destaques": {
+  "geral": [
+   "ger-1204-01",
+   "ger-1204-02",
+   "ger-1204-04"
+  ],
+  "fiscal": [
+   "fis-1204-01",
+   "fis-1204-03",
+   "fis-1204-06",
+   "fis-1204-08"
+  ],
+  "bpo": [
+   "bpo-1204-01"
+  ],
+  "pessoal": [
+   "pes-1204-01",
+   "pes-1204-02",
+   "pes-1204-03"
+  ],
+  "contabil": [
+   "cont-1204-01",
+   "cont-1204-02"
+  ],
+  "automacao": [
+   "aut-1204-01"
+  ],
+  "rh": [
+   "rh-1204-01"
+  ],
+  "societario": [
+   "soc-1204-01",
+   "soc-1204-02"
+  ],
+  "cursos": [
+   "cur-1204-01",
+   "cur-1204-03",
+   "cur-1204-05",
+   "cur-1204-07",
+   "cur-1204-10"
+  ],
+  "inicio": [
+   "ger-1204-01",
+   "ger-1204-04",
+   "ger-1204-02",
+   "pes-1204-02",
+   "soc-1204-01"
+  ]
+ },
+ "conhecimento": {
+  "geral": {
+   "tema": "Balanço patrimonial",
+   "conceito": "Demonstração que apresenta, em uma data, a posição patrimonial e financeira da entidade: ativo (recursos controlados), passivo (obrigações) e patrimônio líquido (participação residual dos sócios). Os grupos são classificados em circulante e não circulante conforme a expectativa de realização ou liquidação em até 12 meses.",
+   "exemplo": "Uma empresa com R$ 300 mil em caixa e clientes, R$ 500 mil em imobilizado, R$ 200 mil em fornecedores e R$ 250 mil em financiamento de longo prazo apresenta patrimônio líquido de R$ 350 mil (800 − 450).",
+   "aplicacao": "No fechamento, conciliar cada saldo do balanço com documento-suporte (extrato, razão de clientes, controle de imobilizado) e revisar a segregação circulante/não circulante de empréstimos e parcelamentos.",
+   "base": "Lei 6.404/1976, arts. 178 a 184; NBC TG 26 / CPC 26 (R1) – Apresentação das Demonstrações Contábeis.",
+   "aprofunde": "https://www.planalto.gov.br/ccivil_03/leis/l6404consol.htm"
+  },
+  "fiscal": {
+   "tema": "DIFAL",
+   "conceito": "Diferencial de alíquotas do ICMS devido nas operações e prestações interestaduais destinadas a consumidor final: corresponde à diferença entre a alíquota interna da UF de destino e a alíquota interestadual. Para destinatário não contribuinte, o recolhimento cabe ao remetente; para contribuinte (uso, consumo ou ativo), ao destinatário.",
+   "exemplo": "Empresa de outro estado vende um bem a consumidor final não contribuinte na Bahia com alíquota interestadual de 12%: o remetente recolhe à Bahia a diferença entre a alíquota interna baiana aplicável e os 12%, conforme a legislação estadual.",
+   "aplicacao": "Conferir, nas entradas interestaduais de uso, consumo e ativo dos clientes baianos, se o DIFAL foi calculado e recolhido, e revisar a parametrização do cálculo nas notas de vendas a não contribuintes de outras UFs.",
+   "base": "Constituição Federal, art. 155, § 2º, VII e VIII (EC 87/2015); LC 87/1996, com redação da LC 190/2022; Lei BA 7.014/1996.",
+   "aprofunde": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp190.htm"
+  },
+  "bpo": {
+   "tema": "Cadastro e validação de fornecedores",
+   "conceito": "Processo de inclusão e manutenção de fornecedores com conferência de dados cadastrais (CNPJ ou CPF, razão social, situação cadastral, dados bancários e regime tributário) antes do primeiro pagamento. Evita pagamentos indevidos, fraudes de troca de conta e retenções calculadas de forma errada.",
+   "exemplo": "Antes de cadastrar um novo prestador, o analista consulta o comprovante de inscrição no CNPJ, confere se a titularidade da conta bancária é do próprio CNPJ e registra se é optante pelo Simples Nacional, o que muda as retenções federais.",
+   "aplicacao": "Exigir dupla conferência para qualquer alteração de dados bancários de fornecedor no Omie, com confirmação por canal independente do e-mail que pediu a troca.",
+   "base": "Boas práticas de controles internos; IN RFB 2.119/2022 (CNPJ); IN RFB 1.234/2012 (retenções federais e dispensa para optantes do Simples).",
+   "aprofunde": "https://solucoes.receita.fazenda.gov.br/servicos/cnpjreva/cnpjreva_solicitacao.asp"
+  },
+  "pessoal": {
+   "tema": "IRRF sobre salários",
+   "conceito": "Imposto de renda retido pelo empregador sobre os rendimentos do trabalho, calculado pela tabela progressiva mensal após deduções legais (contribuição previdenciária oficial, dependentes, pensão alimentícia judicial) ou pelo desconto simplificado, quando mais vantajoso. A partir de 2026, a Lei 15.270/2025 instituiu redução que zera o imposto para rendimentos mensais de até R$ 5.000,00 e reduz parcialmente o imposto em faixa intermediária.",
+   "exemplo": "Para um empregado com salário de R$ 4.800,00, a folha aplica a tabela progressiva e, em seguida, a redução da Lei 15.270/2025, resultando em IRRF zero no mês.",
+   "aplicacao": "Conferir se o sistema de folha aplica a redução mensal da Lei 15.270/2025 e se os eventos do eSocial informam corretamente dependentes e pensão, porque esses dados alimentam a DCTFWeb e a DIRF substituída pelo eSocial e pela EFD-Reinf.",
+   "base": "Lei 7.713/1988; Lei 15.270/2025; tabelas oficiais publicadas pela Receita Federal para o exercício vigente.",
+   "aprofunde": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas"
+  },
+  "contabil": {
+   "tema": "Ajuste de avaliação patrimonial",
+   "conceito": "Conta do patrimônio líquido que recebe as contrapartidas de aumentos ou diminuições de ativos e passivos avaliados a valor justo que, por norma, ainda não transitam pelo resultado, como ajustes de conversão de investidas no exterior e instrumentos financeiros a valor justo por meio de outros resultados abrangentes. Os valores são reclassificados ao resultado quando realizados, se a norma assim determinar.",
+   "exemplo": "Uma controlada no exterior tem patrimônio de US$ 100 mil; a variação cambial na conversão para reais é registrada em ajuste de avaliação patrimonial e só vai ao resultado na baixa do investimento.",
+   "aplicacao": "Revisar no fechamento se os saldos de ajuste de avaliação patrimonial têm memória de cálculo, se o imposto diferido correspondente foi reconhecido e se a reclassificação ocorreu nas baixas do período.",
+   "base": "Lei 6.404/1976, art. 182, § 3º; NBC TG 26 / CPC 26 (R1); CPC 02 (R2); CPC 48.",
+   "aprofunde": "https://www.planalto.gov.br/ccivil_03/leis/l6404consol.htm"
+  },
+  "automacao": {
+   "tema": "OCR e leitura de documentos",
+   "conceito": "OCR (reconhecimento óptico de caracteres) converte a imagem de um documento em texto pesquisável; a extração de dados vai além e identifica campos (CNPJ, valor, vencimento, linha digitável). Em documentos fiscais eletrônicos, ler o XML é sempre mais confiável do que aplicar OCR sobre o PDF ou o DANFE.",
+   "exemplo": "Um boleto em PDF recebido por e-mail passa por OCR, que extrai a linha digitável e o vencimento; o robô confere o CNPJ do beneficiário com o cadastro do fornecedor antes de agendar o pagamento.",
+   "aplicacao": "Usar OCR apenas onde não existe arquivo estruturado (boletos, recibos, documentos digitalizados), com validação humana dos campos de valor e beneficiário e registro de qual dado foi corrigido manualmente.",
+   "base": "Boas práticas de automação; LGPD (Lei 13.709/2018), art. 6º, princípios de necessidade e segurança no tratamento de documentos.",
+   "aprofunde": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "rh": {
+   "tema": "Pesquisa de clima e eNPS",
+   "conceito": "A pesquisa de clima mede a percepção dos colaboradores sobre liderança, comunicação, condições de trabalho e reconhecimento. O eNPS (Employee Net Promoter Score) resume a disposição de recomendar a empresa como lugar para trabalhar: percentual de promotores (notas 9 e 10) menos percentual de detratores (notas 0 a 6).",
+   "exemplo": "Em uma equipe de 40 pessoas, 18 dão nota 9 ou 10 e 8 dão nota até 6: eNPS = 45% − 20% = 25.",
+   "aplicacao": "Aplicar a pesquisa de forma anônima, divulgar os resultados por área (sem identificar pessoas) e transformar os três pontos mais críticos em plano de ação com prazo; com a NR-1, os resultados também ajudam a mapear riscos psicossociais.",
+   "base": "Boas práticas de gestão de pessoas; NR-1 (gerenciamento de riscos ocupacionais, incluindo fatores psicossociais); LGPD para dados de colaboradores.",
+   "aprofunde": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-01-atualizada-2022-1.pdf"
+  },
+  "societario": {
+   "tema": "Objeto social e atividades compatíveis",
+   "conceito": "O objeto social descreve, de forma precisa, as atividades que a sociedade exerce e deve ser compatível com os códigos CNAE informados no CNPJ e nos cadastros estadual e municipal. Atividade exercida fora do objeto pode gerar autuação, impedimento de emissão de nota e responsabilidade dos administradores.",
+   "exemplo": "Uma empresa de consultoria que passa a revender equipamentos precisa alterar o contrato social para incluir o comércio, registrar a alteração na JUCEB e atualizar o CNAE e a inscrição estadual antes de emitir NF-e de venda.",
+   "aplicacao": "Ao receber pedido de nota fiscal de atividade nova, conferir o objeto do contrato e os CNAEs; se não houver compatibilidade, providenciar a alteração contratual antes da operação.",
+   "base": "Código Civil, art. 997, II, e art. 1.015; Lei 8.934/1994; normas do DREI sobre registro empresarial.",
+   "aprofunde": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+  },
+  "cursos": {
+   "tema": "Fluxo de aprovação de pagamentos (rodízio: setor BPO)",
+   "conceito": "Sequência de etapas pela qual uma despesa passa antes de ser paga: lançamento com documento-suporte, conferência, aprovação por quem tem alçada e liberação bancária por pessoa diferente de quem cadastrou. Alçadas por valor e segregação de funções reduzem erros e fraudes.",
+   "exemplo": "Pagamentos até R$ 5 mil são aprovados pelo gestor da área; acima disso, também pelo sócio. O analista do BPO agenda, mas a liberação no banco é feita pelo cliente.",
+   "aplicacao": "Mapear as alçadas de cada cliente do BPO, registrar a aprovação no sistema (e não só por mensagem) e bloquear o pagamento sem documento anexado.",
+   "base": "Boas práticas de controles internos e segregação de funções.",
+   "aprofunde": "https://www.omie.com.br/"
+  }
+ },
+ "fontes": {
+  "fiscal": [
+   {
+    "nome": "CGIBS — Ato Conjunto RFB/CGIBS 9/2026",
+    "url": "https://cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf",
+    "verificada_em": "04/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Agência Senado — comissão da MP 1.399",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/congresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027",
+    "verificada_em": "04/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Receita Federal — consulta pública altas rendas/dividendos",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos",
+    "verificada_em": "04/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Fenacon — Decreto 13.194 e CGIBS 23",
+    "url": "https://fenacon.org.br/noticias/governo-publica-alteracoes-nos-regulamentos-do-ibs-e-da-cbs/",
+    "verificada_em": "04/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Fenacon — cooperativas até 15/12",
+    "url": "https://fenacon.org.br/reforma-tributaria/receita-federal-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs/",
+    "verificada_em": "04/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Fenacon — DeRE produção beta 04/12",
+    "url": "https://fenacon.org.br/reforma-tributaria/dere-ambiente-de-producao-beta-comeca-a-receber-eventos-mensais-nesta-sexta-feira-4/",
+    "verificada_em": "04/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "LegisWeb — Resolução CGIBS 23/2026",
+    "url": "https://www.legisweb.com.br/legislacao/?id=505480",
+    "verificada_em": "04/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "TaxesBrasil — Decreto BA 24.931/2026",
+    "url": "https://taxesbrasil.com.br/boletins-diarios/decreto-n-24-931-de-30-de-novembro-de-2026/",
+    "verificada_em": "04/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Atlas Público — ADI 8053",
+    "url": "https://atlaspublico.com.br/stf/noticias/toffoli-pede-informacoes-em-cinco-dias-sobre-acao-que-quer-107391",
+    "verificada_em": "04/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "SEFAZ-BA — transação ICMS até 18/12",
+    "url": "https://www.sefaz.ba.gov.br/noticias/transacao-tributaria-pode-reduzir-dividas-com-icms-em-ate-95-e-tem-prazo-de-adesao-ate-18-de-dezembro/",
+    "verificada_em": "04/12/2026",
+    "nivel": 1
+   }
+  ],
+  "geral": [
+   {
+    "nome": "Fenacon",
+    "url": "https://fenacon.org.br/noticias/governo-publica-alteracoes-nos-regulamentos-do-ibs-e-da-cbs/",
+    "verificada_em": "04/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "TaxesBrasil",
+    "url": "https://taxesbrasil.com.br/boletins-diarios/decreto-n-24-931-de-30-de-novembro-de-2026/",
+    "verificada_em": "04/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Atlas Público",
+    "url": "https://atlaspublico.com.br/stf/noticias/toffoli-pede-informacoes-em-cinco-dias-sobre-acao-que-quer-107391",
+    "verificada_em": "04/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "CGIBS – Ato Conjunto RFB/CGIBS nº 9/2026",
+    "url": "https://cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf",
+    "verificada_em": "04/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "CRC-MG – Atuação do CFC na reforma tributária",
+    "url": "https://crcmg.org.br/noticias/atuacao-do-cfc-fortalece-a-valorizacao-dos-profissionais-da-contabilidade-na-reforma-tributaria/",
+    "verificada_em": "04/12/2026",
+    "nivel": 2
+   }
+  ],
+  "pessoal": [
+   {
+    "nome": "eSocial — notícia jornada até 15/01",
+    "url": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro",
+    "verificada_em": "04/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "eSocial — NT S-1.3 nº 08/2026",
+    "url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/nota-tecnica-s-1-3-08-2026.pdf",
+    "verificada_em": "04/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Jornal da Paraíba (STF/6x1)",
+    "url": "https://jornaldaparaiba.com.br/cotidiano/escala-6x1-stf-da-cinco-dias-para-governo-lula-explicar-regras-de-decreto",
+    "verificada_em": "04/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Atlas Público (Portaria MTE 2.141)",
+    "url": "https://atlaspublico.com.br/noticias/portaria-do-mte-permite-compensar-jornada-por-acordo-107707",
+    "verificada_em": "04/12/2026",
+    "nivel": 3
+   }
+  ],
+  "rh": [
+   {
+    "nome": "Mercado&Consumo (TIM)",
+    "url": "https://mercadoeconsumo.com.br/02/12/2026/noticias/tim-adota-escala-5x2-e-jornada-de-40-horas-nas-lojas-proprias",
+    "verificada_em": "04/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Terra (Globo)",
+    "url": "https://www.terra.com.br/diversao/tv/globo-inicia-demissoes-deixa-funcionarios-sem-festa-de-natal-e-preve-ano-dificil,56bca8bdeb6b84960f8c80eae42ba73fliuixiks.html",
+    "verificada_em": "04/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Diário do Comércio (C&A)",
+    "url": "https://diariodocomercio.com.br/negocios/ca-testa-5x2-em-lojas/",
+    "verificada_em": "04/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "UNRIC (ONU)",
+    "url": "https://unric.org/pt/dia-dos-direitos-humanos/",
+    "verificada_em": "04/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Governo do ES (Janeiro Branco)",
+    "url": "https://www.es.gov.br/Noticia/janeiro-branco-2026-campanha-destaca-a-necessidade-de-ressignificar-o-cuidado-com-a-saude-mental",
+    "verificada_em": "04/12/2026",
+    "nivel": 1
+   }
+  ],
+  "bpo": [
+   {
+    "nome": "Omie — Novidades (página oficial)",
+    "url": "https://www.omie.com.br/novidades/",
+    "verificada_em": "04/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Omie — Central de Ajuda, Novidades de Produto",
+    "url": "https://ajuda.omie.com.br/pt-BR/collections/3717811-novidades-de-produto",
+    "verificada_em": "04/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Omie — Sala de Imprensa",
+    "url": "https://www.omie.com.br/sala-de-imprensa/",
+    "verificada_em": "04/12/2026",
+    "nivel": 3
+   },
+   {
+    "nome": "Agência Brasil — Pix terá novas regras de segurança e melhorias em 2027",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pix-tera-novas-regras-de-seguranca-e-melhorias-em-2027",
+    "verificada_em": "04/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Inventti — Ajuste SINIEF 29/2026",
+    "url": "https://inventti.com.br/ajuste-sinief-29-2026-prorroga-para-dezembro-fim-do-referenciamento-de-nfc-e-em-nf-e/",
+    "verificada_em": "04/12/2026",
+    "nivel": 3
+   }
+  ],
+  "automacao": [
+   {
+    "nome": "Portal NFS-e — comunicado Release 2 NT 009",
+    "url": "https://www.gov.br/nfse/pt-br/noticias/cgnfs-e-informa-disponibilizado-no-ambiente-de-testes-o-release-2-das-evolucoes-da-nota-tecnica-009",
+    "verificada_em": "04/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "eSocial — NT S-1.3 nº 08/2026",
+    "url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/nota-tecnica-s-1-3-08-2026.pdf",
+    "verificada_em": "04/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "SVRS — Avisos DF-e",
+    "url": "https://dfe-portal.svrs.rs.gov.br/Dce/Avisos",
+    "verificada_em": "04/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "IPNews — ANPD encerra consulta sobre dosimetria",
+    "url": "https://ipnews.com.br/anpd-encerra-consulta-publica-sobre-dosimetria/",
+    "verificada_em": "04/12/2026",
+    "nivel": 3
+   }
+  ],
+  "contabil": [
+   {
+    "nome": "CFC – NBC TSP 36",
+    "url": "https://cfc.org.br/noticias/cfc-publica-nova-norma-sobre-ativos-mantidos-para-venda-e-operacoes-descontinuadas-no-setor-publico/",
+    "verificada_em": "04/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "CFC – Enciclopédia de Perícia",
+    "url": "https://cfc.org.br/?p=94792",
+    "verificada_em": "04/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "IFRS Foundation – Consolidation Exception",
+    "url": "https://www.ifrs.org/news-and-events/news/2026/11/iasb-extends-consolidation-exception-for-eligible-smes/",
+    "verificada_em": "04/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Atlas Público – Resolução CVM 252",
+    "url": "https://atlaspublico.com.br/noticias/cvm-altera-regras-de-ofertas-e-registro-de-emissores-e-cria-106666",
+    "verificada_em": "04/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Capital Aberto – Resolução CVM 252",
+    "url": "https://capitalaberto.com.br/regulacao/2026/12/cvm-retoca-a-resolucao-160-e-adia-debate-do-credito-privado",
+    "verificada_em": "04/12/2026",
+    "nivel": 2
+   }
+  ],
+  "societario": [
+   {
+    "nome": "Prefeitura de Feira de Santana – Refis",
+    "url": "http://www.feiradesantana.ba.gov.br/secom/whats_app.asp?idn=40325",
+    "verificada_em": "04/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Câmara de Feira de Santana – aprovação do Refis",
+    "url": "https://www.feiradesantana.ba.leg.br/camara-aprova-projeto-que-preve-descontos-de-ate-100-em-juros-e-multas-para-contribuintes-regularizaremdebitos",
+    "verificada_em": "04/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Acorda Cidade – sanção do Refis",
+    "url": "https://www.acordacidade.com.br/feira-de-santana/prefeitura-de-feira-de-santana-sanciona-programa-de-quitacao-de-debitos-fiscais-com-ate-100-de-desconto-em-juros/",
+    "verificada_em": "04/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Acesse Política – comissões CMS",
+    "url": "https://acessepolitica.com.br/noticia/184780/comissoes-aprovam-projetos-da-prefeitura-e-liberam-votacao-em-plenario-no-dia-9",
+    "verificada_em": "04/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Bahia Notícias – votação em 9/12",
+    "url": "https://www.bahianoticias.com.br/noticia/324153-camara-de-salvador-libera-tres-projetos-do-executivo-para-votacao-em-9-de-dezembro",
+    "verificada_em": "04/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Jornal Grande Bahia – pacote fiscal Salvador",
+    "url": "https://jornalgrandebahia.com.br/2026/11/prefeito-bruno-reis-propoe-r-150-milhoes-em-incentivos-fiscais-limita-reajuste-do-iptu-e-amplia-beneficios-em-salvador/",
+    "verificada_em": "04/12/2026",
+    "nivel": 2
+   },
+   {
+    "nome": "Senado Notícias – Código Civil",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/11/18/comissao-define-proximos-passos-para-analise-da-reforma-do-codigo-civil",
+    "verificada_em": "04/12/2026",
+    "nivel": 1
+   }
+  ],
+  "cursos": [
+   {
+    "nome": "Escola Virtual de Governo (Enap)",
+    "url": "https://www.escolavirtual.gov.br",
+    "verificada_em": "04/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Sebrae — Cursos Online",
+    "url": "https://sebrae.com.br/sites/PortalSebrae/cursosonline",
+    "verificada_em": "04/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "Sebrae/PR — Trilhas do Conhecimento",
+    "url": "https://trilhas-apps.pr.sebrae.com.br/trilhas/trilha/financas-no-dia-a-dia",
+    "verificada_em": "04/12/2026",
+    "nivel": 1
+   },
+   {
+    "nome": "MTE — Escola Nacional da Inspeção do Trabalho",
+    "url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/escola/e-social-aprenda-ponto-a-ponto",
+    "verificada_em": "04/12/2026",
+    "nivel": 1
+   }
+  ]
+ },
+ "resumoSemanal": {
+  "placar": {
+   "concluidos": 3,
+   "pendencias": 34,
+   "prazos_proxima": 7
+  },
+  "aconteceu": [
+   {
+    "setor": "geral",
+    "texto": "LC 239/2026 (ajuste fiscal) sancionada sem vetos: Lucro Presumido com presunção acrescida acima de R$ 5 milhões, corte de benefícios e autorização para limitar compensações (edição de 01/12)."
+   },
+   {
+    "setor": "fiscal",
+    "texto": "Decreto 13.194/2026 e Resolução CGIBS 23/2026 alteram os regulamentos da CBS e do IBS (02/12)."
+   },
+   {
+    "setor": "fiscal",
+    "texto": "Ato Conjunto RFB/CGIBS 9/2026 regulamenta o Programa Nacional de Conformidade Tributária de 2027 (02/12)."
+   },
+   {
+    "setor": "fiscal",
+    "texto": "Bahia: fim da transição do diferimento do agro em 30/11 e prorrogação parcial até 31/01/2027 pelo Decreto 24.931/2026 (DOE de 01/12)."
+   },
+   {
+    "setor": "pessoal",
+    "texto": "Jornada de 42h: STF pede informações sobre o Decreto 13.173 e a Portaria MTE 2.041 (02/12); data de 16/12 mantida."
+   },
+   {
+    "setor": "automacao",
+    "texto": "eSocial: novos códigos de jornada em produção desde 01/12; NF-e/NFC-e com notas técnicas remarcadas para 14/12."
+   },
+   {
+    "setor": "societario",
+    "texto": "Feira de Santana abre Refis municipal (adesão até 23/12); em Salvador, comissões da Câmara aprovam o pacote fiscal, com plenário em 09/12."
+   },
+   {
+    "setor": "contabil",
+    "texto": "CFC publica a NBC TSP 36 e CVM edita a Resolução 252 (ofertas públicas)."
+   }
+  ],
+  "agenda": [
+   {
+    "data": "07/12",
+    "setor": "automacao",
+    "texto": "eSocial: validações do S-5001 (NT S-1.3 nº 08/2026) entram em produção restrita em 07/12 e em produção em 14/12/2026"
+   },
+   {
+    "data": "07/12",
+    "setor": "automacao",
+    "texto": "NFS-e Nacional: Release 2 da NT 009 em testes desde 24/11; produção dos releases 1 a 3 passa a ser prevista para 07/12 e a do release 4 (Simples Nacional) para 24/12/2026"
+   },
+   {
+    "data": "07/12",
+    "setor": "contabil",
+    "texto": "CPC 34 (exploração de recursos minerais, correlato à IFRS 6) em audiência pública até 07/12/2026"
+   },
+   {
+    "data": "07/12",
+    "setor": "contabil",
+    "texto": "Encerram em 07/12 as consultas públicas da Revisão CPC nº 31 e da OCPC 06 (R1) — já divulgado em 25/11; volta por urgência"
+   },
+   {
+    "data": "09/12",
+    "setor": "fiscal",
+    "texto": "Consulta pública da minuta de IN sobre tributação mínima das altas rendas e dividendos recebe contribuições até 09/12"
+   },
+   {
+    "data": "09/12",
+    "setor": "fiscal",
+    "texto": "ICMS-BA regime normal (conta corrente fiscal) — fatos geradores de novembro/2026 vence em 09/12"
+   },
+   {
+    "data": "10/12",
+    "setor": "rh",
+    "texto": "10/12 — Dia Internacional dos Direitos Humanos (ONU)"
+   }
+  ],
+  "atencao": [
+   {
+    "setor": "fiscal",
+    "texto": "Prazos de 09/12 (ICMS-BA), 14/12 (EFD-Contribuições) e 15/12 (DeRE, EFD-Reinf, opção das cooperativas); revisão de parametrizações CBS/IBS."
+   },
+   {
+    "setor": "pessoal",
+    "texto": "Preparar a folha para a jornada de 42h a partir de 16/12 e a atualização do S-2206 até 15/01/2027; 2ª parcela do 13º."
+   },
+   {
+    "setor": "bpo",
+    "texto": "Avisar clientes que emitem NF-e referenciando NFC-e sobre a rejeição prevista para 14/12."
+   },
+   {
+    "setor": "contabil",
+    "texto": "Consultas públicas do CPC encerram em 07/12; plenária do CFC em 09 e 10/12."
+   },
+   {
+    "setor": "automacao",
+    "texto": "Acompanhar a entrada em produção da NFS-e Nacional (07/12) e das notas técnicas de NF-e (14/12)."
+   },
+   {
+    "setor": "societario",
+    "texto": "Mapear clientes com débitos municipais em Feira de Santana para o Refis (até 23/12) e acompanhar a votação do pacote de Salvador (09/12)."
+   },
+   {
+    "setor": "rh",
+    "texto": "Comunicação interna sobre a nova jornada (16/12) e calendário de fim de ano."
+   }
+  ],
+  "ja_tratado": [
+   "Edital conjunto PGFN/RFB com adesão até 29/12: a divergência registrada em 01/12 foi esclarecida — são os Editais 4 e 5/2026, distintos.",
+   "Diferimento do ICMS-BA: a edição de 01/12 não localizou prorrogação; o Decreto 24.931/2026 foi localizado nesta edição.",
+   "Conferência Nacional de Perícia Contábil (02 e 03/12) realizada."
+  ],
+  "conhecimento": {
+   "tema": "Alíquota de referência da CBS para 2027",
+   "texto": "A alíquota de referência da CBS é fixada por resolução do Senado com base em cálculo técnico; se a resolução não for aprovada no prazo, vale o percentual calculado pelo TCU. Por isso, até a decisão (prazo em meados de dezembro), não convém parametrizar sistemas de clientes com um percentual definitivo — ver itens da edição de 01/12 e desta edição no Fiscal."
+  },
+  "nota": "Compilado apenas de itens já verificados nas edições de 01/12 e 04/12/2026, sem pesquisa adicional. Concluídos = prazos e eventos do histórico com data entre 30/11 e 03/12; pendências = prazos em aberto até 31/12; próxima semana = 07 a 11/12."
+ },
+ "limitacoes": [
+  "Acesso direto às páginas oficiais bloqueado no ambiente (DNS/proxy): conteúdo verificado apenas por trechos indexados de busca; nenhuma página foi aberta integralmente.",
+  "Total de 192 buscas; os mínimos de 20 por setor (e 3 sobre o Omie, 3 sobre grandes empresas, 8 sobre Feira de Santana e Salvador) foram parcialmente cumpridos — cota de buscas da sessão esgotada em alguns setores.",
+  "Anti-repetição: histórico lido do repositório (edições de 25/11 e 01/12/2026); itens sem fato novo foram excluídos (NFS-e 07/12, códigos de jornada do eSocial, consultas do CPC em 07/12, conferência de perícia).",
+  "WebFetch bloqueado no ambiente (gov.br, senado.leg.br, cgibs.gov.br sem resolução DNS): nenhuma página pôde ser aberta; todo o conteúdo veio de resultados/trechos de busca. As URLs listadas foram encontradas nas buscas, mas não abertas.",
+  "Não localizados na janela: novas resoluções CGSN (a última é a 196/2026, DOU 24/11), convênios ICMS de dezembro, novos editais PGFN/RFB, decisões de STJ/CARF relevantes, ato regulamentador da LC 239 e NT de NF-e para 2027.",
+  "CSLL no Lucro Presumido (LC 239): análises de escritórios (Omie, Cepeda) indicam acréscimo de 20% a partir de 01/03/2027 (noventena), mas sem manifestação oficial da Receita; divergência da edição anterior não foi resolvida oficialmente.",
+  "Liminares em SP excluindo IBS/CBS da base do ICMS (nova decisão da 15ª Vara noticiada em 01/12) não incluídas por serem individuais e de outra UF.",
+  "Prazo da EFD ICMS/IPI-BA de 25/12 (feriado) segue sem confirmação oficial da SEFAZ-BA.",
+  "Data da DCTFWeb anual (16/12 x 18/12) segue com divergência entre fontes; uma fonte afirma que o anexo do ADE Corat 95/2026 indica 18/12.",
+  "WebFetch indisponível nesta sessão (gov.br e coad.com.br não resolvem): o conteúdo foi verificado só pelos resultados de busca, sem abrir as páginas; as URLs foram encontradas nas buscas.",
+  "A cota de buscas da sessão acabou (38 buscas feitas): não foi possível confirmar a Portaria MTE 2.141 no DOU, nem fazer mais buscas sobre eventos de dezembro/janeiro (ex.: Dia do Voluntariado) e sobre ANS/Previc/Ministério das Mulheres.",
+  "Não foram localizadas na janela: decisão de mérito do STF sobre a EC 141, julgamento do Tema 1.389, novas teses do TST, notícias do TRT-5, CCTs baianas novas, novidades no FGTS Digital, IRRF/DCTFWeb ou desoneração.",
+  "13º salário: a 2ª parcela segue com o prazo de 18/12/2026 (20/12 cai num domingo), sem fato novo; não foi repetida.",
+  "WebFetch bloqueado para a maioria dos domínios (gov.br, omie.com.br, svrs.rs.gov.br, contabeis.com.br, legisweb, ipnews, notagateway, mixvale, ciberlatam): conteúdos verificados apenas pelos resumos/trechos da busca; liberar esses domínios para checagem direta.",
+  "Orçamento de buscas da sessão (compartilhado entre agentes) esgotado após 29 buscas; não foi possível checar novamente release 3 da NT 009 e comunicados do eSocial de dezembro.",
+  "Omie: 3 buscas (página Novidades, Central de Ajuda, Sala de Imprensa) sem novidade datada de dezembro; Sala de Imprensa exibe datas futuras/inconsistentes — não usadas como evento.",
+  "Pix/BCB: nenhuma Resolução BCB nova sobre Pix localizada entre 01 e 04/12/2026. Nota de 03/12 da CiberLATAM sobre novas regras de Open Finance não confirmada em fonte oficial (provavelmente refere-se à Resolução Conjunta 21/2026, de outubro).",
+  "IOF e retenções: nenhum decreto de IOF nem IN/Solução de Consulta Cosit sobre retenções publicado na janela localizado em fonte oficial.",
+  "Evento da ANPD baseado em fonte secundária (IPNews), data exata não confirmada.",
+  "Agenda de dezembro (DCTFWeb anual, 13º, FGTS em 18/12) já divulgada nas edições anteriores; não repetida.",
+  "WebFetch indisponível na sessão: cfc.org.br, gov.br, atarde.com.br, bahianoticias.com.br, bnews.com.br, bahiamunicipios.com.br e legisweb.com.br não resolveram (fora dos domínios liberados). Todo o conteúdo veio de trechos e resumos do WebSearch; nenhuma página foi aberta integralmente.",
+  "NBC TSP 36: a data do DOU (27/11/2026) e a vigência (01/01/2027) vêm apenas da notícia do CFC.",
+  "Resolução CVM 252: a vigência em 04/01/2027 vem de uma única fonte (Atlas Público).",
+  "Refis de Feira de Santana: número da lei e faixas de desconto não conferidos no Diário Oficial; as faixas vêm da imprensa local. Fontes divergem sobre a data da sanção.",
+  "Ato Conjunto RFB/CGIBS nº 9/2026: fontes divergem sobre a exigência de registro no CRC para o contador indicado. Divergência entre fontes, confirmar no órgão oficial.",
+  "Não localizados na janela: ato da plenária do CFC (que ocorre em 9 e 10/12, após esta edição), versão final do CPC 52, novas NBCs além da NBC TSP 36, leiaute ECD 2027, IN DREI nova, comunicados da JUCEB, decretos tributários de dezembro no DOM de Salvador ou no DO de Feira (exceto o Refis), IPTU/TFF 2027, ISS 2027 de Feira, andamento das ADIs 7.912/7.914 e lei do ITCMD/BA.",
+  "A categoria geral 'TRABALHISTA E PREVIDENCIÁRIO' não foi pesquisada por este agente (fora do escopo contábil/societário); consolidar com o agente de pessoal.",
+  "WebFetch/curl bloqueados nesta sessão para escolavirtual.gov.br, gov.br e cfc.org.br (DNS/egress 403): as páginas oficiais não puderam ser abertas diretamente. Gratuidade, carga horária e turma foram confirmadas pelo conteúdo indexado das próprias páginas oficiais (buscas restritas ao domínio oficial); por isso confiabilidade 'Média'. Para cumprir à risca 'abrir a página', liberar esses domínios nas configurações de rede.",
+  "Nenhum curso informa data-limite de inscrição explícita; EV.G trabalha com turmas mensais (NOV/DEZ 2026) e Sebrae com matrícula contínua — data usada 2026-12-04.",
+  "Excluídos por gratuidade não confirmada: 'Conceitos Básicos de Finanças e Contabilidade para Empresas Estatais' (EV.G 1345), 'A Responsabilização Administrativa na Lei Anticorrupção' (CGU/EV.G 1058), ENIT Riscos Psicossociais.",
+  "Excluídos por já divulgados sem nova turma: Reforma Tributária do Consumo (EV.G 1425, Turma NOV/2026), Excel Intermediário, Processos Trabalhistas no eSocial (ENIT), Gestão de Pessoas (EV.G), EduCont e demais do histórico.",
+  "Não localizado curso gratuito com inscrição aberta de CRC-BA, JUCEB/DREI, Receita Federal (curso CFC/RFB de 2026 com módulos encerrados em setembro) ou universidades públicas sobre IFRS/CPC.",
+  "Coursera/edX não usados (gratuidade não confirmada na própria página)."
+ ],
+ "acompanhamento": [
+  {
+   "titulo": "Resolução do Senado sobre a alíquota de referência da CBS 2027: relatório de Eduardo Braga na CAE (previsto até 09/12) ainda não apresentado até 04/12; prazo 15/12 (prorrogável a 22/12, segundo uma fonte); sem deliberação vale 11,3% do TCU",
+   "status": "Em tramitação",
+   "fonte": "https://www.urbanovitalino.com.br/aliquota-da-cbs-relator-preve-votacao-na-cae-ate-9-de-dezembro-e-propoe-premissa-que-reduziria-os-113-do-tcu/"
+  },
+  {
+   "titulo": "Ato do Executivo que fixará percentuais de limitação das compensações (LC 239/2026)",
+   "status": "Não localizado até 04/12/2026",
+   "fonte": "https://www.machadomeyer.com.br/pt/inteligencia-juridica/publicacoes-ij/tributario-ij/lc-239-26-limita-compensacoes-eleva-redutor-de-beneficios-fiscais-e-impoe-teto-ao-reidi"
+  },
+  {
+   "titulo": "MP 1.399/2026 (Imposto Seletivo): votação do parecer na comissão mista prevista para a semana de 07/12; tranca a pauta em 19/12",
+   "status": "Em tramitação",
+   "fonte": "https://www12.senado.leg.br/noticias/materias/2026/12/02/congresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027"
+  },
+  {
+   "titulo": "ADI 8053 (adiamento da etapa 2027 da reforma): informações em 5 dias e vista à AGU/PGR; cautelar pendente",
+   "status": "Em tramitação",
+   "fonte": "https://atlaspublico.com.br/stf/noticias/toffoli-pede-informacoes-em-cinco-dias-sobre-acao-que-quer-107391"
+  },
+  {
+   "titulo": "NT de NF-e/NFC-e (2025.002 v1.53 ou nova NT) com regras de rejeição IBS/CBS para 2027 — v1.53 listada no portal SVRS sem data/conteúdo confirmados",
+   "status": "Não localizada",
+   "fonte": "https://dfe-portal.svrs.rs.gov.br/NFe/Documentos"
+  },
+  {
+   "titulo": "Confaz: reunião ordinária de dezembro/2026 e novos convênios/atos declaratórios (último localizado: AD 30/2026, DOU 24/11)",
+   "status": "Não localizado",
+   "fonte": "https://atlaspublico.com.br/regulacao/dou/ato-declaratorio-n-30-de-23-de-novembro-de-2026-938658"
+  },
+  {
+   "titulo": "Split payment CBS/IBS — ato conjunto com cronograma da fase facultativa",
+   "status": "Previsto (obrigatoriedade indicada para 2028)",
+   "fonte": "https://trademap.com.br/noticias/news-8246752"
+  },
+  {
+   "titulo": "STF: informações da Presidência/MTE (prazo de 5 dias a partir de 02/12) e mérito das ADIs 8.041/8.042 + ação da CNI no plenário presencial, sem data",
+   "status": "Em tramitação",
+   "fonte": "https://jornaldaparaiba.com.br/cotidiano/escala-6x1-stf-da-cinco-dias-para-governo-lula-explicar-regras-de-decreto"
+  },
+  {
+   "titulo": "Portaria MTE 2.141/2026: conferir texto no DOU (edição extra de 03/12) e eventuais novas portarias para outras categorias especiais",
+   "status": "Publicada segundo a imprensa; texto oficial não conferido",
+   "fonte": "https://atlaspublico.com.br/noticias/portaria-do-mte-permite-compensar-jornada-por-acordo-107707"
+  },
+  {
+   "titulo": "Salário mínimo 2027: INPC de novembro previsto para 11/12 (segundo a imprensa); decreto em seguida; PLOA prevê R$ 1.741",
+   "status": "Previsto",
+   "fonte": "https://www.tupi.fm/economia/salario-minimo-de-2027-esta-previsto-em-r-1-741-mas-o-valor-final-so-sai-em-dezembro-depois-da-inflacao-de-novembro/"
+  },
+  {
+   "titulo": "Teto do INSS e tabela de contribuição 2027: só após portaria interministerial em janeiro",
+   "status": "Previsto",
+   "fonte": "https://concursosnobrasil.com/beneficios-sociais/2026/11/18/novo-teto-dos-beneficios-do-inss-ja-tem-valor-previsto-para-2027/"
+  },
+  {
+   "titulo": "Pejotização (Tema 1.389/STF): mérito sem data",
+   "status": "Em tramitação",
+   "fonte": "https://noticias.stf.jus.br/postsnoticias/stf-retira-suspensao-de-processos-sobre-pejotizacao-na-primeira-instancia-e-nos-trts/"
+  },
+  {
+   "titulo": "Salário-paternidade (Lei 15.371/2026, vigência 01/01/2027): regulamentação de compensação/reembolso pelo INSS não localizada",
+   "status": "Não localizado",
+   "fonte": "https://www.contabeis.com.br/noticias/76935/licenca-paternidade-de-20-dias-entra-em-vigor-em-2027/"
+  },
+  {
+   "titulo": "NFS-e Nacional: confirmação da entrada em produção dos releases 1 a 3 da NT 009 em 07/12 e do release 4 (Simples Nacional) em 24/12/2026",
+   "status": "Previsto",
+   "fonte": "https://www.gov.br/nfse/pt-br/noticias/cgnfs-e-informa-disponibilizado-no-ambiente-de-testes-o-release-2-das-evolucoes-da-nota-tecnica-009"
+  },
+  {
+   "titulo": "NF-e/NFC-e: lista definitiva de NTs ativadas em 14/12/2026 (NT 2025.002 e 2026.007 em 16/11 ou 14/12?)",
+   "status": "Previsto",
+   "fonte": "https://dfe-portal.svrs.rs.gov.br/Dce/Avisos"
+  },
+  {
+   "titulo": "Nota técnica de NF-e/NFC-e com regras de rejeição de IBS/CBS para 2027 (incl. data para CRT 1, 2 e 4: 04/01 ou 01/03/2027?)",
+   "status": "Não localizada",
+   "fonte": "https://jornalcontabil.com.br/noticia/receita-federal-altera-validacoes-da-nf-e-de-olho-em-2027/"
+  },
+  {
+   "titulo": "ANPD — consolidação e aprovação do novo Regulamento de Dosimetria após encerramento da consulta",
+   "status": "Consulta pública encerrada; aguardando Conselho Diretor",
+   "fonte": "https://ipnews.com.br/anpd-encerra-consulta-publica-sobre-dosimetria/"
+  },
+  {
+   "titulo": "Omie — Sala de Imprensa lista itens com datas futuras (05/12 integrações; 10/12 IA no ERP); itens 'Planejado' (conciliação com IA, duplicata escritural) sem lançamento",
+   "status": "Previsto (datas inconsistentes)",
+   "fonte": "https://www.omie.com.br/sala-de-imprensa/"
+  },
+  {
+   "titulo": "e-CAC — encerramento e migração total para o Portal de Serviços (fontes secundárias citam acesso ao e-CAC até dezembro/2026; sem confirmação oficial)",
+   "status": "Vigente (transição gradual)",
+   "fonte": "https://souzaokawa.com.br/fim-do-e-cac-portal-de-servicos-sera-a-porta-unica-de-acesso-a-partir-de-2027/"
+  },
+  {
+   "titulo": "Open Finance — Resolução Conjunta nº 21/2026 (parceiros, consentimento de PJ por estrutura de representação): vigência não confirmada",
+   "status": "Publicada (out/2026); vigência não localizada",
+   "fonte": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/orgaos-colegiados/crsfn/acesso-a-informacao/noticias/2026/novas-regras-reforcam-seguranca-e-ampliam-uso-do-open-finance-por-clientes-pessoas-juridicas"
+  },
+  {
+   "titulo": "Duplicata escritural — fim da produção assistida previsto para dezembro/2026 e obrigatoriedade para grandes empresas em junho/2027 (cronograma BC de 30/06/2026)",
+   "status": "Previsto",
+   "fonte": "https://www.infomoney.com.br/economia/duplicata-escritural-que-pode-destravar-r-11-tri-ainda-engatinha-entre-empresas/"
+  },
+  {
+   "titulo": "Salvador: votação em plenário em 09/12 do PLE 318/2026 (IPTU limitado ao IPCA, ISS 2% em áreas incentivadas) e dos PLCs 05 e 06/2026; depois, sanção e publicação no DOM",
+   "status": "Em tramitação",
+   "fonte": "https://www.bahianoticias.com.br/noticia/324153-camara-de-salvador-libera-tres-projetos-do-executivo-para-votacao-em-9-de-dezembro"
+  },
+  {
+   "titulo": "Feira de Santana: número da lei do Refis e texto no Diário Oficial de 02/12/2026",
+   "status": "Publicada, segundo a Prefeitura; número não localizado",
+   "fonte": "http://www.feiradesantana.ba.gov.br/secom/whats_app.asp?idn=40325"
+  },
+  {
+   "titulo": "Salvador e Feira de Santana: calendário e descontos do IPTU/TFF 2027",
+   "status": "Não localizado",
+   "fonte": "https://www2.sefaz.salvador.ba.gov.br/reforma-tributaria"
+  },
+  {
+   "titulo": "Última plenária do CFC de 2026 (09 e 10/12): possível aprovação das versões finais do CPC 52 e das Revisões NBC 50 a 53",
+   "status": "Previsto",
+   "fonte": "https://cfc.org.br/tag/cpc-52/"
+  },
+  {
+   "titulo": "Reforma do Código Civil (PL 4/2025): novo cronograma com relatórios parciais até o fim de janeiro/2027 e parecer do relator-geral até 10/05/2027; relatório de sucessões (sen. Soraya Thronicke) era esperado para 02/12, sem confirmação",
+   "status": "Em tramitação",
+   "fonte": "https://www12.senado.leg.br/noticias/materias/2026/11/18/comissao-define-proximos-passos-para-analise-da-reforma-do-codigo-civil"
+  },
+  {
+   "titulo": "STF: referendo e mérito das ADIs 7.912/7.914/7.917 (prazo de aprovação dos lucros de 2025, Lei 15.270/2025)",
+   "status": "Em tramitação (sem andamento localizado na janela)",
+   "fonte": "https://noticias.stf.jus.br/postsnoticias/stf-recebe-acoes-contra-nova-lei-sobre-tributacao-de-dividendos-e-altas-rendas/"
+  },
+  {
+   "titulo": "Leiaute da ECD para o ano-calendário 2026 (entrega em 2027) e nova versão do PGE",
+   "status": "Não localizado",
+   "fonte": "http://sped.rfb.gov.br/item/show/492"
+  },
+  {
+   "titulo": "PL 5855/2026: proposta de elevar o IRRF sobre JCP de 17,5% para 20%",
+   "status": "Em tramitação",
+   "fonte": "https://atlaspublico.com.br/camara/noticias/deputados-do-pt-psol-pcdob-e-pv-propoem-elevar-de-17-5pct-101947"
+  },
+  {
+   "titulo": "ITCMD/BA: lei estadual de adequação à LC 227/2026",
+   "status": "Não localizado",
+   "fonte": "https://www.ramosvalverde.adv.br/itcmd-progressivo/"
+  },
+  {
+   "titulo": "Curso 'Riscos Psicossociais no Meio Ambiente do Trabalho' (ENIT/MTE, 8h, certificado, Canpat 2026) — gratuidade não explicitada no conteúdo localizado; verificar na plataforma",
+   "status": "Disponível (gratuidade a confirmar)",
+   "fonte": "https://ead.sit.trabalho.gov.br/course/index.php"
+  },
+  {
+   "titulo": "Senac EAD — Assistente de Recursos Humanos (área gratuita) aparece com 'Inscrições abertas — últimos dias', sem período confirmado; PSG técnico em RH encerrado (resultado 01/12/2026)",
+   "status": "A confirmar",
+   "fonte": "https://www.ead.senac.br/gratuito/assistente-de-recursos-humanos/"
+  },
+  {
+   "titulo": "Contador Parceiro: Construindo o Sucesso (CFC/Sebrae, gratuito, pontua PEPC) — situação atual do convênio/inscrição não confirmada",
+   "status": "A confirmar",
+   "fonte": "https://cfc.org.br/desenvolvimento-profissional-e-institucional/contador-parceiro-construindo-o-sucesso/"
+  }
+ ]
+}
